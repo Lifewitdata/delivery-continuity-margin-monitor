@@ -35,7 +35,7 @@
 Three layers, numbers always computed deterministically — the LLM never invents a number:
 
 1. **ML prediction** — attrition risk list and project delay-risk list, temporal splits, honest metrics.
-2. **Grounded copilot** — TF-IDF retrieval over KPI definitions + computed KPI summary; answers cite `[Source: ...]`, refuse out-of-scope questions before any LLM call, and fall back to a labelled extractive answer with no key or on API failure. Gemini (`gemini-2.5-flash`) primary, Groq (`openai/gpt-oss-20b`, 120b fallback only on 404) alternative, switch with `LLM_PROVIDER=gemini|groq|extractive`. Keys only from environment variables.
+2. **Grounded copilot** — TF-IDF retrieval over KPI definitions + computed KPI summary; answers cite `[Source: ...]`, refuse out-of-scope questions before any LLM call, and fall back to a labelled extractive answer with no key or on API failure. Gemini (` gemini-3.5-flash-lite`) primary, Groq (`openai/gpt-oss-20b`, 120b fallback only on 404) alternative, switch with `LLM_PROVIDER=gemini|groq|extractive`. Keys only from environment variables.
 3. **Weekly manager brief** — computed numbers injected into a template; optional LLM rewrite is accepted only if every number survives unchanged.
 
 Copilot evaluation (extractive mode, 24 questions): **retrieval@1 90%, source accuracy 90%, refusal accuracy 100%**. Live LLM evaluation runs on your machine with your key: `python -m src.evaluate_copilot --mode llm`. No live LLM result is claimed here.
@@ -90,10 +90,4 @@ For the live LLM layer, copy `.env.example` to `.env` on your own machine and se
 
 Synthetic data throughout; associations are not causal proof; attrition AUC is modest because real drivers are partly unobservable; turnover-cost and forex tables are labelled sensitivities. Full detail in `docs/assumptions_and_limits.md`.
 
-## Interview talking points
 
-- Why temporal splits and pre-window features prevent leakage in attrition modelling
-- Why lift@top-decile matters more than accuracy for a retention risk list
-- Continuity index design and why association is not causation
-- How the copilot stays grounded: retrieval, citations, refusal, number-preservation check on the brief
-- What changes with real HRIS/project data: definitions, consent, fairness checks before any individual-level use
