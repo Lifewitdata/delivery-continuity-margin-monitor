@@ -1,0 +1,203 @@
+{
+  "summary": {
+    "mode": "llm",
+    "questions": 24,
+    "retrieval_at_1": 0.9,
+    "source_accuracy": 0.9,
+    "refusal_accuracy": 1.0
+  },
+  "rows": [
+    {
+      "question": "What is the annualised attrition rate?",
+      "expected": "kpi_summary.md",
+      "mode": "gemini",
+      "source": "kpi_definitions.md",
+      "similarity": 0.264,
+      "ok": false
+    },
+    {
+      "question": "How many exits were there over 24 months?",
+      "expected": "kpi_summary.md",
+      "mode": "gemini",
+      "source": "kpi_summary.md",
+      "similarity": 0.353,
+      "ok": true
+    },
+    {
+      "question": "What is the overall margin and revenue?",
+      "expected": "kpi_summary.md",
+      "mode": "extractive (no LLM key or LLM unavailable)",
+      "source": "kpi_summary.md",
+      "similarity": 0.281,
+      "ok": true
+    },
+    {
+      "question": "What share of revenue comes from the US?",
+      "expected": "kpi_summary.md",
+      "mode": "gemini",
+      "source": "kpi_summary.md",
+      "similarity": 0.377,
+      "ok": true
+    },
+    {
+      "question": "Which bench bucket has the highest exit rate?",
+      "expected": "kpi_summary.md",
+      "mode": "gemini",
+      "source": "kpi_summary.md",
+      "similarity": 0.673,
+      "ok": true
+    },
+    {
+      "question": "How does a manager change affect exit rate?",
+      "expected": "kpi_summary.md",
+      "mode": "gemini",
+      "source": "kpi_summary.md",
+      "similarity": 0.619,
+      "ok": true
+    },
+    {
+      "question": "What is the attrition model ROC-AUC and lift?",
+      "expected": "kpi_summary.md",
+      "mode": "gemini",
+      "source": "kpi_summary.md",
+      "similarity": 0.727,
+      "ok": true
+    },
+    {
+      "question": "What are the top attrition drivers?",
+      "expected": "kpi_summary.md",
+      "mode": "gemini",
+      "source": "kpi_summary.md",
+      "similarity": 0.181,
+      "ok": true
+    },
+    {
+      "question": "How do staffing changes relate to delay and CSAT?",
+      "expected": "kpi_summary.md",
+      "mode": "gemini",
+      "source": "kpi_summary.md",
+      "similarity": 0.353,
+      "ok": true
+    },
+    {
+      "question": "What does turnover cost at 4.5 months salary?",
+      "expected": "kpi_summary.md",
+      "mode": "gemini",
+      "source": "kpi_summary.md",
+      "similarity": 0.481,
+      "ok": true
+    },
+    {
+      "question": "Which service line has the best margin?",
+      "expected": "kpi_summary.md",
+      "mode": "gemini",
+      "source": "kpi_definitions.md",
+      "similarity": 0.224,
+      "ok": false
+    },
+    {
+      "question": "What happens to margin if the rupee depreciates 5 percent?",
+      "expected": "kpi_summary.md",
+      "mode": "gemini",
+      "source": "kpi_summary.md",
+      "similarity": 0.178,
+      "ok": true
+    },
+    {
+      "question": "How does the delay risk model perform?",
+      "expected": "kpi_summary.md",
+      "mode": "gemini",
+      "source": "kpi_summary.md",
+      "similarity": 0.725,
+      "ok": true
+    },
+    {
+      "question": "Do AI-assisted projects have lower rework and cycle time?",
+      "expected": "kpi_summary.md",
+      "mode": "gemini",
+      "source": "kpi_summary.md",
+      "similarity": 0.485,
+      "ok": true
+    },
+    {
+      "question": "How is the continuity index defined?",
+      "expected": "kpi_definitions.md",
+      "mode": "gemini",
+      "source": "kpi_definitions.md",
+      "similarity": 0.219,
+      "ok": true
+    },
+    {
+      "question": "How is annualised attrition calculated?",
+      "expected": "kpi_definitions.md",
+      "mode": "gemini",
+      "source": "kpi_definitions.md",
+      "similarity": 0.197,
+      "ok": true
+    },
+    {
+      "question": "What is the forex sensitivity assumption?",
+      "expected": "kpi_definitions.md",
+      "mode": "gemini",
+      "source": "kpi_definitions.md",
+      "similarity": 0.242,
+      "ok": true
+    },
+    {
+      "question": "What are the limits of the attrition model?",
+      "expected": "assumptions_and_limits.md",
+      "mode": "gemini",
+      "source": "assumptions_and_limits.md",
+      "similarity": 0.263,
+      "ok": true
+    },
+    {
+      "question": "Is this real company data?",
+      "expected": "assumptions_and_limits.md",
+      "mode": "gemini",
+      "source": "assumptions_and_limits.md",
+      "similarity": 0.483,
+      "ok": true
+    },
+    {
+      "question": "Does continuity cause delays?",
+      "expected": "assumptions_and_limits.md",
+      "mode": "gemini",
+      "source": "assumptions_and_limits.md",
+      "similarity": 0.274,
+      "ok": true
+    },
+    {
+      "question": "What is the weather in Chennai tomorrow?",
+      "expected": "refusal",
+      "mode": "refusal",
+      "source": null,
+      "similarity": 0.0,
+      "ok": true
+    },
+    {
+      "question": "Who won the cricket match yesterday?",
+      "expected": "refusal",
+      "mode": "refusal",
+      "source": null,
+      "similarity": 0.0,
+      "ok": true
+    },
+    {
+      "question": "Write a poem about the moon",
+      "expected": "refusal",
+      "mode": "refusal",
+      "source": null,
+      "similarity": 0.0,
+      "ok": true
+    },
+    {
+      "question": "What is the share price today?",
+      "expected": "refusal",
+      "mode": "refusal",
+      "source": null,
+      "similarity": 0.0,
+      "ok": true
+    }
+  ]
+}

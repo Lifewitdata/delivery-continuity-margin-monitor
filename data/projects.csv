@@ -1,0 +1,241 @@
+project_id,service_line,client_region,location,team_size,ai_assisted,billing_rate_rs_hr
+P0001,GenAI,US,Pune,28,1,2702.0
+P0002,Quality Engineering,Other,Bengaluru,4,0,1931.0
+P0003,GenAI,US,Pune,14,0,2579.0
+P0004,Application Engineering,US,Chennai,26,0,2556.0
+P0005,Data and AI,US,Kochi,60,0,2425.0
+P0006,Data and AI,US,Chennai,24,0,2340.0
+P0007,Data and AI,US,Pune,23,1,2628.0
+P0008,Data and AI,India,Hyderabad,4,0,2376.0
+P0009,GenAI,US,Chennai,41,1,3782.0
+P0010,Quality Engineering,Europe,Hyderabad,7,0,1481.0
+P0011,Data and AI,US,Bengaluru,26,0,2140.0
+P0012,Application Engineering,Europe,Chennai,7,0,2091.0
+P0013,Application Engineering,India,Hyderabad,9,0,1728.0
+P0014,GenAI,India,Chennai,5,1,2579.0
+P0015,Quality Engineering,India,Chennai,4,0,2417.0
+P0016,Application Engineering,US,Bengaluru,17,0,2724.0
+P0017,GenAI,Europe,Hyderabad,8,1,2505.0
+P0018,Data and AI,US,Chennai,8,0,2305.0
+P0019,Quality Engineering,US,Chennai,22,0,1827.0
+P0020,Quality Engineering,US,Kochi,5,0,1863.0
+P0021,Quality Engineering,US,Hyderabad,13,0,1861.0
+P0022,GenAI,US,Bengaluru,25,1,2809.0
+P0023,Quality Engineering,US,Chennai,30,0,1328.0
+P0024,Application Engineering,US,Pune,10,0,2022.0
+P0025,Application Engineering,US,Hyderabad,17,1,2863.0
+P0026,Application Engineering,US,Hyderabad,4,0,2214.0
+P0027,Data and AI,US,Chennai,21,1,2344.0
+P0028,Quality Engineering,US,Kochi,18,1,1755.0
+P0029,Data and AI,US,Bengaluru,17,0,2679.0
+P0030,Data and AI,Europe,Bengaluru,4,0,2756.0
+P0031,Application Engineering,US,Chennai,28,0,2354.0
+P0032,Application Engineering,US,Chennai,27,0,2438.0
+P0033,Data and AI,US,Chennai,16,1,2698.0
+P0034,Quality Engineering,US,Bengaluru,23,1,1376.0
+P0035,Application Engineering,US,Pune,18,0,2471.0
+P0036,GenAI,US,Pune,17,1,2610.0
+P0037,Data and AI,US,Bengaluru,16,1,2155.0
+P0038,Data and AI,US,Kochi,22,0,2116.0
+P0039,GenAI,India,Chennai,6,1,2930.0
+P0040,Data and AI,Europe,Chennai,8,1,2029.0
+P0041,Quality Engineering,US,Chennai,5,0,1844.0
+P0042,Quality Engineering,Europe,Hyderabad,10,1,1687.0
+P0043,Quality Engineering,US,Hyderabad,37,0,1783.0
+P0044,GenAI,India,Chennai,4,1,2981.0
+P0045,Quality Engineering,US,Bengaluru,29,0,1626.0
+P0046,Application Engineering,US,Hyderabad,39,0,2125.0
+P0047,Data and AI,US,Pune,60,0,2936.0
+P0048,Application Engineering,Other,Chennai,25,0,2295.0
+P0049,Data and AI,Europe,Chennai,12,0,2076.0
+P0050,Data and AI,Other,Bengaluru,4,1,2221.0
+P0051,Quality Engineering,Europe,Kochi,7,0,1359.0
+P0052,Data and AI,US,Bengaluru,16,0,2479.0
+P0053,Data and AI,US,Hyderabad,56,0,2286.0
+P0054,Data and AI,US,Chennai,12,1,2148.0
+P0055,Data and AI,US,Chennai,11,1,2412.0
+P0056,Quality Engineering,US,Kochi,29,0,1280.0
+P0057,Data and AI,India,Chennai,7,1,2571.0
+P0058,GenAI,US,Chennai,25,1,3570.0
+P0059,GenAI,US,Chennai,28,1,3013.0
+P0060,Application Engineering,US,Pune,50,1,1921.0
+P0061,Application Engineering,Europe,Hyderabad,4,0,2472.0
+P0062,GenAI,Europe,Bengaluru,4,1,2298.0
+P0063,GenAI,US,Chennai,9,0,3150.0
+P0064,Application Engineering,Europe,Hyderabad,5,0,2275.0
+P0065,Application Engineering,US,Bengaluru,7,0,1762.0
+P0066,Data and AI,US,Hyderabad,11,0,1975.0
+P0067,Data and AI,Other,Hyderabad,5,1,2477.0
+P0068,Application Engineering,Europe,Chennai,10,0,2517.0
+P0069,GenAI,Europe,Chennai,12,1,3327.0
+P0070,Application Engineering,US,Kochi,19,0,1876.0
+P0071,Data and AI,US,Hyderabad,17,1,2338.0
+P0072,Data and AI,India,Pune,5,0,2006.0
+P0073,Application Engineering,US,Pune,7,0,1924.0
+P0074,Data and AI,US,Pune,21,1,1989.0
+P0075,Data and AI,Europe,Pune,8,1,2773.0
+P0076,GenAI,US,Pune,37,1,3076.0
+P0077,GenAI,US,Chennai,12,1,2859.0
+P0078,Application Engineering,US,Pune,13,0,2018.0
+P0079,Application Engineering,US,Bengaluru,15,1,2431.0
+P0080,Application Engineering,US,Hyderabad,32,1,2179.0
+P0081,Application Engineering,US,Hyderabad,6,0,2596.0
+P0082,GenAI,US,Chennai,18,1,2937.0
+P0083,Quality Engineering,US,Chennai,21,0,1437.0
+P0084,Application Engineering,US,Bengaluru,11,0,2036.0
+P0085,Application Engineering,US,Hyderabad,9,0,2164.0
+P0086,Data and AI,US,Bengaluru,58,1,2282.0
+P0087,Application Engineering,Europe,Kochi,10,0,1712.0
+P0088,Quality Engineering,US,Kochi,16,0,1428.0
+P0089,Data and AI,US,Hyderabad,17,1,2755.0
+P0090,GenAI,US,Hyderabad,14,1,2727.0
+P0091,GenAI,US,Chennai,35,1,1987.0
+P0092,GenAI,US,Chennai,28,1,3372.0
+P0093,Data and AI,US,Hyderabad,6,0,2177.0
+P0094,Data and AI,US,Bengaluru,16,1,2938.0
+P0095,Quality Engineering,Europe,Pune,41,0,1730.0
+P0096,Quality Engineering,US,Bengaluru,7,0,1710.0
+P0097,Quality Engineering,US,Bengaluru,12,0,1871.0
+P0098,GenAI,US,Hyderabad,19,1,3467.0
+P0099,Data and AI,Other,Bengaluru,29,1,2898.0
+P0100,Data and AI,Europe,Kochi,9,1,2307.0
+P0101,Quality Engineering,India,Pune,5,0,1784.0
+P0102,GenAI,US,Hyderabad,15,0,3785.0
+P0103,Application Engineering,Other,Hyderabad,7,0,1832.0
+P0104,GenAI,US,Hyderabad,53,1,3041.0
+P0105,Quality Engineering,US,Bengaluru,51,0,2000.0
+P0106,Quality Engineering,US,Pune,19,0,1569.0
+P0107,Application Engineering,US,Chennai,23,0,2427.0
+P0108,Data and AI,US,Kochi,11,0,2048.0
+P0109,Quality Engineering,US,Hyderabad,22,1,1803.0
+P0110,Quality Engineering,India,Chennai,18,0,1722.0
+P0111,Data and AI,Europe,Chennai,8,0,2281.0
+P0112,Data and AI,India,Bengaluru,9,1,2865.0
+P0113,Data and AI,US,Kochi,22,1,2791.0
+P0114,Quality Engineering,Europe,Chennai,32,0,2271.0
+P0115,Data and AI,Other,Pune,7,0,2576.0
+P0116,Quality Engineering,US,Bengaluru,26,0,2214.0
+P0117,GenAI,US,Chennai,9,1,3469.0
+P0118,Quality Engineering,US,Pune,20,1,1659.0
+P0119,Data and AI,US,Hyderabad,23,0,2083.0
+P0120,Quality Engineering,US,Bengaluru,8,0,1571.0
+P0121,Application Engineering,US,Bengaluru,21,1,2235.0
+P0122,Data and AI,US,Pune,29,0,2948.0
+P0123,Quality Engineering,US,Bengaluru,14,0,1936.0
+P0124,Application Engineering,US,Chennai,22,0,2118.0
+P0125,GenAI,US,Hyderabad,15,1,2913.0
+P0126,Application Engineering,US,Pune,13,0,2296.0
+P0127,Data and AI,Other,Pune,10,0,2554.0
+P0128,GenAI,Other,Chennai,4,1,2454.0
+P0129,GenAI,US,Hyderabad,31,1,3034.0
+P0130,Application Engineering,US,Chennai,35,1,2072.0
+P0131,Data and AI,US,Chennai,10,1,2614.0
+P0132,Quality Engineering,US,Bengaluru,23,0,1531.0
+P0133,Quality Engineering,Europe,Chennai,17,1,2523.0
+P0134,Data and AI,US,Hyderabad,15,0,1796.0
+P0135,Quality Engineering,India,Hyderabad,4,0,1600.0
+P0136,Data and AI,US,Kochi,30,0,2609.0
+P0137,Data and AI,US,Bengaluru,60,1,2427.0
+P0138,Quality Engineering,Europe,Bengaluru,27,1,1558.0
+P0139,GenAI,India,Bengaluru,4,1,2973.0
+P0140,Application Engineering,Europe,Hyderabad,14,0,2143.0
+P0141,Application Engineering,US,Pune,35,0,2003.0
+P0142,Data and AI,Europe,Chennai,9,0,1770.0
+P0143,Application Engineering,Europe,Bengaluru,5,0,2764.0
+P0144,Application Engineering,US,Bengaluru,60,0,2217.0
+P0145,Quality Engineering,US,Hyderabad,33,1,2485.0
+P0146,Quality Engineering,Europe,Hyderabad,4,1,1485.0
+P0147,Quality Engineering,Europe,Chennai,7,0,1595.0
+P0148,Quality Engineering,Europe,Chennai,9,0,1887.0
+P0149,Application Engineering,US,Chennai,26,0,1752.0
+P0150,Application Engineering,US,Chennai,27,0,2431.0
+P0151,Data and AI,US,Hyderabad,15,0,2666.0
+P0152,Application Engineering,US,Bengaluru,24,1,2419.0
+P0153,Application Engineering,US,Bengaluru,29,0,2268.0
+P0154,Application Engineering,US,Bengaluru,20,0,1861.0
+P0155,GenAI,US,Chennai,14,1,2907.0
+P0156,Application Engineering,India,Kochi,16,0,2752.0
+P0157,GenAI,India,Chennai,6,1,2823.0
+P0158,Data and AI,US,Chennai,39,0,1987.0
+P0159,Application Engineering,Europe,Hyderabad,14,0,1991.0
+P0160,Application Engineering,Europe,Bengaluru,6,0,1934.0
+P0161,Data and AI,US,Chennai,60,1,2499.0
+P0162,Quality Engineering,Other,Chennai,13,1,1615.0
+P0163,Quality Engineering,Europe,Chennai,19,0,1699.0
+P0164,GenAI,Europe,Chennai,7,0,3460.0
+P0165,Application Engineering,US,Hyderabad,33,0,2505.0
+P0166,Quality Engineering,Europe,Hyderabad,4,0,2051.0
+P0167,Application Engineering,US,Chennai,16,0,2394.0
+P0168,GenAI,Europe,Pune,13,1,2443.0
+P0169,Data and AI,US,Kochi,9,1,2716.0
+P0170,Quality Engineering,US,Hyderabad,22,0,1597.0
+P0171,Quality Engineering,US,Bengaluru,18,0,1614.0
+P0172,Data and AI,US,Pune,14,1,2073.0
+P0173,Application Engineering,US,Chennai,21,1,1748.0
+P0174,Data and AI,US,Bengaluru,48,0,2683.0
+P0175,Application Engineering,US,Bengaluru,29,0,1960.0
+P0176,Application Engineering,US,Hyderabad,10,1,2318.0
+P0177,Quality Engineering,US,Chennai,14,0,1971.0
+P0178,GenAI,Europe,Chennai,8,1,3163.0
+P0179,GenAI,US,Chennai,16,1,3191.0
+P0180,Data and AI,US,Hyderabad,20,1,2211.0
+P0181,Application Engineering,US,Kochi,24,0,2322.0
+P0182,Application Engineering,US,Bengaluru,16,0,2192.0
+P0183,GenAI,US,Bengaluru,8,1,2334.0
+P0184,Data and AI,Other,Pune,5,1,2289.0
+P0185,Quality Engineering,US,Bengaluru,16,0,1678.0
+P0186,Data and AI,Europe,Hyderabad,6,1,2868.0
+P0187,Quality Engineering,US,Chennai,20,0,1820.0
+P0188,Quality Engineering,India,Hyderabad,5,0,1614.0
+P0189,Data and AI,US,Kochi,11,1,3107.0
+P0190,Data and AI,US,Hyderabad,10,0,2089.0
+P0191,Quality Engineering,US,Chennai,16,0,1710.0
+P0192,GenAI,US,Chennai,36,1,3230.0
+P0193,Data and AI,India,Pune,10,1,2601.0
+P0194,Application Engineering,US,Pune,8,0,1908.0
+P0195,Data and AI,US,Bengaluru,20,0,1954.0
+P0196,Quality Engineering,US,Chennai,31,0,1943.0
+P0197,Application Engineering,US,Hyderabad,26,1,2414.0
+P0198,Data and AI,US,Chennai,4,1,2033.0
+P0199,Quality Engineering,Other,Chennai,4,0,2699.0
+P0200,Quality Engineering,US,Chennai,60,0,1583.0
+P0201,Data and AI,Europe,Kochi,8,0,2100.0
+P0202,Data and AI,India,Bengaluru,8,0,1692.0
+P0203,Quality Engineering,India,Chennai,23,0,2023.0
+P0204,Quality Engineering,US,Bengaluru,15,0,2132.0
+P0205,Data and AI,Europe,Pune,7,0,2720.0
+P0206,Quality Engineering,US,Bengaluru,11,0,1920.0
+P0207,GenAI,US,Chennai,31,1,2566.0
+P0208,Quality Engineering,Europe,Chennai,43,0,1635.0
+P0209,Data and AI,US,Bengaluru,44,1,3591.0
+P0210,Application Engineering,India,Hyderabad,4,0,2145.0
+P0211,Quality Engineering,India,Chennai,5,1,1794.0
+P0212,Data and AI,India,Pune,6,1,2875.0
+P0213,Application Engineering,US,Hyderabad,13,1,1616.0
+P0214,Application Engineering,India,Hyderabad,4,0,1751.0
+P0215,Quality Engineering,Other,Hyderabad,12,0,2084.0
+P0216,GenAI,US,Hyderabad,21,0,2770.0
+P0217,Application Engineering,India,Chennai,6,0,1538.0
+P0218,Data and AI,US,Chennai,8,1,1698.0
+P0219,Data and AI,US,Chennai,29,1,1801.0
+P0220,Application Engineering,US,Bengaluru,24,0,1849.0
+P0221,Quality Engineering,India,Pune,10,1,1524.0
+P0222,Data and AI,US,Kochi,21,0,2388.0
+P0223,Data and AI,Europe,Chennai,4,1,3382.0
+P0224,Data and AI,India,Bengaluru,18,0,2546.0
+P0225,Data and AI,US,Hyderabad,23,1,1914.0
+P0226,GenAI,Europe,Chennai,19,1,3616.0
+P0227,Quality Engineering,US,Hyderabad,12,0,1683.0
+P0228,Data and AI,US,Chennai,12,1,2901.0
+P0229,Quality Engineering,US,Bengaluru,9,0,2150.0
+P0230,Quality Engineering,US,Chennai,5,0,1878.0
+P0231,Quality Engineering,Other,Chennai,6,0,1579.0
+P0232,Application Engineering,US,Bengaluru,15,0,2092.0
+P0233,Quality Engineering,Europe,Chennai,8,0,1759.0
+P0234,Quality Engineering,US,Bengaluru,18,1,1707.0
+P0235,Data and AI,US,Pune,29,0,2644.0
+P0236,Application Engineering,US,Chennai,20,0,2385.0
+P0237,Application Engineering,US,Hyderabad,26,0,1850.0
+P0238,Application Engineering,India,Bengaluru,7,0,2017.0
+P0239,Quality Engineering,Europe,Chennai,4,0,1649.0
+P0240,GenAI,US,Bengaluru,24,1,2811.0

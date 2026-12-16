@@ -1,0 +1,319 @@
+{
+  "kpis": {
+    "employees_start": 3000,
+    "employee_months": 55281,
+    "exits_24m": 1324,
+    "annualised_attrition_pct": 28.7,
+    "projects": 240,
+    "revenue_cr_24m": 3337.2,
+    "us_revenue_share_pct": 81.9,
+    "overall_margin_pct": 16.72,
+    "avg_utilisation_pct": 83.4,
+    "avg_continuity_index": 0.881,
+    "avg_csat": 3.99
+  },
+  "attrition_drivers": {
+    "bench_bucket": {
+      "0-2 days": {
+        "monthly_exit_pct": 1.17,
+        "employee_months": 681
+      },
+      "3-6 days": {
+        "monthly_exit_pct": 1.86,
+        "employee_months": 21764
+      },
+      "7-11 days": {
+        "monthly_exit_pct": 2.45,
+        "employee_months": 27253
+      },
+      "12+ days": {
+        "monthly_exit_pct": 4.35,
+        "employee_months": 5583
+      }
+    },
+    "tenure_band": {
+      "0-12m": {
+        "monthly_exit_pct": 2.94,
+        "employee_months": 1601
+      },
+      "13-24m": {
+        "monthly_exit_pct": 2.94,
+        "employee_months": 7677
+      },
+      "25-36m": {
+        "monthly_exit_pct": 3.05,
+        "employee_months": 11763
+      },
+      "37-60m": {
+        "monthly_exit_pct": 2.18,
+        "employee_months": 20161
+      },
+      "60m+": {
+        "monthly_exit_pct": 1.8,
+        "employee_months": 14079
+      }
+    },
+    "service_line": {
+      "Application Engineering": {
+        "monthly_exit_pct": 2.19,
+        "employee_months": 13865
+      },
+      "Data and AI": {
+        "monthly_exit_pct": 2.46,
+        "employee_months": 14789
+      },
+      "GenAI": {
+        "monthly_exit_pct": 2.93,
+        "employee_months": 7475
+      },
+      "Quality Engineering": {
+        "monthly_exit_pct": 2.28,
+        "employee_months": 19152
+      }
+    },
+    "level": {
+      "Junior": {
+        "monthly_exit_pct": 3.07,
+        "employee_months": 15318
+      },
+      "Lead": {
+        "monthly_exit_pct": 1.88,
+        "employee_months": 6239
+      },
+      "Mid": {
+        "monthly_exit_pct": 2.11,
+        "employee_months": 21254
+      },
+      "Senior": {
+        "monthly_exit_pct": 2.32,
+        "employee_months": 12470
+      }
+    },
+    "location": {
+      "Bengaluru": {
+        "monthly_exit_pct": 2.69,
+        "employee_months": 12590
+      },
+      "Chennai": {
+        "monthly_exit_pct": 2.47,
+        "employee_months": 20474
+      },
+      "Hyderabad": {
+        "monthly_exit_pct": 2.18,
+        "employee_months": 10666
+      },
+      "Kochi": {
+        "monthly_exit_pct": 1.99,
+        "employee_months": 4431
+      },
+      "Pune": {
+        "monthly_exit_pct": 2.22,
+        "employee_months": 7120
+      }
+    },
+    "manager_change": {
+      "0": 2.33,
+      "1": 3.71
+    },
+    "project_switch": {
+      "0": 2.28,
+      "1": 3.4
+    }
+  },
+  "continuity_buckets": [
+    {
+      "churn_bucket": "stable <=2%",
+      "project_months": 1438,
+      "delay_days": 3.22,
+      "rework_pct": 12.51,
+      "csat": 4.06,
+      "margin_pct": 16.58
+    },
+    {
+      "churn_bucket": "low 2-6%",
+      "project_months": 469,
+      "delay_days": 3.99,
+      "rework_pct": 12.47,
+      "csat": 4.06,
+      "margin_pct": 16.45
+    },
+    {
+      "churn_bucket": "high 6-12%",
+      "project_months": 1291,
+      "delay_days": 4.55,
+      "rework_pct": 13.0,
+      "csat": 4.02,
+      "margin_pct": 16.24
+    },
+    {
+      "churn_bucket": "severe >12%",
+      "project_months": 2562,
+      "delay_days": 5.81,
+      "rework_pct": 14.07,
+      "csat": 3.92,
+      "margin_pct": 15.77
+    }
+  ],
+  "continuity_corr": {
+    "delay_days": 0.5,
+    "rework_pct": 0.124,
+    "csat": -0.314,
+    "margin_pct": -0.062
+  },
+  "turnover_cost_cr": {
+    "3_months_salary": 45.07,
+    "4.5_months_salary": 67.61,
+    "6_months_salary": 90.14,
+    "exits": 1324,
+    "avg_exit_salary_lpa": 13.6
+  },
+  "margin_by_service": [
+    {
+      "service_line": "Application Engineering",
+      "revenue_cr": 823.79,
+      "cost_cr": 701.47,
+      "utilisation_pct": 83.14,
+      "bench_share_pct": 16.9,
+      "continuity_index": 0.88,
+      "csat": 3.97,
+      "rework_pct": 13.72,
+      "cycle_days": 28.24,
+      "margin_pct": 14.85,
+      "revenue_share_pct": 24.69
+    },
+    {
+      "service_line": "Data and AI",
+      "revenue_cr": 1126.62,
+      "cost_cr": 925.83,
+      "utilisation_pct": 83.6,
+      "bench_share_pct": 16.41,
+      "continuity_index": 0.88,
+      "csat": 3.99,
+      "rework_pct": 13.1,
+      "cycle_days": 26.14,
+      "margin_pct": 17.82,
+      "revenue_share_pct": 33.76
+    },
+    {
+      "service_line": "GenAI",
+      "revenue_cr": 729.27,
+      "cost_cr": 586.04,
+      "utilisation_pct": 83.31,
+      "bench_share_pct": 16.74,
+      "continuity_index": 0.88,
+      "csat": 4.02,
+      "rework_pct": 12.56,
+      "cycle_days": 24.66,
+      "margin_pct": 19.64,
+      "revenue_share_pct": 21.85
+    },
+    {
+      "service_line": "Quality Engineering",
+      "revenue_cr": 657.52,
+      "cost_cr": 565.76,
+      "utilisation_pct": 83.64,
+      "bench_share_pct": 16.41,
+      "continuity_index": 0.88,
+      "csat": 3.99,
+      "rework_pct": 13.63,
+      "cycle_days": 27.34,
+      "margin_pct": 13.96,
+      "revenue_share_pct": 19.7
+    }
+  ],
+  "forex_sensitivity": [
+    {
+      "inr_move_pct": -5.0,
+      "revenue_cr": 3200.5,
+      "margin_pct": 13.17,
+      "margin_change_pp": -3.56
+    },
+    {
+      "inr_move_pct": -3.0,
+      "revenue_cr": 3255.2,
+      "margin_pct": 14.63,
+      "margin_change_pp": -2.1
+    },
+    {
+      "inr_move_pct": 3.0,
+      "revenue_cr": 3419.2,
+      "margin_pct": 18.72,
+      "margin_change_pp": 2.0
+    },
+    {
+      "inr_move_pct": 5.0,
+      "revenue_cr": 3473.9,
+      "margin_pct": 20.0,
+      "margin_change_pp": 3.28
+    }
+  ],
+  "revenue_share_pct": {
+    "Europe": 10.2,
+    "India": 4.7,
+    "Other": 3.2,
+    "US": 81.9
+  },
+  "revenue_hhi": 0.684,
+  "attrition_model": {
+    "test": {
+      "n": 1930,
+      "base_rate_pct": 13.2,
+      "roc_auc": 0.597,
+      "pr_auc": 0.182,
+      "lift_top_decile": 1.61,
+      "precision_top_decile_pct": 21.2
+    },
+    "logistic": {
+      "n": 1930,
+      "base_rate_pct": 13.2,
+      "roc_auc": 0.593,
+      "pr_auc": 0.182,
+      "lift_top_decile": 1.65,
+      "precision_top_decile_pct": 21.8
+    },
+    "top_drivers": [
+      [
+        "tenure_months",
+        0.03703
+      ],
+      [
+        "overtime_last",
+        0.01936
+      ],
+      [
+        "bench_days_mean",
+        0.01064
+      ],
+      [
+        "overtime_mean",
+        0.00956
+      ],
+      [
+        "training_mean",
+        0.0089
+      ],
+      [
+        "location_Hyderabad",
+        0.00761
+      ],
+      [
+        "manager_changes_6m",
+        0.00569
+      ],
+      [
+        "utilisation_last",
+        0.00541
+      ]
+    ]
+  },
+  "delay_model": {
+    "test": {
+      "n": 240,
+      "base_rate_pct": 23.3,
+      "roc_auc": 0.645,
+      "pr_auc": 0.378,
+      "lift_top_decile": 2.14,
+      "precision_top_decile_pct": 50.0
+    }
+  }
+}

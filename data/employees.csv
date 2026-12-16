@@ -1,0 +1,3001 @@
+employee_id,service_line,location,level,role,tenure_months_start,salary_lpa
+E00001,Data and AI,Chennai,Mid,Data Scientist,29,10.48
+E00002,Quality Engineering,Bengaluru,Junior,Automation Engineer,39,9.27
+E00003,Application Engineering,Chennai,Junior,Software Engineer,29,10.18
+E00004,Data and AI,Bengaluru,Junior,Data Analyst,23,6.37
+E00005,Quality Engineering,Chennai,Mid,Automation Engineer,34,11.07
+E00006,GenAI,Chennai,Lead,ML Engineer,38,31.66
+E00007,Data and AI,Chennai,Mid,Data Scientist,29,14.68
+E00008,Application Engineering,Chennai,Junior,Software Engineer,15,4.89
+E00009,Quality Engineering,Bengaluru,Senior,QA Engineer,39,21.07
+E00010,Quality Engineering,Bengaluru,Mid,Automation Engineer,31,10.73
+E00011,Application Engineering,Kochi,Junior,Software Engineer,64,7.18
+E00012,Quality Engineering,Chennai,Junior,Automation Engineer,37,7.77
+E00013,Quality Engineering,Hyderabad,Mid,Automation Engineer,39,11.78
+E00014,Quality Engineering,Chennai,Mid,QA Engineer,28,14.37
+E00015,Quality Engineering,Bengaluru,Senior,QA Lead,3,16.74
+E00016,Application Engineering,Chennai,Mid,Tech Lead,69,10.05
+E00017,Data and AI,Hyderabad,Senior,Data Scientist,18,23.93
+E00018,Application Engineering,Chennai,Mid,Tech Lead,63,13.69
+E00019,Quality Engineering,Chennai,Junior,QA Engineer,37,6.55
+E00020,Data and AI,Kochi,Mid,Data Analyst,17,14.13
+E00021,Application Engineering,Chennai,Mid,Software Engineer,73,12.08
+E00022,Quality Engineering,Pune,Junior,QA Engineer,71,6.62
+E00023,Quality Engineering,Chennai,Senior,QA Engineer,24,22.57
+E00024,Application Engineering,Pune,Lead,Tech Lead,49,29.6
+E00025,Data and AI,Bengaluru,Mid,Data Engineer,18,12.21
+E00026,Data and AI,Pune,Lead,Data Analyst,60,37.73
+E00027,Application Engineering,Kochi,Lead,Tech Lead,21,33.5
+E00028,Quality Engineering,Chennai,Senior,QA Lead,120,16.97
+E00029,GenAI,Chennai,Junior,AI Product Analyst,64,7.19
+E00030,Quality Engineering,Bengaluru,Lead,QA Lead,23,31.06
+E00031,Data and AI,Chennai,Lead,Data Analyst,17,50.93
+E00032,Data and AI,Chennai,Lead,Data Analyst,19,30.95
+E00033,GenAI,Chennai,Junior,GenAI Engineer,27,13.4
+E00034,GenAI,Pune,Lead,GenAI Engineer,31,41.91
+E00035,Application Engineering,Hyderabad,Mid,Software Engineer,113,9.34
+E00036,Data and AI,Chennai,Junior,Data Scientist,48,7.01
+E00037,Application Engineering,Bengaluru,Junior,Software Engineer,6,5.26
+E00038,Application Engineering,Chennai,Junior,Tech Lead,45,6.48
+E00039,Data and AI,Chennai,Lead,Data Scientist,10,25.66
+E00040,Data and AI,Bengaluru,Lead,Data Analyst,12,40.92
+E00041,Quality Engineering,Chennai,Lead,QA Engineer,24,32.43
+E00042,Quality Engineering,Kochi,Junior,QA Lead,111,7.02
+E00043,Quality Engineering,Chennai,Mid,Automation Engineer,76,13.18
+E00044,Quality Engineering,Chennai,Junior,QA Engineer,58,6.01
+E00045,GenAI,Kochi,Mid,ML Engineer,15,12.82
+E00046,Data and AI,Pune,Mid,Data Engineer,27,12.57
+E00047,Data and AI,Chennai,Lead,Data Analyst,40,30.0
+E00048,GenAI,Chennai,Junior,AI Product Analyst,32,9.02
+E00049,Quality Engineering,Chennai,Mid,QA Lead,40,13.36
+E00050,Data and AI,Chennai,Junior,Data Analyst,51,6.51
+E00051,Quality Engineering,Hyderabad,Junior,QA Lead,30,5.73
+E00052,Quality Engineering,Pune,Mid,QA Engineer,67,10.18
+E00053,Application Engineering,Bengaluru,Mid,Software Engineer,45,10.38
+E00054,Quality Engineering,Chennai,Mid,QA Engineer,73,13.27
+E00055,Application Engineering,Chennai,Senior,Tech Lead,27,19.22
+E00056,Data and AI,Chennai,Lead,Data Analyst,64,29.24
+E00057,Quality Engineering,Pune,Junior,QA Engineer,31,4.89
+E00058,Application Engineering,Hyderabad,Mid,Software Engineer,7,12.02
+E00059,Application Engineering,Chennai,Junior,Software Engineer,18,6.06
+E00060,Data and AI,Bengaluru,Senior,Data Analyst,83,20.82
+E00061,GenAI,Bengaluru,Junior,GenAI Engineer,28,9.33
+E00062,Application Engineering,Chennai,Mid,Software Engineer,22,9.62
+E00063,Application Engineering,Bengaluru,Junior,Tech Lead,19,4.89
+E00064,Application Engineering,Chennai,Mid,Tech Lead,16,10.56
+E00065,Data and AI,Chennai,Mid,Data Scientist,12,12.12
+E00066,GenAI,Bengaluru,Lead,GenAI Engineer,19,25.18
+E00067,GenAI,Kochi,Junior,AI Product Analyst,23,8.49
+E00068,Quality Engineering,Pune,Mid,Automation Engineer,21,11.05
+E00069,GenAI,Chennai,Junior,AI Product Analyst,22,9.76
+E00070,Quality Engineering,Pune,Lead,Automation Engineer,24,28.87
+E00071,Quality Engineering,Hyderabad,Junior,QA Lead,62,5.69
+E00072,Data and AI,Bengaluru,Mid,Data Scientist,15,12.6
+E00073,GenAI,Hyderabad,Mid,AI Product Analyst,30,9.64
+E00074,Data and AI,Chennai,Lead,Data Engineer,8,28.71
+E00075,Data and AI,Chennai,Lead,Data Scientist,40,29.72
+E00076,Quality Engineering,Pune,Junior,Automation Engineer,48,6.07
+E00077,Data and AI,Chennai,Mid,Data Scientist,9,12.02
+E00078,Quality Engineering,Bengaluru,Junior,Automation Engineer,6,6.72
+E00079,Application Engineering,Hyderabad,Junior,Full Stack Engineer,29,7.15
+E00080,Application Engineering,Bengaluru,Lead,Full Stack Engineer,54,17.87
+E00081,Data and AI,Hyderabad,Junior,Data Scientist,29,7.0
+E00082,Quality Engineering,Chennai,Mid,Automation Engineer,22,15.65
+E00083,Quality Engineering,Chennai,Junior,Automation Engineer,35,6.89
+E00084,Application Engineering,Chennai,Junior,Software Engineer,32,5.75
+E00085,Data and AI,Bengaluru,Junior,Data Scientist,50,7.94
+E00086,Data and AI,Hyderabad,Mid,Data Engineer,104,12.0
+E00087,GenAI,Hyderabad,Mid,GenAI Engineer,34,15.2
+E00088,Quality Engineering,Kochi,Mid,QA Lead,5,11.45
+E00089,Data and AI,Chennai,Mid,Data Engineer,47,10.96
+E00090,GenAI,Hyderabad,Mid,AI Product Analyst,7,17.28
+E00091,Quality Engineering,Bengaluru,Junior,QA Lead,35,6.01
+E00092,Data and AI,Pune,Mid,Data Scientist,22,11.38
+E00093,Quality Engineering,Pune,Mid,QA Engineer,35,13.0
+E00094,Application Engineering,Pune,Junior,Software Engineer,77,6.6
+E00095,Quality Engineering,Chennai,Mid,QA Lead,38,10.19
+E00096,Data and AI,Hyderabad,Junior,Data Engineer,28,8.79
+E00097,Application Engineering,Chennai,Senior,Tech Lead,49,18.85
+E00098,Application Engineering,Pune,Junior,Full Stack Engineer,21,5.78
+E00099,Quality Engineering,Pune,Junior,Automation Engineer,13,7.55
+E00100,Quality Engineering,Bengaluru,Mid,QA Engineer,35,10.45
+E00101,Data and AI,Pune,Junior,Data Engineer,35,8.42
+E00102,Data and AI,Hyderabad,Senior,Data Engineer,24,16.2
+E00103,GenAI,Bengaluru,Senior,AI Product Analyst,36,24.21
+E00104,GenAI,Chennai,Mid,ML Engineer,27,12.01
+E00105,Quality Engineering,Kochi,Senior,QA Lead,54,15.33
+E00106,Quality Engineering,Chennai,Junior,Automation Engineer,39,6.81
+E00107,Application Engineering,Pune,Senior,Software Engineer,29,15.92
+E00108,Data and AI,Kochi,Mid,Data Engineer,82,13.1
+E00109,Quality Engineering,Hyderabad,Junior,QA Engineer,31,6.28
+E00110,Application Engineering,Pune,Mid,Tech Lead,49,12.46
+E00111,Application Engineering,Hyderabad,Junior,Tech Lead,18,7.77
+E00112,Application Engineering,Bengaluru,Junior,Tech Lead,57,5.55
+E00113,GenAI,Bengaluru,Mid,ML Engineer,59,11.9
+E00114,Quality Engineering,Chennai,Senior,Automation Engineer,49,17.82
+E00115,Application Engineering,Chennai,Junior,Full Stack Engineer,32,7.22
+E00116,Quality Engineering,Bengaluru,Senior,QA Lead,62,20.6
+E00117,Quality Engineering,Bengaluru,Senior,QA Lead,16,13.86
+E00118,GenAI,Chennai,Junior,ML Engineer,71,6.65
+E00119,Quality Engineering,Bengaluru,Mid,QA Lead,32,14.5
+E00120,Application Engineering,Chennai,Mid,Software Engineer,9,12.34
+E00121,GenAI,Bengaluru,Junior,AI Product Analyst,61,8.58
+E00122,GenAI,Bengaluru,Junior,GenAI Engineer,14,8.7
+E00123,Data and AI,Hyderabad,Mid,Data Scientist,26,18.35
+E00124,GenAI,Hyderabad,Junior,ML Engineer,4,8.38
+E00125,Data and AI,Bengaluru,Mid,Data Engineer,55,10.58
+E00126,Application Engineering,Pune,Junior,Software Engineer,18,5.25
+E00127,Quality Engineering,Chennai,Senior,QA Engineer,44,20.65
+E00128,Quality Engineering,Chennai,Mid,Automation Engineer,19,13.96
+E00129,Application Engineering,Kochi,Senior,Software Engineer,26,16.55
+E00130,Application Engineering,Chennai,Mid,Software Engineer,47,10.43
+E00131,Data and AI,Kochi,Junior,Data Scientist,5,8.47
+E00132,Quality Engineering,Bengaluru,Senior,QA Lead,78,15.27
+E00133,Quality Engineering,Chennai,Junior,QA Lead,34,7.01
+E00134,Application Engineering,Bengaluru,Junior,Full Stack Engineer,51,6.62
+E00135,Quality Engineering,Kochi,Mid,Automation Engineer,54,11.28
+E00136,GenAI,Chennai,Mid,GenAI Engineer,16,15.75
+E00137,Application Engineering,Bengaluru,Mid,Tech Lead,31,15.23
+E00138,Quality Engineering,Pune,Junior,QA Engineer,46,4.92
+E00139,GenAI,Chennai,Senior,AI Product Analyst,24,18.01
+E00140,Quality Engineering,Chennai,Mid,Automation Engineer,15,10.16
+E00141,Data and AI,Chennai,Mid,Data Engineer,29,10.76
+E00142,Data and AI,Bengaluru,Lead,Data Scientist,40,39.2
+E00143,Application Engineering,Chennai,Senior,Software Engineer,44,21.82
+E00144,Application Engineering,Hyderabad,Senior,Tech Lead,49,18.54
+E00145,Application Engineering,Chennai,Senior,Full Stack Engineer,11,19.78
+E00146,GenAI,Chennai,Mid,GenAI Engineer,17,12.05
+E00147,Quality Engineering,Hyderabad,Senior,QA Engineer,60,13.86
+E00148,Quality Engineering,Chennai,Senior,Automation Engineer,16,26.27
+E00149,Quality Engineering,Bengaluru,Mid,QA Lead,65,12.19
+E00150,Application Engineering,Bengaluru,Senior,Tech Lead,36,14.42
+E00151,Quality Engineering,Chennai,Lead,QA Engineer,48,22.17
+E00152,Application Engineering,Bengaluru,Junior,Tech Lead,37,7.52
+E00153,GenAI,Hyderabad,Mid,ML Engineer,21,15.29
+E00154,Application Engineering,Chennai,Mid,Full Stack Engineer,38,11.66
+E00155,Quality Engineering,Bengaluru,Senior,Automation Engineer,74,18.09
+E00156,Quality Engineering,Chennai,Mid,QA Lead,56,12.61
+E00157,Data and AI,Bengaluru,Lead,Data Analyst,47,33.92
+E00158,Quality Engineering,Kochi,Junior,Automation Engineer,58,5.77
+E00159,Application Engineering,Bengaluru,Lead,Software Engineer,59,26.15
+E00160,Data and AI,Chennai,Mid,Data Engineer,60,14.76
+E00161,Application Engineering,Chennai,Mid,Full Stack Engineer,51,11.49
+E00162,Quality Engineering,Hyderabad,Junior,QA Engineer,9,6.15
+E00163,GenAI,Pune,Lead,AI Product Analyst,11,23.57
+E00164,Quality Engineering,Chennai,Senior,Automation Engineer,33,18.09
+E00165,Application Engineering,Bengaluru,Lead,Software Engineer,75,26.2
+E00166,Data and AI,Bengaluru,Mid,Data Engineer,9,13.36
+E00167,Data and AI,Kochi,Senior,Data Scientist,20,20.16
+E00168,Data and AI,Pune,Junior,Data Engineer,42,7.09
+E00169,Application Engineering,Hyderabad,Senior,Full Stack Engineer,31,19.62
+E00170,Data and AI,Chennai,Mid,Data Engineer,14,16.37
+E00171,Data and AI,Bengaluru,Junior,Data Scientist,7,9.01
+E00172,Quality Engineering,Hyderabad,Lead,QA Engineer,7,25.93
+E00173,Quality Engineering,Kochi,Mid,QA Lead,25,12.26
+E00174,GenAI,Chennai,Mid,AI Product Analyst,6,12.46
+E00175,Data and AI,Pune,Junior,Data Scientist,37,5.77
+E00176,Data and AI,Chennai,Lead,Data Engineer,34,36.22
+E00177,GenAI,Hyderabad,Senior,ML Engineer,14,14.29
+E00178,Quality Engineering,Pune,Senior,QA Engineer,43,17.3
+E00179,Quality Engineering,Hyderabad,Mid,QA Lead,51,11.23
+E00180,Quality Engineering,Bengaluru,Mid,QA Lead,46,14.81
+E00181,Quality Engineering,Kochi,Mid,QA Lead,28,16.56
+E00182,Data and AI,Chennai,Mid,Data Analyst,78,10.87
+E00183,GenAI,Chennai,Mid,GenAI Engineer,12,13.7
+E00184,Application Engineering,Pune,Junior,Full Stack Engineer,41,5.06
+E00185,Quality Engineering,Hyderabad,Mid,QA Engineer,14,13.26
+E00186,Application Engineering,Hyderabad,Mid,Full Stack Engineer,8,11.56
+E00187,Application Engineering,Chennai,Mid,Software Engineer,22,13.3
+E00188,Quality Engineering,Pune,Mid,QA Engineer,5,13.81
+E00189,Application Engineering,Bengaluru,Senior,Tech Lead,47,20.43
+E00190,GenAI,Bengaluru,Lead,ML Engineer,46,33.63
+E00191,Data and AI,Chennai,Mid,Data Analyst,5,13.51
+E00192,Data and AI,Chennai,Junior,Data Engineer,86,7.1
+E00193,Quality Engineering,Bengaluru,Senior,Automation Engineer,19,25.52
+E00194,Application Engineering,Bengaluru,Junior,Tech Lead,16,7.88
+E00195,Data and AI,Bengaluru,Mid,Data Analyst,10,13.67
+E00196,Quality Engineering,Bengaluru,Senior,Automation Engineer,12,17.93
+E00197,Application Engineering,Chennai,Lead,Software Engineer,68,39.94
+E00198,Application Engineering,Pune,Mid,Tech Lead,82,10.66
+E00199,Quality Engineering,Hyderabad,Mid,QA Engineer,18,10.49
+E00200,Data and AI,Chennai,Junior,Data Analyst,56,7.8
+E00201,Quality Engineering,Pune,Senior,QA Lead,16,14.62
+E00202,Application Engineering,Chennai,Junior,Software Engineer,91,6.67
+E00203,Quality Engineering,Bengaluru,Mid,QA Lead,53,11.8
+E00204,Quality Engineering,Chennai,Junior,QA Engineer,67,5.37
+E00205,Data and AI,Bengaluru,Lead,Data Analyst,30,32.88
+E00206,Data and AI,Chennai,Senior,Data Engineer,16,16.64
+E00207,Quality Engineering,Chennai,Senior,QA Engineer,35,22.69
+E00208,Quality Engineering,Chennai,Senior,QA Engineer,59,15.93
+E00209,Data and AI,Hyderabad,Mid,Data Analyst,19,12.3
+E00210,Application Engineering,Chennai,Junior,Software Engineer,15,7.51
+E00211,Quality Engineering,Kochi,Mid,Automation Engineer,50,8.61
+E00212,GenAI,Bengaluru,Mid,GenAI Engineer,36,10.56
+E00213,GenAI,Chennai,Mid,ML Engineer,11,15.15
+E00214,Quality Engineering,Chennai,Mid,QA Engineer,15,8.34
+E00215,Data and AI,Chennai,Junior,Data Engineer,50,6.96
+E00216,Data and AI,Bengaluru,Mid,Data Engineer,22,13.04
+E00217,Quality Engineering,Chennai,Mid,QA Engineer,46,15.53
+E00218,Application Engineering,Hyderabad,Senior,Tech Lead,65,17.7
+E00219,Quality Engineering,Hyderabad,Lead,QA Engineer,76,21.72
+E00220,Application Engineering,Kochi,Junior,Software Engineer,38,7.34
+E00221,Quality Engineering,Chennai,Lead,Automation Engineer,52,21.95
+E00222,Application Engineering,Hyderabad,Lead,Tech Lead,16,28.57
+E00223,Quality Engineering,Bengaluru,Mid,Automation Engineer,34,12.2
+E00224,Data and AI,Bengaluru,Senior,Data Engineer,9,18.99
+E00225,Quality Engineering,Chennai,Senior,Automation Engineer,23,13.96
+E00226,GenAI,Bengaluru,Mid,ML Engineer,10,17.42
+E00227,GenAI,Chennai,Mid,AI Product Analyst,28,21.91
+E00228,Data and AI,Pune,Senior,Data Engineer,47,26.83
+E00229,Quality Engineering,Chennai,Junior,QA Lead,19,6.56
+E00230,Quality Engineering,Chennai,Junior,Automation Engineer,73,7.08
+E00231,Data and AI,Hyderabad,Mid,Data Analyst,55,17.1
+E00232,Quality Engineering,Chennai,Senior,QA Engineer,45,15.03
+E00233,Application Engineering,Kochi,Junior,Software Engineer,109,7.36
+E00234,Data and AI,Chennai,Senior,Data Scientist,70,19.27
+E00235,Quality Engineering,Hyderabad,Lead,QA Lead,54,21.52
+E00236,GenAI,Chennai,Junior,ML Engineer,11,8.79
+E00237,Quality Engineering,Pune,Mid,QA Lead,41,12.34
+E00238,Application Engineering,Chennai,Junior,Software Engineer,69,7.87
+E00239,Application Engineering,Chennai,Junior,Tech Lead,45,7.36
+E00240,Quality Engineering,Pune,Junior,QA Lead,8,6.23
+E00241,GenAI,Hyderabad,Junior,ML Engineer,20,8.98
+E00242,Application Engineering,Hyderabad,Mid,Full Stack Engineer,15,10.92
+E00243,Quality Engineering,Chennai,Senior,QA Engineer,12,19.69
+E00244,GenAI,Chennai,Mid,GenAI Engineer,74,12.44
+E00245,GenAI,Bengaluru,Senior,GenAI Engineer,10,22.19
+E00246,Application Engineering,Bengaluru,Mid,Tech Lead,56,11.76
+E00247,Application Engineering,Chennai,Senior,Full Stack Engineer,17,18.28
+E00248,Application Engineering,Hyderabad,Junior,Full Stack Engineer,42,5.61
+E00249,Application Engineering,Bengaluru,Senior,Software Engineer,41,16.71
+E00250,Data and AI,Chennai,Senior,Data Analyst,36,19.12
+E00251,Application Engineering,Bengaluru,Mid,Software Engineer,14,9.52
+E00252,GenAI,Hyderabad,Senior,GenAI Engineer,12,23.83
+E00253,Data and AI,Hyderabad,Mid,Data Engineer,31,15.24
+E00254,Quality Engineering,Pune,Senior,QA Lead,22,25.29
+E00255,Quality Engineering,Bengaluru,Senior,QA Lead,8,16.42
+E00256,GenAI,Chennai,Lead,ML Engineer,59,36.86
+E00257,Quality Engineering,Bengaluru,Senior,QA Lead,24,18.96
+E00258,GenAI,Hyderabad,Junior,ML Engineer,62,8.26
+E00259,Application Engineering,Bengaluru,Mid,Software Engineer,43,7.78
+E00260,Data and AI,Chennai,Lead,Data Analyst,51,32.27
+E00261,Quality Engineering,Chennai,Mid,QA Engineer,26,12.06
+E00262,Application Engineering,Hyderabad,Senior,Software Engineer,86,18.32
+E00263,Quality Engineering,Kochi,Senior,QA Lead,86,22.23
+E00264,Data and AI,Bengaluru,Lead,Data Analyst,17,25.34
+E00265,GenAI,Kochi,Mid,ML Engineer,29,14.76
+E00266,Data and AI,Bengaluru,Mid,Data Engineer,30,14.03
+E00267,Data and AI,Bengaluru,Junior,Data Analyst,12,6.68
+E00268,Quality Engineering,Hyderabad,Senior,QA Lead,5,16.17
+E00269,GenAI,Kochi,Mid,AI Product Analyst,17,15.44
+E00270,Quality Engineering,Hyderabad,Senior,Automation Engineer,16,16.17
+E00271,Data and AI,Kochi,Mid,Data Scientist,16,14.76
+E00272,Data and AI,Chennai,Junior,Data Scientist,35,5.29
+E00273,Quality Engineering,Hyderabad,Junior,QA Engineer,18,9.01
+E00274,Application Engineering,Chennai,Mid,Software Engineer,23,12.56
+E00275,Quality Engineering,Chennai,Senior,QA Lead,5,13.23
+E00276,Application Engineering,Chennai,Mid,Tech Lead,25,10.91
+E00277,Application Engineering,Hyderabad,Mid,Tech Lead,72,11.56
+E00278,Data and AI,Pune,Mid,Data Analyst,33,16.3
+E00279,Data and AI,Chennai,Mid,Data Engineer,65,15.08
+E00280,Application Engineering,Bengaluru,Senior,Software Engineer,13,18.91
+E00281,Quality Engineering,Bengaluru,Junior,Automation Engineer,8,6.84
+E00282,Data and AI,Hyderabad,Mid,Data Engineer,21,13.71
+E00283,Application Engineering,Bengaluru,Lead,Software Engineer,21,25.61
+E00284,Application Engineering,Chennai,Mid,Tech Lead,17,12.85
+E00285,Application Engineering,Chennai,Junior,Tech Lead,15,7.58
+E00286,Quality Engineering,Chennai,Junior,Automation Engineer,37,6.53
+E00287,Quality Engineering,Chennai,Mid,QA Engineer,68,11.74
+E00288,Data and AI,Hyderabad,Senior,Data Scientist,65,26.96
+E00289,Quality Engineering,Chennai,Junior,Automation Engineer,15,6.87
+E00290,Data and AI,Chennai,Mid,Data Scientist,34,12.12
+E00291,Quality Engineering,Bengaluru,Mid,Automation Engineer,73,12.13
+E00292,Data and AI,Bengaluru,Mid,Data Engineer,18,10.74
+E00293,Data and AI,Chennai,Senior,Data Scientist,26,17.33
+E00294,Application Engineering,Bengaluru,Mid,Full Stack Engineer,9,9.53
+E00295,Data and AI,Chennai,Senior,Data Analyst,56,22.31
+E00296,Data and AI,Bengaluru,Mid,Data Analyst,41,13.86
+E00297,Application Engineering,Bengaluru,Mid,Software Engineer,45,9.66
+E00298,Data and AI,Chennai,Junior,Data Scientist,5,8.03
+E00299,Application Engineering,Bengaluru,Senior,Tech Lead,20,12.97
+E00300,GenAI,Kochi,Junior,GenAI Engineer,52,8.21
+E00301,Quality Engineering,Hyderabad,Mid,QA Lead,19,13.48
+E00302,Quality Engineering,Chennai,Mid,QA Engineer,43,9.68
+E00303,Quality Engineering,Hyderabad,Mid,QA Lead,44,7.37
+E00304,GenAI,Bengaluru,Senior,GenAI Engineer,19,23.6
+E00305,Quality Engineering,Hyderabad,Mid,Automation Engineer,40,10.76
+E00306,Quality Engineering,Kochi,Junior,Automation Engineer,38,6.97
+E00307,Application Engineering,Pune,Senior,Full Stack Engineer,20,22.52
+E00308,Quality Engineering,Hyderabad,Junior,Automation Engineer,13,6.48
+E00309,Quality Engineering,Chennai,Junior,QA Lead,41,8.39
+E00310,Quality Engineering,Hyderabad,Mid,QA Engineer,50,10.16
+E00311,Quality Engineering,Chennai,Mid,QA Lead,8,10.22
+E00312,Data and AI,Bengaluru,Mid,Data Scientist,46,10.09
+E00313,Data and AI,Chennai,Mid,Data Scientist,32,11.89
+E00314,Application Engineering,Bengaluru,Lead,Tech Lead,27,26.6
+E00315,Quality Engineering,Chennai,Lead,QA Engineer,50,33.49
+E00316,Data and AI,Bengaluru,Junior,Data Analyst,52,6.55
+E00317,Data and AI,Hyderabad,Junior,Data Scientist,62,7.06
+E00318,Application Engineering,Bengaluru,Mid,Tech Lead,58,12.37
+E00319,Data and AI,Bengaluru,Junior,Data Engineer,11,5.9
+E00320,Quality Engineering,Chennai,Junior,QA Lead,52,5.28
+E00321,Application Engineering,Chennai,Junior,Full Stack Engineer,35,7.04
+E00322,Quality Engineering,Hyderabad,Junior,Automation Engineer,49,6.63
+E00323,Data and AI,Chennai,Mid,Data Analyst,59,11.88
+E00324,Data and AI,Chennai,Junior,Data Engineer,4,7.24
+E00325,Quality Engineering,Hyderabad,Senior,QA Lead,82,16.89
+E00326,GenAI,Chennai,Mid,GenAI Engineer,11,11.05
+E00327,Quality Engineering,Bengaluru,Senior,Automation Engineer,17,15.28
+E00328,Data and AI,Chennai,Junior,Data Scientist,11,6.56
+E00329,Quality Engineering,Chennai,Lead,QA Engineer,58,31.59
+E00330,Quality Engineering,Hyderabad,Lead,QA Engineer,19,30.75
+E00331,Data and AI,Kochi,Mid,Data Analyst,18,11.38
+E00332,Application Engineering,Bengaluru,Senior,Full Stack Engineer,37,21.49
+E00333,Application Engineering,Hyderabad,Junior,Full Stack Engineer,13,5.85
+E00334,Data and AI,Hyderabad,Senior,Data Engineer,39,17.9
+E00335,Data and AI,Chennai,Mid,Data Analyst,8,11.42
+E00336,Data and AI,Chennai,Junior,Data Analyst,120,7.05
+E00337,Quality Engineering,Bengaluru,Mid,QA Lead,33,9.85
+E00338,Application Engineering,Hyderabad,Junior,Tech Lead,35,6.97
+E00339,Data and AI,Chennai,Junior,Data Analyst,10,9.56
+E00340,Application Engineering,Kochi,Senior,Full Stack Engineer,21,14.71
+E00341,GenAI,Chennai,Mid,AI Product Analyst,26,15.02
+E00342,Data and AI,Pune,Mid,Data Engineer,50,13.91
+E00343,Quality Engineering,Kochi,Mid,QA Lead,37,11.31
+E00344,Data and AI,Pune,Mid,Data Engineer,21,14.92
+E00345,Quality Engineering,Chennai,Senior,QA Engineer,14,18.32
+E00346,GenAI,Chennai,Mid,AI Product Analyst,38,15.77
+E00347,Data and AI,Hyderabad,Junior,Data Analyst,25,4.83
+E00348,Quality Engineering,Kochi,Mid,QA Engineer,8,11.2
+E00349,Quality Engineering,Chennai,Junior,QA Lead,17,8.06
+E00350,Data and AI,Bengaluru,Senior,Data Scientist,10,21.13
+E00351,Data and AI,Pune,Junior,Data Analyst,23,6.59
+E00352,Application Engineering,Chennai,Mid,Tech Lead,65,10.97
+E00353,Application Engineering,Hyderabad,Senior,Tech Lead,8,20.11
+E00354,Quality Engineering,Hyderabad,Junior,Automation Engineer,39,7.98
+E00355,Quality Engineering,Chennai,Junior,Automation Engineer,14,5.85
+E00356,Data and AI,Chennai,Senior,Data Scientist,6,20.1
+E00357,GenAI,Bengaluru,Mid,ML Engineer,29,9.7
+E00358,Quality Engineering,Hyderabad,Lead,QA Engineer,41,26.86
+E00359,GenAI,Chennai,Lead,ML Engineer,83,34.72
+E00360,Data and AI,Chennai,Junior,Data Analyst,17,5.74
+E00361,GenAI,Pune,Senior,AI Product Analyst,12,23.44
+E00362,Application Engineering,Bengaluru,Mid,Tech Lead,24,12.76
+E00363,Data and AI,Kochi,Lead,Data Analyst,33,35.46
+E00364,Data and AI,Chennai,Mid,Data Analyst,34,14.68
+E00365,Data and AI,Chennai,Lead,Data Engineer,27,26.97
+E00366,Quality Engineering,Bengaluru,Mid,QA Lead,107,8.04
+E00367,Data and AI,Hyderabad,Mid,Data Analyst,11,12.8
+E00368,Data and AI,Bengaluru,Senior,Data Engineer,70,18.77
+E00369,Quality Engineering,Chennai,Senior,QA Lead,55,17.58
+E00370,GenAI,Chennai,Mid,ML Engineer,6,9.48
+E00371,Quality Engineering,Pune,Mid,QA Engineer,40,12.36
+E00372,Data and AI,Bengaluru,Junior,Data Scientist,66,7.45
+E00373,Application Engineering,Chennai,Senior,Tech Lead,53,23.5
+E00374,Application Engineering,Hyderabad,Mid,Software Engineer,24,9.44
+E00375,Data and AI,Chennai,Mid,Data Engineer,31,9.18
+E00376,Application Engineering,Chennai,Mid,Software Engineer,42,9.8
+E00377,Application Engineering,Hyderabad,Mid,Software Engineer,32,13.58
+E00378,Data and AI,Chennai,Senior,Data Analyst,10,25.64
+E00379,Quality Engineering,Bengaluru,Junior,QA Engineer,4,6.56
+E00380,Quality Engineering,Pune,Senior,Automation Engineer,63,27.04
+E00381,GenAI,Pune,Junior,AI Product Analyst,38,8.23
+E00382,Application Engineering,Bengaluru,Junior,Software Engineer,26,7.36
+E00383,Application Engineering,Chennai,Junior,Full Stack Engineer,68,6.2
+E00384,Quality Engineering,Chennai,Mid,Automation Engineer,37,11.17
+E00385,Data and AI,Hyderabad,Lead,Data Engineer,82,26.8
+E00386,Application Engineering,Chennai,Junior,Software Engineer,42,8.26
+E00387,Application Engineering,Chennai,Junior,Tech Lead,52,5.54
+E00388,Data and AI,Kochi,Junior,Data Scientist,77,7.32
+E00389,Data and AI,Chennai,Junior,Data Analyst,30,6.58
+E00390,Quality Engineering,Kochi,Senior,QA Engineer,43,16.32
+E00391,Data and AI,Hyderabad,Senior,Data Scientist,60,16.93
+E00392,Application Engineering,Chennai,Junior,Tech Lead,19,7.8
+E00393,Data and AI,Kochi,Junior,Data Analyst,18,9.25
+E00394,Application Engineering,Chennai,Mid,Software Engineer,25,14.55
+E00395,GenAI,Chennai,Lead,ML Engineer,7,38.82
+E00396,Quality Engineering,Chennai,Junior,QA Lead,27,6.46
+E00397,Application Engineering,Bengaluru,Senior,Software Engineer,37,14.56
+E00398,Quality Engineering,Pune,Mid,Automation Engineer,13,10.11
+E00399,Data and AI,Hyderabad,Mid,Data Scientist,76,12.79
+E00400,Application Engineering,Pune,Junior,Tech Lead,30,6.55
+E00401,Application Engineering,Bengaluru,Senior,Software Engineer,96,21.75
+E00402,GenAI,Bengaluru,Senior,ML Engineer,65,19.62
+E00403,Data and AI,Bengaluru,Junior,Data Analyst,4,7.3
+E00404,Data and AI,Hyderabad,Lead,Data Engineer,33,27.69
+E00405,Quality Engineering,Bengaluru,Lead,QA Engineer,65,32.69
+E00406,Data and AI,Chennai,Lead,Data Scientist,77,32.26
+E00407,GenAI,Pune,Senior,ML Engineer,43,16.63
+E00408,Quality Engineering,Kochi,Senior,Automation Engineer,10,20.12
+E00409,Quality Engineering,Bengaluru,Mid,QA Engineer,36,9.89
+E00410,Application Engineering,Bengaluru,Mid,Full Stack Engineer,7,10.54
+E00411,GenAI,Kochi,Senior,GenAI Engineer,26,28.74
+E00412,Quality Engineering,Chennai,Senior,Automation Engineer,26,15.85
+E00413,GenAI,Chennai,Mid,AI Product Analyst,26,13.89
+E00414,Quality Engineering,Bengaluru,Senior,QA Lead,9,17.55
+E00415,Data and AI,Chennai,Junior,Data Engineer,18,7.76
+E00416,Quality Engineering,Chennai,Lead,QA Engineer,32,22.73
+E00417,Quality Engineering,Bengaluru,Junior,Automation Engineer,21,4.74
+E00418,Quality Engineering,Kochi,Mid,QA Lead,6,8.75
+E00419,GenAI,Pune,Lead,GenAI Engineer,27,41.66
+E00420,Data and AI,Chennai,Mid,Data Engineer,31,14.07
+E00421,Quality Engineering,Hyderabad,Senior,Automation Engineer,31,18.89
+E00422,Data and AI,Kochi,Mid,Data Analyst,51,15.12
+E00423,Quality Engineering,Chennai,Mid,QA Engineer,67,9.85
+E00424,Data and AI,Chennai,Junior,Data Scientist,26,6.24
+E00425,Quality Engineering,Bengaluru,Junior,QA Lead,63,5.52
+E00426,Application Engineering,Chennai,Lead,Tech Lead,16,29.24
+E00427,Quality Engineering,Chennai,Mid,QA Lead,51,12.71
+E00428,Data and AI,Chennai,Senior,Data Analyst,2,13.49
+E00429,Quality Engineering,Pune,Mid,Automation Engineer,17,9.97
+E00430,Quality Engineering,Hyderabad,Lead,QA Lead,18,30.63
+E00431,Data and AI,Pune,Junior,Data Analyst,2,7.8
+E00432,Data and AI,Bengaluru,Mid,Data Analyst,44,11.02
+E00433,Quality Engineering,Chennai,Lead,Automation Engineer,30,27.83
+E00434,Application Engineering,Kochi,Junior,Tech Lead,21,6.77
+E00435,Data and AI,Hyderabad,Lead,Data Scientist,89,34.67
+E00436,Data and AI,Bengaluru,Mid,Data Analyst,46,14.09
+E00437,Data and AI,Chennai,Mid,Data Engineer,11,14.6
+E00438,Data and AI,Bengaluru,Junior,Data Analyst,9,6.25
+E00439,Quality Engineering,Hyderabad,Lead,QA Lead,40,32.32
+E00440,Application Engineering,Pune,Mid,Full Stack Engineer,37,10.56
+E00441,Quality Engineering,Chennai,Senior,QA Lead,12,14.49
+E00442,Quality Engineering,Pune,Lead,QA Lead,21,22.01
+E00443,Application Engineering,Bengaluru,Senior,Full Stack Engineer,56,18.56
+E00444,Data and AI,Hyderabad,Senior,Data Engineer,52,20.33
+E00445,Quality Engineering,Chennai,Junior,QA Lead,68,8.58
+E00446,Data and AI,Chennai,Mid,Data Engineer,41,13.17
+E00447,Quality Engineering,Bengaluru,Mid,Automation Engineer,34,19.39
+E00448,Data and AI,Chennai,Mid,Data Engineer,33,12.37
+E00449,Data and AI,Pune,Mid,Data Analyst,33,14.24
+E00450,Quality Engineering,Bengaluru,Mid,Automation Engineer,34,9.9
+E00451,Data and AI,Hyderabad,Senior,Data Engineer,14,20.82
+E00452,Data and AI,Bengaluru,Senior,Data Engineer,10,26.0
+E00453,GenAI,Chennai,Junior,ML Engineer,4,5.36
+E00454,Quality Engineering,Hyderabad,Lead,Automation Engineer,15,23.56
+E00455,Application Engineering,Bengaluru,Senior,Full Stack Engineer,27,15.17
+E00456,Quality Engineering,Bengaluru,Junior,QA Engineer,35,7.05
+E00457,Quality Engineering,Bengaluru,Mid,Automation Engineer,54,14.65
+E00458,Quality Engineering,Pune,Lead,Automation Engineer,18,31.5
+E00459,Data and AI,Kochi,Mid,Data Scientist,49,10.47
+E00460,Quality Engineering,Chennai,Mid,QA Lead,21,9.98
+E00461,Data and AI,Bengaluru,Mid,Data Engineer,36,13.24
+E00462,Quality Engineering,Bengaluru,Mid,Automation Engineer,29,10.69
+E00463,GenAI,Hyderabad,Senior,GenAI Engineer,34,30.79
+E00464,Quality Engineering,Hyderabad,Senior,QA Engineer,12,13.54
+E00465,Quality Engineering,Hyderabad,Senior,QA Lead,29,20.76
+E00466,Quality Engineering,Hyderabad,Mid,QA Engineer,32,10.32
+E00467,GenAI,Hyderabad,Mid,GenAI Engineer,15,8.8
+E00468,Quality Engineering,Kochi,Junior,QA Lead,43,5.55
+E00469,Application Engineering,Pune,Junior,Full Stack Engineer,81,5.81
+E00470,Quality Engineering,Bengaluru,Mid,QA Lead,41,15.02
+E00471,Data and AI,Chennai,Lead,Data Scientist,34,28.87
+E00472,Quality Engineering,Bengaluru,Mid,Automation Engineer,27,14.01
+E00473,Quality Engineering,Bengaluru,Mid,QA Lead,71,9.66
+E00474,Application Engineering,Chennai,Junior,Full Stack Engineer,68,6.51
+E00475,Quality Engineering,Chennai,Mid,QA Engineer,17,9.91
+E00476,Data and AI,Chennai,Senior,Data Engineer,14,19.05
+E00477,GenAI,Pune,Mid,AI Product Analyst,54,12.83
+E00478,Application Engineering,Chennai,Junior,Tech Lead,27,7.05
+E00479,Data and AI,Bengaluru,Senior,Data Engineer,36,20.16
+E00480,Application Engineering,Chennai,Mid,Tech Lead,6,14.39
+E00481,Application Engineering,Chennai,Senior,Software Engineer,17,13.77
+E00482,Data and AI,Chennai,Junior,Data Engineer,33,9.37
+E00483,Application Engineering,Hyderabad,Junior,Software Engineer,52,8.64
+E00484,GenAI,Chennai,Mid,GenAI Engineer,17,11.76
+E00485,Quality Engineering,Chennai,Junior,QA Lead,4,6.04
+E00486,Quality Engineering,Chennai,Junior,Automation Engineer,14,8.55
+E00487,Quality Engineering,Bengaluru,Senior,QA Engineer,44,21.64
+E00488,Application Engineering,Chennai,Mid,Full Stack Engineer,49,12.3
+E00489,Quality Engineering,Bengaluru,Mid,QA Engineer,10,9.08
+E00490,Application Engineering,Chennai,Lead,Full Stack Engineer,9,26.28
+E00491,Data and AI,Pune,Mid,Data Analyst,13,12.16
+E00492,Quality Engineering,Chennai,Mid,QA Engineer,31,9.26
+E00493,Data and AI,Bengaluru,Mid,Data Analyst,13,15.09
+E00494,GenAI,Bengaluru,Mid,AI Product Analyst,15,14.81
+E00495,Quality Engineering,Bengaluru,Mid,Automation Engineer,49,10.88
+E00496,Quality Engineering,Chennai,Junior,Automation Engineer,40,5.58
+E00497,Quality Engineering,Pune,Junior,QA Lead,14,6.38
+E00498,GenAI,Bengaluru,Lead,GenAI Engineer,5,36.37
+E00499,Application Engineering,Hyderabad,Mid,Full Stack Engineer,15,10.9
+E00500,Quality Engineering,Bengaluru,Junior,QA Lead,22,5.38
+E00501,Quality Engineering,Chennai,Junior,QA Engineer,39,6.54
+E00502,Application Engineering,Hyderabad,Junior,Software Engineer,5,8.55
+E00503,Quality Engineering,Chennai,Junior,Automation Engineer,12,4.05
+E00504,Quality Engineering,Bengaluru,Junior,Automation Engineer,68,6.15
+E00505,Data and AI,Hyderabad,Lead,Data Analyst,49,34.38
+E00506,Data and AI,Bengaluru,Junior,Data Engineer,48,4.67
+E00507,Application Engineering,Bengaluru,Mid,Tech Lead,11,14.36
+E00508,Quality Engineering,Bengaluru,Junior,Automation Engineer,26,6.88
+E00509,GenAI,Chennai,Mid,AI Product Analyst,29,16.15
+E00510,Application Engineering,Kochi,Mid,Tech Lead,2,13.66
+E00511,Quality Engineering,Bengaluru,Senior,Automation Engineer,27,14.6
+E00512,Quality Engineering,Bengaluru,Senior,QA Engineer,28,14.21
+E00513,Quality Engineering,Bengaluru,Senior,QA Lead,34,18.49
+E00514,GenAI,Pune,Junior,GenAI Engineer,27,7.16
+E00515,GenAI,Hyderabad,Junior,GenAI Engineer,15,8.56
+E00516,Data and AI,Kochi,Junior,Data Scientist,7,5.98
+E00517,Data and AI,Hyderabad,Mid,Data Engineer,49,16.03
+E00518,Quality Engineering,Bengaluru,Mid,QA Lead,3,7.74
+E00519,Application Engineering,Pune,Senior,Tech Lead,13,15.6
+E00520,Application Engineering,Pune,Junior,Tech Lead,11,6.21
+E00521,Quality Engineering,Chennai,Mid,QA Lead,29,10.66
+E00522,Quality Engineering,Chennai,Mid,Automation Engineer,18,9.48
+E00523,Application Engineering,Hyderabad,Mid,Full Stack Engineer,99,10.49
+E00524,Quality Engineering,Hyderabad,Senior,QA Lead,15,11.91
+E00525,Quality Engineering,Chennai,Junior,QA Lead,63,5.28
+E00526,Quality Engineering,Kochi,Junior,Automation Engineer,26,5.12
+E00527,Quality Engineering,Chennai,Junior,Automation Engineer,22,6.13
+E00528,Application Engineering,Chennai,Junior,Software Engineer,34,7.42
+E00529,Data and AI,Bengaluru,Junior,Data Analyst,21,10.58
+E00530,GenAI,Chennai,Lead,GenAI Engineer,11,38.43
+E00531,Application Engineering,Kochi,Mid,Tech Lead,15,11.47
+E00532,Application Engineering,Bengaluru,Junior,Full Stack Engineer,25,8.32
+E00533,Data and AI,Hyderabad,Lead,Data Analyst,16,30.57
+E00534,Quality Engineering,Chennai,Junior,Automation Engineer,37,6.32
+E00535,Data and AI,Chennai,Junior,Data Scientist,54,4.91
+E00536,Application Engineering,Hyderabad,Junior,Software Engineer,65,6.16
+E00537,Application Engineering,Chennai,Mid,Tech Lead,22,13.26
+E00538,Data and AI,Chennai,Lead,Data Engineer,33,29.77
+E00539,Application Engineering,Bengaluru,Junior,Full Stack Engineer,12,6.61
+E00540,Quality Engineering,Pune,Mid,QA Engineer,47,10.87
+E00541,GenAI,Pune,Mid,AI Product Analyst,16,12.55
+E00542,Quality Engineering,Bengaluru,Junior,QA Engineer,52,6.67
+E00543,Quality Engineering,Chennai,Junior,Automation Engineer,42,5.77
+E00544,Data and AI,Bengaluru,Mid,Data Engineer,30,10.9
+E00545,GenAI,Hyderabad,Mid,ML Engineer,9,10.96
+E00546,Data and AI,Pune,Senior,Data Scientist,27,23.95
+E00547,Application Engineering,Bengaluru,Junior,Tech Lead,8,7.04
+E00548,GenAI,Kochi,Senior,AI Product Analyst,32,24.74
+E00549,Data and AI,Kochi,Junior,Data Engineer,90,6.3
+E00550,Application Engineering,Bengaluru,Junior,Full Stack Engineer,18,7.41
+E00551,Quality Engineering,Hyderabad,Lead,QA Lead,20,17.95
+E00552,Application Engineering,Chennai,Mid,Full Stack Engineer,57,9.65
+E00553,Data and AI,Bengaluru,Senior,Data Analyst,14,25.92
+E00554,Data and AI,Hyderabad,Senior,Data Scientist,14,19.5
+E00555,Data and AI,Hyderabad,Junior,Data Scientist,36,8.13
+E00556,Quality Engineering,Hyderabad,Lead,QA Engineer,66,23.9
+E00557,Quality Engineering,Chennai,Lead,QA Engineer,21,37.41
+E00558,GenAI,Pune,Mid,GenAI Engineer,14,12.28
+E00559,Application Engineering,Hyderabad,Senior,Software Engineer,4,21.98
+E00560,Quality Engineering,Bengaluru,Junior,QA Lead,41,7.35
+E00561,Application Engineering,Bengaluru,Senior,Software Engineer,83,21.79
+E00562,Application Engineering,Pune,Mid,Tech Lead,79,13.81
+E00563,GenAI,Kochi,Lead,GenAI Engineer,17,46.9
+E00564,Data and AI,Bengaluru,Mid,Data Engineer,15,17.48
+E00565,Data and AI,Chennai,Mid,Data Analyst,9,11.62
+E00566,Quality Engineering,Bengaluru,Junior,Automation Engineer,14,5.02
+E00567,Quality Engineering,Chennai,Junior,Automation Engineer,81,7.43
+E00568,Quality Engineering,Chennai,Junior,Automation Engineer,18,4.65
+E00569,Quality Engineering,Hyderabad,Lead,QA Lead,26,29.58
+E00570,GenAI,Hyderabad,Senior,AI Product Analyst,13,19.57
+E00571,GenAI,Bengaluru,Mid,ML Engineer,64,16.68
+E00572,Application Engineering,Pune,Mid,Full Stack Engineer,35,9.87
+E00573,Application Engineering,Hyderabad,Junior,Full Stack Engineer,60,5.46
+E00574,Application Engineering,Bengaluru,Lead,Full Stack Engineer,25,28.52
+E00575,Data and AI,Pune,Junior,Data Analyst,9,9.05
+E00576,Quality Engineering,Hyderabad,Mid,Automation Engineer,34,9.44
+E00577,Application Engineering,Kochi,Lead,Full Stack Engineer,50,22.33
+E00578,Application Engineering,Hyderabad,Mid,Tech Lead,26,9.5
+E00579,Quality Engineering,Bengaluru,Junior,Automation Engineer,6,5.82
+E00580,Quality Engineering,Bengaluru,Junior,QA Engineer,32,8.77
+E00581,Application Engineering,Pune,Junior,Software Engineer,30,4.42
+E00582,Application Engineering,Chennai,Mid,Software Engineer,23,6.59
+E00583,Application Engineering,Kochi,Mid,Tech Lead,10,13.88
+E00584,Quality Engineering,Pune,Junior,QA Lead,22,6.95
+E00585,Data and AI,Chennai,Mid,Data Scientist,19,11.03
+E00586,Quality Engineering,Hyderabad,Junior,QA Engineer,3,6.5
+E00587,Quality Engineering,Chennai,Lead,Automation Engineer,53,29.39
+E00588,Quality Engineering,Chennai,Lead,QA Engineer,36,21.17
+E00589,Quality Engineering,Bengaluru,Junior,Automation Engineer,33,8.75
+E00590,Data and AI,Pune,Senior,Data Scientist,38,22.44
+E00591,Quality Engineering,Chennai,Senior,QA Lead,26,21.23
+E00592,Application Engineering,Bengaluru,Senior,Tech Lead,40,14.0
+E00593,Data and AI,Bengaluru,Junior,Data Scientist,23,7.67
+E00594,Application Engineering,Bengaluru,Junior,Software Engineer,41,8.34
+E00595,GenAI,Pune,Junior,GenAI Engineer,30,6.65
+E00596,Application Engineering,Pune,Junior,Software Engineer,40,6.26
+E00597,Data and AI,Hyderabad,Lead,Data Engineer,26,29.72
+E00598,Application Engineering,Chennai,Junior,Full Stack Engineer,16,5.29
+E00599,Quality Engineering,Bengaluru,Junior,QA Lead,67,7.35
+E00600,Quality Engineering,Bengaluru,Junior,QA Engineer,42,8.59
+E00601,Application Engineering,Hyderabad,Junior,Full Stack Engineer,35,3.91
+E00602,Quality Engineering,Pune,Junior,QA Lead,22,6.96
+E00603,Application Engineering,Pune,Mid,Software Engineer,17,10.07
+E00604,Application Engineering,Chennai,Mid,Full Stack Engineer,42,8.33
+E00605,Application Engineering,Bengaluru,Senior,Software Engineer,17,13.12
+E00606,Application Engineering,Hyderabad,Lead,Software Engineer,33,23.01
+E00607,Quality Engineering,Chennai,Junior,Automation Engineer,28,9.66
+E00608,Data and AI,Chennai,Mid,Data Analyst,120,10.85
+E00609,Quality Engineering,Bengaluru,Senior,QA Engineer,33,13.9
+E00610,Quality Engineering,Chennai,Junior,QA Engineer,30,6.82
+E00611,Application Engineering,Bengaluru,Mid,Software Engineer,46,10.88
+E00612,Quality Engineering,Bengaluru,Mid,QA Engineer,32,10.47
+E00613,Quality Engineering,Kochi,Mid,QA Engineer,23,17.78
+E00614,Quality Engineering,Hyderabad,Mid,Automation Engineer,27,11.66
+E00615,Data and AI,Hyderabad,Senior,Data Engineer,67,28.75
+E00616,Application Engineering,Chennai,Mid,Software Engineer,20,12.13
+E00617,Application Engineering,Bengaluru,Senior,Full Stack Engineer,95,19.29
+E00618,Data and AI,Bengaluru,Mid,Data Scientist,64,11.27
+E00619,GenAI,Chennai,Junior,ML Engineer,9,8.52
+E00620,Application Engineering,Bengaluru,Lead,Software Engineer,86,24.81
+E00621,Data and AI,Pune,Mid,Data Scientist,27,14.52
+E00622,Data and AI,Chennai,Mid,Data Scientist,66,9.7
+E00623,Data and AI,Chennai,Junior,Data Engineer,54,8.01
+E00624,Application Engineering,Chennai,Junior,Tech Lead,30,5.34
+E00625,Quality Engineering,Chennai,Mid,Automation Engineer,16,12.04
+E00626,Data and AI,Chennai,Mid,Data Engineer,24,11.37
+E00627,Application Engineering,Chennai,Junior,Full Stack Engineer,9,5.19
+E00628,GenAI,Kochi,Lead,GenAI Engineer,32,26.14
+E00629,Quality Engineering,Chennai,Mid,QA Engineer,3,9.58
+E00630,GenAI,Chennai,Mid,GenAI Engineer,24,14.45
+E00631,Data and AI,Kochi,Mid,Data Analyst,25,15.37
+E00632,Data and AI,Chennai,Mid,Data Engineer,23,13.59
+E00633,Quality Engineering,Hyderabad,Senior,Automation Engineer,35,15.63
+E00634,Quality Engineering,Chennai,Mid,Automation Engineer,27,9.03
+E00635,Quality Engineering,Chennai,Mid,Automation Engineer,40,16.2
+E00636,Data and AI,Chennai,Mid,Data Scientist,24,13.82
+E00637,Quality Engineering,Pune,Junior,QA Engineer,21,6.93
+E00638,GenAI,Bengaluru,Junior,GenAI Engineer,42,7.81
+E00639,Quality Engineering,Bengaluru,Junior,QA Engineer,27,6.92
+E00640,GenAI,Hyderabad,Mid,AI Product Analyst,47,15.21
+E00641,Quality Engineering,Bengaluru,Mid,QA Engineer,6,11.41
+E00642,Application Engineering,Kochi,Junior,Tech Lead,48,4.23
+E00643,Application Engineering,Kochi,Mid,Software Engineer,45,10.93
+E00644,Data and AI,Bengaluru,Mid,Data Analyst,36,11.38
+E00645,Quality Engineering,Bengaluru,Mid,Automation Engineer,54,15.5
+E00646,Quality Engineering,Bengaluru,Mid,QA Lead,27,12.95
+E00647,Application Engineering,Chennai,Lead,Tech Lead,32,27.06
+E00648,Data and AI,Hyderabad,Mid,Data Analyst,17,14.42
+E00649,Application Engineering,Pune,Mid,Full Stack Engineer,32,10.48
+E00650,Application Engineering,Pune,Junior,Full Stack Engineer,30,6.98
+E00651,Data and AI,Chennai,Lead,Data Scientist,56,28.25
+E00652,GenAI,Chennai,Mid,GenAI Engineer,4,15.01
+E00653,Quality Engineering,Hyderabad,Lead,QA Lead,33,30.49
+E00654,Application Engineering,Chennai,Senior,Software Engineer,55,25.13
+E00655,Quality Engineering,Hyderabad,Mid,QA Engineer,4,12.55
+E00656,Data and AI,Pune,Mid,Data Analyst,16,15.28
+E00657,GenAI,Hyderabad,Mid,AI Product Analyst,27,13.61
+E00658,Quality Engineering,Chennai,Mid,Automation Engineer,38,12.28
+E00659,GenAI,Bengaluru,Mid,GenAI Engineer,10,12.61
+E00660,Quality Engineering,Hyderabad,Junior,QA Engineer,58,7.19
+E00661,Quality Engineering,Pune,Senior,Automation Engineer,19,16.02
+E00662,GenAI,Chennai,Senior,ML Engineer,60,21.77
+E00663,Application Engineering,Kochi,Mid,Tech Lead,29,12.82
+E00664,GenAI,Chennai,Senior,AI Product Analyst,39,22.59
+E00665,Quality Engineering,Pune,Junior,Automation Engineer,19,6.34
+E00666,Quality Engineering,Bengaluru,Mid,Automation Engineer,48,8.74
+E00667,Quality Engineering,Chennai,Mid,QA Engineer,24,13.1
+E00668,GenAI,Bengaluru,Senior,ML Engineer,29,22.94
+E00669,Quality Engineering,Hyderabad,Senior,QA Lead,22,21.95
+E00670,Quality Engineering,Bengaluru,Mid,Automation Engineer,7,15.66
+E00671,Quality Engineering,Pune,Junior,QA Engineer,60,8.94
+E00672,GenAI,Bengaluru,Mid,GenAI Engineer,27,16.4
+E00673,Application Engineering,Hyderabad,Mid,Tech Lead,40,20.05
+E00674,Data and AI,Pune,Senior,Data Scientist,48,25.68
+E00675,Data and AI,Chennai,Senior,Data Engineer,22,21.69
+E00676,Quality Engineering,Kochi,Mid,Automation Engineer,110,14.96
+E00677,Quality Engineering,Bengaluru,Mid,QA Engineer,27,12.58
+E00678,Application Engineering,Chennai,Junior,Software Engineer,45,6.58
+E00679,Data and AI,Chennai,Junior,Data Engineer,79,6.19
+E00680,Application Engineering,Bengaluru,Mid,Software Engineer,20,13.1
+E00681,GenAI,Hyderabad,Senior,ML Engineer,8,21.89
+E00682,Quality Engineering,Chennai,Senior,QA Lead,45,15.6
+E00683,Data and AI,Bengaluru,Junior,Data Analyst,22,10.47
+E00684,GenAI,Chennai,Mid,GenAI Engineer,9,20.72
+E00685,Data and AI,Bengaluru,Senior,Data Analyst,48,17.38
+E00686,GenAI,Chennai,Lead,AI Product Analyst,46,37.01
+E00687,Data and AI,Hyderabad,Mid,Data Engineer,5,8.04
+E00688,Quality Engineering,Bengaluru,Senior,QA Lead,103,15.04
+E00689,Quality Engineering,Chennai,Senior,Automation Engineer,4,16.13
+E00690,Data and AI,Chennai,Mid,Data Engineer,39,12.71
+E00691,Data and AI,Chennai,Junior,Data Analyst,55,6.1
+E00692,Data and AI,Pune,Mid,Data Analyst,11,14.1
+E00693,Data and AI,Chennai,Mid,Data Scientist,36,13.36
+E00694,Application Engineering,Pune,Junior,Tech Lead,28,7.2
+E00695,Quality Engineering,Chennai,Lead,Automation Engineer,57,31.29
+E00696,Application Engineering,Pune,Mid,Tech Lead,120,8.83
+E00697,GenAI,Hyderabad,Mid,ML Engineer,20,13.62
+E00698,Data and AI,Kochi,Mid,Data Analyst,17,9.26
+E00699,Data and AI,Pune,Mid,Data Engineer,28,10.1
+E00700,Quality Engineering,Hyderabad,Lead,QA Lead,23,22.66
+E00701,GenAI,Chennai,Mid,GenAI Engineer,17,15.46
+E00702,Data and AI,Chennai,Mid,Data Analyst,34,10.73
+E00703,GenAI,Hyderabad,Junior,ML Engineer,16,8.51
+E00704,GenAI,Hyderabad,Mid,GenAI Engineer,59,11.44
+E00705,Data and AI,Kochi,Junior,Data Scientist,6,5.58
+E00706,Quality Engineering,Chennai,Lead,Automation Engineer,74,27.79
+E00707,Application Engineering,Chennai,Senior,Software Engineer,40,16.89
+E00708,Quality Engineering,Hyderabad,Mid,QA Lead,40,11.37
+E00709,GenAI,Pune,Lead,ML Engineer,20,30.06
+E00710,Quality Engineering,Hyderabad,Senior,Automation Engineer,16,19.06
+E00711,Application Engineering,Chennai,Mid,Full Stack Engineer,38,10.06
+E00712,Data and AI,Pune,Senior,Data Analyst,86,14.03
+E00713,Application Engineering,Hyderabad,Junior,Software Engineer,3,6.15
+E00714,Quality Engineering,Bengaluru,Senior,QA Lead,26,16.72
+E00715,Application Engineering,Pune,Mid,Software Engineer,26,10.07
+E00716,Application Engineering,Hyderabad,Junior,Tech Lead,10,9.45
+E00717,Data and AI,Bengaluru,Junior,Data Scientist,25,6.5
+E00718,Quality Engineering,Chennai,Lead,QA Engineer,46,22.66
+E00719,GenAI,Chennai,Mid,AI Product Analyst,28,13.98
+E00720,Data and AI,Bengaluru,Senior,Data Analyst,44,18.03
+E00721,Data and AI,Chennai,Junior,Data Scientist,18,6.9
+E00722,Quality Engineering,Kochi,Mid,QA Lead,38,9.2
+E00723,Application Engineering,Chennai,Junior,Software Engineer,22,10.65
+E00724,Quality Engineering,Hyderabad,Mid,QA Engineer,20,11.65
+E00725,GenAI,Hyderabad,Junior,ML Engineer,66,7.18
+E00726,GenAI,Kochi,Mid,ML Engineer,22,11.76
+E00727,Quality Engineering,Hyderabad,Junior,QA Lead,31,5.84
+E00728,Quality Engineering,Chennai,Lead,QA Engineer,24,26.81
+E00729,Application Engineering,Pune,Senior,Tech Lead,28,16.13
+E00730,Application Engineering,Chennai,Senior,Software Engineer,10,21.4
+E00731,Quality Engineering,Bengaluru,Mid,QA Engineer,59,9.49
+E00732,Application Engineering,Chennai,Mid,Tech Lead,16,11.72
+E00733,Application Engineering,Kochi,Mid,Software Engineer,99,11.19
+E00734,Data and AI,Chennai,Senior,Data Analyst,20,17.4
+E00735,Quality Engineering,Chennai,Senior,QA Engineer,29,20.15
+E00736,Quality Engineering,Chennai,Junior,QA Lead,14,4.94
+E00737,Quality Engineering,Chennai,Junior,Automation Engineer,3,6.56
+E00738,Quality Engineering,Chennai,Junior,QA Engineer,27,6.05
+E00739,Quality Engineering,Pune,Lead,QA Lead,7,32.73
+E00740,Data and AI,Chennai,Mid,Data Scientist,14,9.95
+E00741,Application Engineering,Chennai,Senior,Software Engineer,28,13.37
+E00742,Application Engineering,Hyderabad,Junior,Software Engineer,24,7.2
+E00743,Data and AI,Hyderabad,Senior,Data Analyst,37,16.17
+E00744,Data and AI,Bengaluru,Mid,Data Scientist,6,10.59
+E00745,Quality Engineering,Chennai,Mid,QA Lead,79,14.57
+E00746,Application Engineering,Bengaluru,Junior,Software Engineer,35,7.47
+E00747,Application Engineering,Hyderabad,Senior,Tech Lead,16,22.44
+E00748,Application Engineering,Hyderabad,Senior,Software Engineer,16,21.55
+E00749,Data and AI,Hyderabad,Mid,Data Analyst,60,14.23
+E00750,Data and AI,Chennai,Mid,Data Engineer,8,14.55
+E00751,Quality Engineering,Pune,Lead,Automation Engineer,22,20.47
+E00752,Application Engineering,Chennai,Senior,Software Engineer,13,14.57
+E00753,Quality Engineering,Kochi,Senior,QA Lead,80,18.29
+E00754,Quality Engineering,Chennai,Mid,QA Engineer,66,9.7
+E00755,Data and AI,Chennai,Mid,Data Analyst,29,11.37
+E00756,Application Engineering,Bengaluru,Junior,Software Engineer,19,7.65
+E00757,Quality Engineering,Bengaluru,Junior,QA Lead,30,7.6
+E00758,Data and AI,Chennai,Senior,Data Analyst,19,20.39
+E00759,Quality Engineering,Chennai,Senior,QA Lead,9,17.87
+E00760,Application Engineering,Chennai,Junior,Tech Lead,57,6.12
+E00761,Application Engineering,Hyderabad,Junior,Software Engineer,43,8.13
+E00762,Quality Engineering,Chennai,Mid,QA Engineer,27,10.26
+E00763,Application Engineering,Chennai,Junior,Full Stack Engineer,41,6.6
+E00764,GenAI,Kochi,Junior,ML Engineer,75,6.47
+E00765,Application Engineering,Chennai,Mid,Software Engineer,10,9.68
+E00766,Application Engineering,Bengaluru,Mid,Tech Lead,30,10.3
+E00767,Quality Engineering,Chennai,Junior,QA Lead,79,5.84
+E00768,Application Engineering,Chennai,Junior,Full Stack Engineer,26,6.11
+E00769,Data and AI,Bengaluru,Mid,Data Analyst,18,11.85
+E00770,GenAI,Pune,Senior,AI Product Analyst,21,33.2
+E00771,Application Engineering,Chennai,Lead,Software Engineer,44,30.12
+E00772,Quality Engineering,Pune,Junior,QA Lead,21,4.72
+E00773,GenAI,Bengaluru,Mid,GenAI Engineer,92,11.1
+E00774,GenAI,Chennai,Junior,ML Engineer,35,7.54
+E00775,Quality Engineering,Chennai,Mid,Automation Engineer,37,14.94
+E00776,Quality Engineering,Hyderabad,Senior,QA Lead,17,15.62
+E00777,GenAI,Hyderabad,Junior,AI Product Analyst,56,8.97
+E00778,GenAI,Pune,Senior,ML Engineer,22,21.84
+E00779,Quality Engineering,Chennai,Junior,QA Lead,35,5.83
+E00780,Quality Engineering,Bengaluru,Junior,Automation Engineer,22,5.81
+E00781,Quality Engineering,Hyderabad,Senior,Automation Engineer,63,19.44
+E00782,Quality Engineering,Chennai,Mid,QA Engineer,50,12.53
+E00783,Data and AI,Kochi,Mid,Data Analyst,14,10.42
+E00784,Data and AI,Hyderabad,Junior,Data Scientist,84,6.9
+E00785,Quality Engineering,Pune,Mid,QA Lead,42,12.05
+E00786,Quality Engineering,Chennai,Mid,Automation Engineer,24,11.19
+E00787,Quality Engineering,Chennai,Mid,QA Engineer,32,8.09
+E00788,Quality Engineering,Hyderabad,Junior,QA Lead,32,8.22
+E00789,Application Engineering,Chennai,Junior,Tech Lead,23,5.7
+E00790,Quality Engineering,Chennai,Mid,Automation Engineer,50,9.6
+E00791,Quality Engineering,Chennai,Mid,QA Engineer,15,6.96
+E00792,Quality Engineering,Bengaluru,Junior,Automation Engineer,11,6.34
+E00793,Application Engineering,Hyderabad,Mid,Full Stack Engineer,24,13.83
+E00794,Data and AI,Chennai,Junior,Data Analyst,24,10.18
+E00795,Data and AI,Chennai,Senior,Data Analyst,17,21.68
+E00796,GenAI,Pune,Mid,AI Product Analyst,30,15.26
+E00797,Quality Engineering,Chennai,Mid,QA Lead,63,8.44
+E00798,Quality Engineering,Bengaluru,Junior,QA Engineer,19,5.98
+E00799,Data and AI,Chennai,Senior,Data Analyst,8,16.6
+E00800,GenAI,Hyderabad,Mid,GenAI Engineer,74,11.88
+E00801,Quality Engineering,Hyderabad,Junior,QA Engineer,46,8.66
+E00802,Data and AI,Chennai,Mid,Data Engineer,20,9.09
+E00803,Quality Engineering,Chennai,Mid,QA Lead,67,10.24
+E00804,Quality Engineering,Hyderabad,Lead,QA Lead,37,35.17
+E00805,Data and AI,Bengaluru,Junior,Data Engineer,31,6.12
+E00806,Application Engineering,Chennai,Junior,Full Stack Engineer,26,6.54
+E00807,Quality Engineering,Kochi,Junior,QA Lead,23,5.75
+E00808,GenAI,Bengaluru,Mid,ML Engineer,63,11.98
+E00809,Application Engineering,Bengaluru,Senior,Software Engineer,29,14.8
+E00810,Quality Engineering,Chennai,Mid,Automation Engineer,49,13.5
+E00811,Quality Engineering,Bengaluru,Mid,Automation Engineer,66,12.32
+E00812,Quality Engineering,Pune,Mid,Automation Engineer,39,11.92
+E00813,Application Engineering,Bengaluru,Senior,Full Stack Engineer,26,18.44
+E00814,Data and AI,Bengaluru,Mid,Data Engineer,25,11.21
+E00815,Data and AI,Bengaluru,Junior,Data Analyst,22,6.55
+E00816,Data and AI,Bengaluru,Mid,Data Scientist,19,19.55
+E00817,Data and AI,Chennai,Mid,Data Scientist,64,13.88
+E00818,Quality Engineering,Bengaluru,Junior,Automation Engineer,13,7.06
+E00819,Quality Engineering,Hyderabad,Junior,Automation Engineer,35,8.72
+E00820,Data and AI,Pune,Junior,Data Scientist,17,9.29
+E00821,Quality Engineering,Kochi,Mid,Automation Engineer,103,11.95
+E00822,Data and AI,Chennai,Senior,Data Scientist,58,17.86
+E00823,Data and AI,Hyderabad,Mid,Data Analyst,92,13.52
+E00824,Quality Engineering,Bengaluru,Mid,QA Lead,16,7.22
+E00825,Quality Engineering,Chennai,Junior,QA Engineer,54,9.4
+E00826,Application Engineering,Chennai,Mid,Full Stack Engineer,63,8.28
+E00827,GenAI,Bengaluru,Mid,AI Product Analyst,37,15.0
+E00828,Data and AI,Pune,Lead,Data Engineer,12,27.68
+E00829,Quality Engineering,Chennai,Lead,QA Lead,54,22.55
+E00830,GenAI,Chennai,Lead,AI Product Analyst,23,32.23
+E00831,Quality Engineering,Pune,Senior,QA Lead,31,13.4
+E00832,GenAI,Bengaluru,Senior,ML Engineer,15,30.28
+E00833,Data and AI,Chennai,Senior,Data Analyst,17,18.16
+E00834,Quality Engineering,Bengaluru,Lead,Automation Engineer,36,22.67
+E00835,Quality Engineering,Chennai,Mid,QA Lead,27,14.27
+E00836,Quality Engineering,Hyderabad,Junior,QA Engineer,66,7.25
+E00837,Quality Engineering,Pune,Senior,Automation Engineer,48,15.42
+E00838,Data and AI,Pune,Senior,Data Scientist,52,21.73
+E00839,Data and AI,Chennai,Mid,Data Engineer,41,10.95
+E00840,Quality Engineering,Pune,Senior,QA Engineer,22,16.45
+E00841,Data and AI,Bengaluru,Senior,Data Scientist,26,26.81
+E00842,Quality Engineering,Chennai,Mid,QA Lead,69,8.59
+E00843,Quality Engineering,Chennai,Senior,QA Engineer,23,19.82
+E00844,Quality Engineering,Hyderabad,Junior,QA Engineer,57,4.84
+E00845,Quality Engineering,Bengaluru,Lead,Automation Engineer,53,30.46
+E00846,Quality Engineering,Bengaluru,Junior,Automation Engineer,22,7.68
+E00847,Data and AI,Bengaluru,Junior,Data Engineer,32,6.73
+E00848,Application Engineering,Chennai,Junior,Full Stack Engineer,34,5.67
+E00849,Application Engineering,Chennai,Mid,Tech Lead,7,12.03
+E00850,GenAI,Bengaluru,Junior,AI Product Analyst,25,6.77
+E00851,Application Engineering,Pune,Mid,Software Engineer,13,10.25
+E00852,GenAI,Hyderabad,Mid,AI Product Analyst,21,13.02
+E00853,Data and AI,Bengaluru,Senior,Data Engineer,27,23.48
+E00854,Data and AI,Bengaluru,Junior,Data Engineer,23,9.13
+E00855,Quality Engineering,Chennai,Senior,QA Lead,10,18.13
+E00856,GenAI,Chennai,Senior,GenAI Engineer,32,21.0
+E00857,GenAI,Chennai,Junior,AI Product Analyst,89,5.99
+E00858,Data and AI,Bengaluru,Mid,Data Engineer,3,12.77
+E00859,Data and AI,Hyderabad,Junior,Data Analyst,16,7.28
+E00860,Data and AI,Chennai,Mid,Data Engineer,22,10.66
+E00861,GenAI,Hyderabad,Mid,AI Product Analyst,32,17.3
+E00862,Quality Engineering,Hyderabad,Mid,QA Lead,17,14.88
+E00863,Data and AI,Pune,Senior,Data Scientist,53,18.78
+E00864,Data and AI,Bengaluru,Mid,Data Analyst,61,9.11
+E00865,Data and AI,Bengaluru,Mid,Data Scientist,16,10.41
+E00866,Quality Engineering,Chennai,Senior,QA Engineer,8,14.19
+E00867,Data and AI,Bengaluru,Junior,Data Scientist,32,7.67
+E00868,Application Engineering,Pune,Senior,Tech Lead,49,19.05
+E00869,Quality Engineering,Bengaluru,Senior,Automation Engineer,13,19.89
+E00870,Application Engineering,Pune,Senior,Full Stack Engineer,7,19.11
+E00871,GenAI,Chennai,Senior,GenAI Engineer,36,23.28
+E00872,Application Engineering,Chennai,Junior,Tech Lead,33,4.93
+E00873,Quality Engineering,Chennai,Senior,QA Lead,24,18.02
+E00874,Application Engineering,Chennai,Junior,Full Stack Engineer,22,6.02
+E00875,Quality Engineering,Bengaluru,Mid,QA Engineer,27,10.8
+E00876,Data and AI,Chennai,Junior,Data Scientist,29,7.41
+E00877,Application Engineering,Kochi,Junior,Software Engineer,94,5.61
+E00878,Application Engineering,Pune,Senior,Tech Lead,7,21.32
+E00879,GenAI,Chennai,Senior,ML Engineer,25,15.95
+E00880,Quality Engineering,Chennai,Junior,Automation Engineer,26,5.23
+E00881,Data and AI,Chennai,Mid,Data Analyst,41,12.55
+E00882,Application Engineering,Chennai,Mid,Tech Lead,34,9.74
+E00883,Data and AI,Kochi,Senior,Data Analyst,27,19.91
+E00884,Quality Engineering,Bengaluru,Mid,QA Lead,39,9.83
+E00885,Data and AI,Pune,Senior,Data Analyst,106,17.0
+E00886,GenAI,Pune,Senior,AI Product Analyst,14,20.91
+E00887,GenAI,Chennai,Mid,GenAI Engineer,13,10.87
+E00888,Quality Engineering,Chennai,Junior,QA Engineer,42,6.77
+E00889,Data and AI,Chennai,Mid,Data Analyst,34,8.01
+E00890,GenAI,Hyderabad,Mid,AI Product Analyst,47,16.29
+E00891,Quality Engineering,Hyderabad,Mid,QA Engineer,23,9.04
+E00892,GenAI,Chennai,Mid,AI Product Analyst,58,18.53
+E00893,GenAI,Kochi,Senior,GenAI Engineer,27,19.68
+E00894,Data and AI,Pune,Mid,Data Analyst,15,11.91
+E00895,GenAI,Chennai,Mid,GenAI Engineer,15,14.42
+E00896,Quality Engineering,Chennai,Senior,QA Lead,35,14.91
+E00897,Data and AI,Chennai,Junior,Data Analyst,120,5.28
+E00898,Data and AI,Chennai,Mid,Data Scientist,22,13.63
+E00899,GenAI,Chennai,Junior,ML Engineer,39,5.34
+E00900,Quality Engineering,Chennai,Mid,Automation Engineer,12,8.21
+E00901,Application Engineering,Chennai,Junior,Full Stack Engineer,9,5.84
+E00902,Data and AI,Pune,Mid,Data Scientist,39,16.42
+E00903,Data and AI,Pune,Junior,Data Scientist,49,4.65
+E00904,GenAI,Chennai,Senior,AI Product Analyst,30,16.32
+E00905,Data and AI,Hyderabad,Mid,Data Scientist,51,14.9
+E00906,Quality Engineering,Chennai,Mid,QA Lead,13,10.17
+E00907,Data and AI,Bengaluru,Mid,Data Scientist,47,14.88
+E00908,Data and AI,Chennai,Lead,Data Analyst,5,28.99
+E00909,Data and AI,Bengaluru,Junior,Data Engineer,73,7.91
+E00910,Data and AI,Chennai,Mid,Data Engineer,26,10.08
+E00911,Application Engineering,Pune,Junior,Full Stack Engineer,22,6.47
+E00912,Application Engineering,Chennai,Mid,Full Stack Engineer,34,10.32
+E00913,GenAI,Chennai,Senior,ML Engineer,22,17.28
+E00914,Application Engineering,Chennai,Mid,Software Engineer,40,8.47
+E00915,Quality Engineering,Bengaluru,Junior,Automation Engineer,6,7.75
+E00916,Application Engineering,Chennai,Lead,Software Engineer,98,29.57
+E00917,Data and AI,Chennai,Senior,Data Analyst,45,23.55
+E00918,GenAI,Hyderabad,Senior,AI Product Analyst,52,17.26
+E00919,Data and AI,Pune,Mid,Data Scientist,78,14.54
+E00920,Application Engineering,Hyderabad,Lead,Tech Lead,10,28.34
+E00921,Data and AI,Bengaluru,Lead,Data Engineer,28,27.01
+E00922,Data and AI,Pune,Senior,Data Scientist,21,17.28
+E00923,Data and AI,Chennai,Junior,Data Analyst,2,6.97
+E00924,Quality Engineering,Hyderabad,Mid,QA Engineer,38,14.13
+E00925,Quality Engineering,Chennai,Mid,QA Lead,1,9.34
+E00926,Quality Engineering,Bengaluru,Junior,QA Lead,64,5.79
+E00927,Data and AI,Hyderabad,Senior,Data Scientist,51,20.27
+E00928,Quality Engineering,Chennai,Junior,Automation Engineer,57,7.41
+E00929,GenAI,Chennai,Senior,GenAI Engineer,61,22.67
+E00930,Quality Engineering,Pune,Junior,QA Lead,24,7.68
+E00931,Quality Engineering,Chennai,Lead,QA Lead,7,28.97
+E00932,Quality Engineering,Chennai,Junior,Automation Engineer,18,7.31
+E00933,Quality Engineering,Chennai,Junior,QA Engineer,15,10.82
+E00934,Quality Engineering,Chennai,Mid,QA Lead,48,14.88
+E00935,Data and AI,Bengaluru,Mid,Data Analyst,48,16.31
+E00936,Application Engineering,Chennai,Senior,Full Stack Engineer,24,16.33
+E00937,GenAI,Bengaluru,Junior,AI Product Analyst,32,8.14
+E00938,Data and AI,Chennai,Lead,Data Analyst,22,23.44
+E00939,GenAI,Chennai,Mid,AI Product Analyst,50,13.23
+E00940,Application Engineering,Hyderabad,Junior,Tech Lead,41,6.8
+E00941,Data and AI,Bengaluru,Lead,Data Scientist,13,43.52
+E00942,Quality Engineering,Chennai,Mid,QA Engineer,10,13.34
+E00943,Quality Engineering,Hyderabad,Junior,QA Lead,17,6.26
+E00944,Data and AI,Bengaluru,Mid,Data Scientist,13,11.51
+E00945,Data and AI,Hyderabad,Junior,Data Engineer,22,10.0
+E00946,Data and AI,Bengaluru,Senior,Data Scientist,50,19.93
+E00947,GenAI,Chennai,Mid,AI Product Analyst,95,10.9
+E00948,Application Engineering,Chennai,Senior,Full Stack Engineer,14,18.95
+E00949,Application Engineering,Bengaluru,Mid,Software Engineer,50,11.95
+E00950,GenAI,Chennai,Lead,GenAI Engineer,27,53.96
+E00951,GenAI,Chennai,Senior,ML Engineer,62,19.45
+E00952,Application Engineering,Pune,Mid,Full Stack Engineer,15,12.02
+E00953,Data and AI,Bengaluru,Senior,Data Engineer,54,18.51
+E00954,Quality Engineering,Pune,Mid,Automation Engineer,28,12.84
+E00955,Data and AI,Chennai,Mid,Data Engineer,11,7.4
+E00956,Quality Engineering,Chennai,Mid,QA Engineer,15,8.45
+E00957,Data and AI,Kochi,Senior,Data Scientist,15,21.4
+E00958,GenAI,Hyderabad,Senior,ML Engineer,20,21.33
+E00959,Data and AI,Bengaluru,Junior,Data Scientist,58,8.65
+E00960,Data and AI,Pune,Junior,Data Scientist,30,7.94
+E00961,Application Engineering,Bengaluru,Junior,Full Stack Engineer,11,6.33
+E00962,GenAI,Bengaluru,Mid,GenAI Engineer,32,16.91
+E00963,Application Engineering,Hyderabad,Junior,Software Engineer,24,6.81
+E00964,Quality Engineering,Hyderabad,Senior,Automation Engineer,27,21.34
+E00965,GenAI,Chennai,Mid,GenAI Engineer,61,14.55
+E00966,GenAI,Bengaluru,Mid,GenAI Engineer,91,12.51
+E00967,Quality Engineering,Bengaluru,Mid,QA Lead,13,10.53
+E00968,Application Engineering,Chennai,Junior,Tech Lead,15,7.23
+E00969,Data and AI,Bengaluru,Mid,Data Engineer,9,17.2
+E00970,GenAI,Kochi,Senior,AI Product Analyst,18,22.34
+E00971,GenAI,Chennai,Mid,AI Product Analyst,57,16.49
+E00972,Data and AI,Chennai,Senior,Data Scientist,39,21.71
+E00973,Quality Engineering,Bengaluru,Mid,QA Engineer,7,10.0
+E00974,Quality Engineering,Bengaluru,Mid,Automation Engineer,50,12.52
+E00975,Quality Engineering,Bengaluru,Junior,QA Lead,89,6.7
+E00976,GenAI,Bengaluru,Junior,AI Product Analyst,29,8.53
+E00977,Data and AI,Hyderabad,Senior,Data Engineer,30,17.19
+E00978,Application Engineering,Pune,Senior,Tech Lead,12,15.12
+E00979,Application Engineering,Chennai,Junior,Full Stack Engineer,75,5.73
+E00980,Quality Engineering,Pune,Junior,QA Engineer,37,6.49
+E00981,Quality Engineering,Chennai,Mid,Automation Engineer,83,11.15
+E00982,Data and AI,Chennai,Junior,Data Scientist,75,7.92
+E00983,GenAI,Hyderabad,Junior,GenAI Engineer,66,6.39
+E00984,Quality Engineering,Hyderabad,Mid,QA Lead,29,13.44
+E00985,GenAI,Chennai,Mid,AI Product Analyst,21,12.47
+E00986,GenAI,Bengaluru,Mid,AI Product Analyst,11,10.97
+E00987,Application Engineering,Kochi,Lead,Software Engineer,9,25.93
+E00988,Data and AI,Chennai,Junior,Data Scientist,47,7.53
+E00989,Application Engineering,Chennai,Junior,Tech Lead,40,9.48
+E00990,Quality Engineering,Chennai,Junior,QA Engineer,10,6.64
+E00991,Quality Engineering,Hyderabad,Junior,QA Engineer,7,7.19
+E00992,Data and AI,Bengaluru,Senior,Data Scientist,66,24.67
+E00993,Data and AI,Bengaluru,Junior,Data Scientist,31,9.31
+E00994,Quality Engineering,Hyderabad,Senior,Automation Engineer,16,20.69
+E00995,Quality Engineering,Chennai,Junior,QA Engineer,56,5.52
+E00996,GenAI,Hyderabad,Junior,ML Engineer,18,7.67
+E00997,GenAI,Kochi,Junior,AI Product Analyst,12,8.22
+E00998,Application Engineering,Chennai,Senior,Tech Lead,40,15.26
+E00999,Quality Engineering,Chennai,Mid,Automation Engineer,5,9.68
+E01000,Application Engineering,Bengaluru,Lead,Tech Lead,118,23.26
+E01001,Quality Engineering,Bengaluru,Junior,QA Engineer,20,7.55
+E01002,Data and AI,Hyderabad,Mid,Data Analyst,36,11.89
+E01003,Application Engineering,Bengaluru,Mid,Tech Lead,40,14.0
+E01004,Data and AI,Bengaluru,Lead,Data Analyst,81,26.11
+E01005,Quality Engineering,Hyderabad,Senior,Automation Engineer,33,16.18
+E01006,GenAI,Pune,Junior,ML Engineer,27,6.87
+E01007,Data and AI,Pune,Junior,Data Analyst,19,6.4
+E01008,Quality Engineering,Chennai,Mid,Automation Engineer,12,14.05
+E01009,Application Engineering,Chennai,Junior,Tech Lead,6,5.9
+E01010,Data and AI,Hyderabad,Lead,Data Analyst,24,32.65
+E01011,Quality Engineering,Chennai,Mid,QA Engineer,31,11.08
+E01012,Quality Engineering,Bengaluru,Junior,Automation Engineer,32,5.96
+E01013,Data and AI,Hyderabad,Senior,Data Engineer,22,18.54
+E01014,Data and AI,Chennai,Lead,Data Scientist,23,24.06
+E01015,GenAI,Bengaluru,Junior,AI Product Analyst,8,9.58
+E01016,Data and AI,Bengaluru,Mid,Data Scientist,82,12.25
+E01017,GenAI,Bengaluru,Mid,ML Engineer,15,17.33
+E01018,Application Engineering,Chennai,Mid,Software Engineer,7,11.84
+E01019,Quality Engineering,Pune,Junior,QA Lead,13,7.33
+E01020,Data and AI,Chennai,Mid,Data Analyst,49,8.89
+E01021,Application Engineering,Chennai,Mid,Tech Lead,55,9.31
+E01022,Application Engineering,Chennai,Junior,Software Engineer,89,6.05
+E01023,Quality Engineering,Chennai,Mid,QA Lead,58,11.38
+E01024,Quality Engineering,Pune,Junior,Automation Engineer,120,6.54
+E01025,Quality Engineering,Bengaluru,Mid,Automation Engineer,47,11.05
+E01026,Quality Engineering,Kochi,Mid,Automation Engineer,32,10.25
+E01027,GenAI,Chennai,Lead,AI Product Analyst,64,33.54
+E01028,Data and AI,Chennai,Mid,Data Analyst,19,13.33
+E01029,Application Engineering,Chennai,Junior,Software Engineer,5,6.54
+E01030,Application Engineering,Chennai,Senior,Full Stack Engineer,57,19.33
+E01031,Quality Engineering,Hyderabad,Senior,QA Lead,28,18.18
+E01032,Application Engineering,Hyderabad,Lead,Full Stack Engineer,43,23.21
+E01033,Quality Engineering,Hyderabad,Junior,QA Engineer,36,6.28
+E01034,GenAI,Hyderabad,Junior,GenAI Engineer,16,6.6
+E01035,GenAI,Kochi,Mid,ML Engineer,10,14.64
+E01036,Quality Engineering,Hyderabad,Lead,Automation Engineer,31,23.34
+E01037,Application Engineering,Hyderabad,Mid,Full Stack Engineer,48,9.36
+E01038,Data and AI,Bengaluru,Junior,Data Analyst,24,6.84
+E01039,GenAI,Chennai,Junior,AI Product Analyst,57,10.08
+E01040,Quality Engineering,Bengaluru,Junior,QA Engineer,8,7.4
+E01041,Data and AI,Chennai,Mid,Data Engineer,34,12.03
+E01042,GenAI,Hyderabad,Senior,GenAI Engineer,96,24.3
+E01043,Application Engineering,Chennai,Junior,Tech Lead,28,7.41
+E01044,Data and AI,Chennai,Senior,Data Scientist,70,16.64
+E01045,Data and AI,Hyderabad,Mid,Data Engineer,37,14.17
+E01046,Quality Engineering,Kochi,Junior,QA Lead,29,4.94
+E01047,Data and AI,Bengaluru,Senior,Data Engineer,33,21.47
+E01048,Data and AI,Pune,Lead,Data Analyst,20,33.55
+E01049,Application Engineering,Chennai,Junior,Software Engineer,23,5.48
+E01050,Quality Engineering,Pune,Lead,QA Lead,11,27.59
+E01051,Quality Engineering,Bengaluru,Senior,Automation Engineer,63,23.32
+E01052,Data and AI,Hyderabad,Senior,Data Scientist,12,20.49
+E01053,Quality Engineering,Hyderabad,Senior,QA Engineer,64,21.45
+E01054,Quality Engineering,Pune,Lead,QA Engineer,24,29.7
+E01055,Application Engineering,Hyderabad,Mid,Full Stack Engineer,33,10.25
+E01056,Application Engineering,Hyderabad,Lead,Software Engineer,29,29.12
+E01057,Data and AI,Hyderabad,Junior,Data Engineer,33,9.09
+E01058,Application Engineering,Hyderabad,Senior,Software Engineer,37,17.34
+E01059,Quality Engineering,Bengaluru,Junior,QA Engineer,89,5.71
+E01060,Application Engineering,Hyderabad,Senior,Software Engineer,37,14.98
+E01061,Quality Engineering,Hyderabad,Junior,QA Lead,33,5.49
+E01062,Application Engineering,Chennai,Junior,Software Engineer,27,4.62
+E01063,Application Engineering,Chennai,Junior,Tech Lead,114,7.82
+E01064,Quality Engineering,Chennai,Mid,Automation Engineer,10,15.65
+E01065,Data and AI,Chennai,Junior,Data Engineer,78,9.34
+E01066,Application Engineering,Chennai,Mid,Tech Lead,18,11.77
+E01067,Application Engineering,Chennai,Junior,Tech Lead,27,7.85
+E01068,Quality Engineering,Chennai,Senior,Automation Engineer,93,18.26
+E01069,Application Engineering,Bengaluru,Senior,Tech Lead,45,20.54
+E01070,GenAI,Chennai,Junior,GenAI Engineer,3,9.29
+E01071,Data and AI,Hyderabad,Lead,Data Scientist,43,31.91
+E01072,Quality Engineering,Hyderabad,Senior,Automation Engineer,10,18.89
+E01073,Quality Engineering,Bengaluru,Junior,QA Lead,24,7.49
+E01074,Data and AI,Bengaluru,Mid,Data Analyst,35,11.13
+E01075,Quality Engineering,Chennai,Mid,Automation Engineer,66,9.07
+E01076,GenAI,Chennai,Lead,GenAI Engineer,36,24.22
+E01077,Quality Engineering,Chennai,Junior,Automation Engineer,70,7.13
+E01078,Data and AI,Bengaluru,Mid,Data Scientist,47,12.66
+E01079,Application Engineering,Hyderabad,Senior,Software Engineer,11,16.98
+E01080,Data and AI,Bengaluru,Mid,Data Scientist,6,10.07
+E01081,Application Engineering,Bengaluru,Lead,Tech Lead,21,25.75
+E01082,Application Engineering,Chennai,Junior,Software Engineer,36,6.06
+E01083,GenAI,Chennai,Mid,GenAI Engineer,13,11.3
+E01084,Application Engineering,Kochi,Junior,Software Engineer,18,5.8
+E01085,Data and AI,Chennai,Mid,Data Scientist,21,12.9
+E01086,GenAI,Bengaluru,Mid,ML Engineer,101,15.81
+E01087,Data and AI,Chennai,Mid,Data Engineer,19,12.06
+E01088,GenAI,Chennai,Mid,GenAI Engineer,10,11.02
+E01089,Application Engineering,Bengaluru,Mid,Full Stack Engineer,27,9.06
+E01090,Quality Engineering,Chennai,Junior,QA Engineer,45,6.04
+E01091,Quality Engineering,Pune,Lead,Automation Engineer,59,23.7
+E01092,Data and AI,Chennai,Mid,Data Engineer,45,12.16
+E01093,Quality Engineering,Bengaluru,Lead,Automation Engineer,21,30.84
+E01094,Data and AI,Chennai,Mid,Data Engineer,32,14.57
+E01095,GenAI,Chennai,Mid,GenAI Engineer,64,13.32
+E01096,Data and AI,Hyderabad,Lead,Data Engineer,76,36.09
+E01097,Quality Engineering,Bengaluru,Senior,QA Engineer,75,20.71
+E01098,Quality Engineering,Chennai,Junior,Automation Engineer,18,6.13
+E01099,Application Engineering,Chennai,Mid,Tech Lead,48,8.52
+E01100,GenAI,Kochi,Lead,GenAI Engineer,9,32.45
+E01101,Application Engineering,Bengaluru,Mid,Software Engineer,62,12.01
+E01102,Application Engineering,Pune,Senior,Full Stack Engineer,22,14.45
+E01103,Quality Engineering,Bengaluru,Senior,QA Engineer,31,18.55
+E01104,Quality Engineering,Hyderabad,Junior,QA Lead,15,6.56
+E01105,GenAI,Chennai,Mid,GenAI Engineer,36,18.99
+E01106,Quality Engineering,Chennai,Senior,QA Lead,9,24.0
+E01107,GenAI,Bengaluru,Mid,AI Product Analyst,44,12.74
+E01108,Data and AI,Bengaluru,Mid,Data Engineer,10,15.34
+E01109,Quality Engineering,Bengaluru,Junior,Automation Engineer,43,6.95
+E01110,Quality Engineering,Pune,Senior,QA Engineer,69,18.71
+E01111,GenAI,Hyderabad,Junior,GenAI Engineer,11,8.87
+E01112,Application Engineering,Bengaluru,Junior,Software Engineer,20,6.52
+E01113,Application Engineering,Chennai,Mid,Software Engineer,63,11.56
+E01114,Application Engineering,Chennai,Mid,Software Engineer,12,13.89
+E01115,Application Engineering,Bengaluru,Junior,Software Engineer,50,6.87
+E01116,Quality Engineering,Chennai,Senior,QA Lead,71,17.76
+E01117,Quality Engineering,Chennai,Mid,QA Engineer,26,11.69
+E01118,Application Engineering,Pune,Mid,Tech Lead,31,10.65
+E01119,Data and AI,Chennai,Mid,Data Engineer,43,14.41
+E01120,GenAI,Kochi,Junior,AI Product Analyst,41,8.44
+E01121,Quality Engineering,Kochi,Mid,QA Engineer,35,9.34
+E01122,Quality Engineering,Bengaluru,Mid,QA Engineer,33,9.34
+E01123,Quality Engineering,Bengaluru,Lead,QA Lead,65,32.2
+E01124,Data and AI,Chennai,Mid,Data Engineer,17,14.84
+E01125,Quality Engineering,Chennai,Junior,Automation Engineer,54,7.23
+E01126,Data and AI,Chennai,Mid,Data Engineer,76,11.84
+E01127,Quality Engineering,Kochi,Senior,QA Engineer,33,15.71
+E01128,GenAI,Pune,Senior,GenAI Engineer,3,28.93
+E01129,Application Engineering,Pune,Junior,Tech Lead,17,8.25
+E01130,Data and AI,Kochi,Senior,Data Engineer,22,21.01
+E01131,Quality Engineering,Hyderabad,Junior,QA Lead,23,6.21
+E01132,GenAI,Chennai,Mid,AI Product Analyst,34,14.88
+E01133,Data and AI,Chennai,Senior,Data Analyst,66,26.17
+E01134,Quality Engineering,Chennai,Mid,Automation Engineer,52,8.99
+E01135,Quality Engineering,Bengaluru,Senior,QA Engineer,40,25.42
+E01136,Application Engineering,Chennai,Senior,Software Engineer,36,14.89
+E01137,Data and AI,Bengaluru,Junior,Data Analyst,34,6.35
+E01138,Application Engineering,Hyderabad,Senior,Tech Lead,46,26.03
+E01139,Application Engineering,Pune,Junior,Full Stack Engineer,28,5.78
+E01140,Quality Engineering,Bengaluru,Mid,QA Lead,28,15.03
+E01141,Data and AI,Pune,Mid,Data Scientist,11,9.64
+E01142,Quality Engineering,Hyderabad,Mid,QA Engineer,39,9.8
+E01143,Data and AI,Chennai,Junior,Data Engineer,49,8.82
+E01144,Data and AI,Bengaluru,Junior,Data Scientist,52,7.14
+E01145,Data and AI,Pune,Mid,Data Engineer,34,13.8
+E01146,Data and AI,Chennai,Junior,Data Scientist,12,7.37
+E01147,Quality Engineering,Chennai,Lead,Automation Engineer,25,27.95
+E01148,Application Engineering,Hyderabad,Senior,Tech Lead,15,22.87
+E01149,GenAI,Chennai,Senior,GenAI Engineer,47,25.72
+E01150,GenAI,Pune,Mid,AI Product Analyst,33,13.6
+E01151,Quality Engineering,Hyderabad,Mid,QA Engineer,41,8.25
+E01152,Data and AI,Chennai,Mid,Data Analyst,11,14.3
+E01153,Data and AI,Chennai,Senior,Data Engineer,24,26.99
+E01154,Quality Engineering,Chennai,Mid,QA Engineer,23,10.51
+E01155,Application Engineering,Pune,Junior,Full Stack Engineer,30,7.15
+E01156,Data and AI,Pune,Senior,Data Analyst,86,23.28
+E01157,Quality Engineering,Hyderabad,Junior,Automation Engineer,18,8.25
+E01158,GenAI,Kochi,Junior,GenAI Engineer,49,8.19
+E01159,GenAI,Bengaluru,Lead,GenAI Engineer,16,31.68
+E01160,Quality Engineering,Hyderabad,Senior,QA Engineer,9,16.89
+E01161,Data and AI,Pune,Mid,Data Analyst,22,12.86
+E01162,Quality Engineering,Chennai,Senior,QA Engineer,36,17.02
+E01163,Quality Engineering,Pune,Lead,QA Lead,62,18.36
+E01164,GenAI,Chennai,Lead,GenAI Engineer,49,32.0
+E01165,Quality Engineering,Bengaluru,Lead,QA Engineer,22,28.06
+E01166,Application Engineering,Bengaluru,Mid,Tech Lead,50,10.25
+E01167,Quality Engineering,Chennai,Senior,QA Engineer,10,17.12
+E01168,Data and AI,Chennai,Mid,Data Scientist,4,11.54
+E01169,Application Engineering,Bengaluru,Senior,Software Engineer,29,13.89
+E01170,Data and AI,Chennai,Lead,Data Engineer,43,31.08
+E01171,Quality Engineering,Hyderabad,Junior,QA Lead,18,7.15
+E01172,Quality Engineering,Hyderabad,Senior,QA Lead,31,19.23
+E01173,Data and AI,Hyderabad,Senior,Data Scientist,17,18.73
+E01174,Data and AI,Hyderabad,Senior,Data Scientist,15,22.28
+E01175,Data and AI,Chennai,Mid,Data Analyst,21,9.68
+E01176,Data and AI,Bengaluru,Mid,Data Engineer,29,12.41
+E01177,Application Engineering,Chennai,Junior,Full Stack Engineer,36,7.89
+E01178,Data and AI,Chennai,Junior,Data Scientist,18,9.92
+E01179,Application Engineering,Hyderabad,Mid,Tech Lead,83,11.43
+E01180,Quality Engineering,Hyderabad,Junior,Automation Engineer,30,6.76
+E01181,Application Engineering,Hyderabad,Senior,Full Stack Engineer,28,18.57
+E01182,Application Engineering,Bengaluru,Lead,Tech Lead,43,27.68
+E01183,Application Engineering,Pune,Senior,Software Engineer,43,21.13
+E01184,Application Engineering,Chennai,Mid,Full Stack Engineer,86,13.01
+E01185,GenAI,Chennai,Junior,AI Product Analyst,24,8.85
+E01186,Application Engineering,Hyderabad,Junior,Full Stack Engineer,52,5.26
+E01187,Data and AI,Pune,Mid,Data Scientist,12,9.66
+E01188,Quality Engineering,Hyderabad,Mid,QA Lead,36,12.59
+E01189,Quality Engineering,Hyderabad,Junior,Automation Engineer,60,3.62
+E01190,Quality Engineering,Chennai,Senior,QA Lead,19,23.66
+E01191,GenAI,Pune,Junior,GenAI Engineer,33,8.99
+E01192,Application Engineering,Chennai,Junior,Tech Lead,32,5.5
+E01193,GenAI,Chennai,Mid,GenAI Engineer,15,13.45
+E01194,Application Engineering,Kochi,Mid,Tech Lead,54,17.81
+E01195,Application Engineering,Pune,Mid,Tech Lead,79,8.51
+E01196,Application Engineering,Bengaluru,Mid,Software Engineer,2,9.61
+E01197,Data and AI,Chennai,Junior,Data Engineer,24,9.13
+E01198,Quality Engineering,Chennai,Senior,Automation Engineer,43,14.48
+E01199,Quality Engineering,Hyderabad,Junior,QA Engineer,32,7.05
+E01200,GenAI,Chennai,Mid,AI Product Analyst,9,18.85
+E01201,GenAI,Hyderabad,Lead,ML Engineer,70,29.96
+E01202,Data and AI,Chennai,Mid,Data Engineer,44,12.84
+E01203,Quality Engineering,Hyderabad,Mid,Automation Engineer,30,12.17
+E01204,Application Engineering,Bengaluru,Senior,Full Stack Engineer,19,21.79
+E01205,Application Engineering,Chennai,Lead,Tech Lead,25,22.61
+E01206,Quality Engineering,Pune,Mid,QA Engineer,18,11.36
+E01207,Data and AI,Bengaluru,Mid,Data Scientist,75,18.16
+E01208,Application Engineering,Chennai,Junior,Software Engineer,28,7.89
+E01209,Application Engineering,Bengaluru,Lead,Tech Lead,16,25.32
+E01210,Quality Engineering,Chennai,Junior,QA Engineer,87,7.76
+E01211,Application Engineering,Pune,Mid,Software Engineer,36,9.18
+E01212,Data and AI,Chennai,Junior,Data Scientist,54,7.85
+E01213,GenAI,Chennai,Mid,ML Engineer,45,14.76
+E01214,Data and AI,Pune,Mid,Data Scientist,58,11.58
+E01215,Data and AI,Chennai,Senior,Data Analyst,11,17.07
+E01216,Data and AI,Chennai,Mid,Data Analyst,20,13.76
+E01217,Quality Engineering,Chennai,Mid,QA Lead,33,10.26
+E01218,Quality Engineering,Chennai,Junior,QA Engineer,8,7.57
+E01219,Data and AI,Pune,Mid,Data Engineer,30,15.44
+E01220,Data and AI,Chennai,Junior,Data Engineer,98,6.67
+E01221,GenAI,Kochi,Junior,ML Engineer,66,8.37
+E01222,Data and AI,Chennai,Senior,Data Analyst,52,30.37
+E01223,GenAI,Chennai,Junior,GenAI Engineer,73,6.83
+E01224,Quality Engineering,Pune,Junior,QA Lead,26,6.52
+E01225,Quality Engineering,Bengaluru,Junior,Automation Engineer,49,5.69
+E01226,GenAI,Chennai,Lead,GenAI Engineer,6,38.64
+E01227,Application Engineering,Bengaluru,Senior,Tech Lead,43,17.31
+E01228,Application Engineering,Pune,Mid,Tech Lead,37,10.58
+E01229,Quality Engineering,Bengaluru,Mid,QA Lead,45,9.89
+E01230,Quality Engineering,Hyderabad,Mid,Automation Engineer,32,10.52
+E01231,Quality Engineering,Pune,Mid,QA Lead,66,10.45
+E01232,Data and AI,Bengaluru,Junior,Data Scientist,34,9.57
+E01233,Quality Engineering,Hyderabad,Lead,Automation Engineer,43,29.12
+E01234,Data and AI,Hyderabad,Mid,Data Scientist,48,13.51
+E01235,Application Engineering,Bengaluru,Junior,Software Engineer,3,6.32
+E01236,Application Engineering,Bengaluru,Mid,Full Stack Engineer,15,11.95
+E01237,Application Engineering,Chennai,Junior,Full Stack Engineer,27,7.7
+E01238,Quality Engineering,Bengaluru,Lead,QA Lead,44,37.23
+E01239,GenAI,Pune,Mid,AI Product Analyst,12,12.1
+E01240,GenAI,Chennai,Mid,AI Product Analyst,30,12.34
+E01241,Data and AI,Kochi,Senior,Data Analyst,30,19.21
+E01242,Data and AI,Chennai,Mid,Data Analyst,21,13.56
+E01243,Quality Engineering,Bengaluru,Mid,QA Lead,58,12.84
+E01244,Application Engineering,Bengaluru,Junior,Software Engineer,15,5.16
+E01245,Data and AI,Kochi,Mid,Data Scientist,23,14.2
+E01246,Quality Engineering,Pune,Junior,QA Engineer,40,6.68
+E01247,Application Engineering,Bengaluru,Mid,Tech Lead,11,12.78
+E01248,Quality Engineering,Chennai,Lead,Automation Engineer,14,19.07
+E01249,Application Engineering,Bengaluru,Mid,Full Stack Engineer,20,11.08
+E01250,GenAI,Chennai,Lead,AI Product Analyst,55,31.55
+E01251,Application Engineering,Hyderabad,Senior,Full Stack Engineer,40,20.67
+E01252,Data and AI,Chennai,Lead,Data Engineer,25,27.36
+E01253,Data and AI,Chennai,Junior,Data Analyst,5,12.69
+E01254,Data and AI,Chennai,Mid,Data Analyst,21,9.98
+E01255,Application Engineering,Chennai,Mid,Full Stack Engineer,24,10.74
+E01256,Application Engineering,Chennai,Senior,Software Engineer,50,17.68
+E01257,Quality Engineering,Chennai,Junior,QA Engineer,10,6.39
+E01258,Data and AI,Bengaluru,Mid,Data Scientist,18,7.98
+E01259,Quality Engineering,Bengaluru,Junior,QA Engineer,11,7.46
+E01260,Application Engineering,Chennai,Mid,Tech Lead,32,11.39
+E01261,Data and AI,Chennai,Mid,Data Scientist,22,12.06
+E01262,Application Engineering,Pune,Junior,Software Engineer,45,7.22
+E01263,Quality Engineering,Hyderabad,Senior,QA Engineer,48,17.81
+E01264,Data and AI,Pune,Senior,Data Scientist,42,26.51
+E01265,Application Engineering,Chennai,Mid,Software Engineer,16,13.58
+E01266,Data and AI,Bengaluru,Mid,Data Analyst,16,11.1
+E01267,Data and AI,Chennai,Mid,Data Engineer,24,10.89
+E01268,Application Engineering,Hyderabad,Mid,Tech Lead,15,9.08
+E01269,Application Engineering,Kochi,Lead,Full Stack Engineer,40,21.46
+E01270,Quality Engineering,Chennai,Mid,QA Engineer,34,14.16
+E01271,Data and AI,Pune,Mid,Data Engineer,74,15.59
+E01272,Quality Engineering,Kochi,Junior,Automation Engineer,26,7.79
+E01273,Data and AI,Hyderabad,Mid,Data Analyst,21,12.51
+E01274,Data and AI,Hyderabad,Junior,Data Analyst,45,6.43
+E01275,Quality Engineering,Hyderabad,Junior,QA Lead,20,8.18
+E01276,Data and AI,Chennai,Lead,Data Analyst,28,31.04
+E01277,GenAI,Bengaluru,Senior,AI Product Analyst,29,31.66
+E01278,Data and AI,Kochi,Mid,Data Scientist,32,14.44
+E01279,Quality Engineering,Chennai,Mid,QA Engineer,21,13.46
+E01280,Quality Engineering,Hyderabad,Junior,Automation Engineer,10,5.96
+E01281,Application Engineering,Chennai,Mid,Full Stack Engineer,19,17.77
+E01282,GenAI,Chennai,Senior,ML Engineer,35,28.09
+E01283,Application Engineering,Chennai,Mid,Tech Lead,13,11.44
+E01284,Application Engineering,Bengaluru,Junior,Tech Lead,17,7.37
+E01285,Application Engineering,Bengaluru,Lead,Full Stack Engineer,90,28.73
+E01286,Data and AI,Pune,Junior,Data Analyst,41,6.08
+E01287,Data and AI,Hyderabad,Junior,Data Scientist,13,7.99
+E01288,Application Engineering,Chennai,Junior,Full Stack Engineer,39,6.02
+E01289,Application Engineering,Hyderabad,Mid,Full Stack Engineer,7,9.65
+E01290,Quality Engineering,Chennai,Junior,Automation Engineer,32,9.16
+E01291,Quality Engineering,Chennai,Senior,Automation Engineer,44,15.61
+E01292,Data and AI,Chennai,Mid,Data Scientist,25,15.35
+E01293,Data and AI,Hyderabad,Senior,Data Analyst,39,27.2
+E01294,Application Engineering,Chennai,Mid,Full Stack Engineer,19,12.19
+E01295,Application Engineering,Hyderabad,Junior,Tech Lead,11,5.67
+E01296,Quality Engineering,Pune,Junior,QA Engineer,54,6.6
+E01297,Data and AI,Hyderabad,Junior,Data Engineer,8,8.36
+E01298,Application Engineering,Chennai,Senior,Software Engineer,48,14.58
+E01299,Quality Engineering,Bengaluru,Junior,QA Lead,26,4.48
+E01300,Application Engineering,Pune,Senior,Software Engineer,3,21.68
+E01301,GenAI,Hyderabad,Lead,GenAI Engineer,8,32.06
+E01302,GenAI,Hyderabad,Senior,AI Product Analyst,83,17.41
+E01303,Quality Engineering,Chennai,Junior,QA Lead,2,6.36
+E01304,Data and AI,Bengaluru,Junior,Data Engineer,22,7.65
+E01305,Application Engineering,Chennai,Senior,Software Engineer,12,21.07
+E01306,Quality Engineering,Kochi,Junior,QA Engineer,15,7.71
+E01307,Data and AI,Pune,Mid,Data Scientist,17,15.1
+E01308,Quality Engineering,Kochi,Lead,Automation Engineer,6,18.75
+E01309,Data and AI,Bengaluru,Mid,Data Scientist,15,10.38
+E01310,Application Engineering,Bengaluru,Lead,Full Stack Engineer,35,23.48
+E01311,Quality Engineering,Bengaluru,Mid,QA Engineer,35,11.37
+E01312,Data and AI,Kochi,Junior,Data Engineer,27,11.64
+E01313,Data and AI,Hyderabad,Junior,Data Scientist,19,7.27
+E01314,Quality Engineering,Chennai,Junior,Automation Engineer,47,8.21
+E01315,Application Engineering,Chennai,Mid,Tech Lead,26,12.03
+E01316,Quality Engineering,Kochi,Mid,QA Engineer,109,10.25
+E01317,Application Engineering,Bengaluru,Mid,Software Engineer,73,13.92
+E01318,Application Engineering,Pune,Mid,Tech Lead,73,9.61
+E01319,Data and AI,Pune,Junior,Data Scientist,19,8.21
+E01320,Application Engineering,Bengaluru,Junior,Tech Lead,19,6.53
+E01321,Application Engineering,Pune,Lead,Software Engineer,57,36.14
+E01322,Data and AI,Pune,Mid,Data Analyst,26,16.23
+E01323,Data and AI,Kochi,Junior,Data Analyst,13,10.54
+E01324,Quality Engineering,Chennai,Junior,QA Engineer,28,5.87
+E01325,Quality Engineering,Kochi,Senior,QA Lead,67,14.86
+E01326,Quality Engineering,Chennai,Senior,QA Lead,32,16.91
+E01327,Quality Engineering,Bengaluru,Mid,QA Engineer,14,11.72
+E01328,Data and AI,Chennai,Senior,Data Scientist,26,29.83
+E01329,Data and AI,Chennai,Junior,Data Scientist,8,7.91
+E01330,Data and AI,Chennai,Mid,Data Scientist,23,15.85
+E01331,Quality Engineering,Bengaluru,Mid,Automation Engineer,17,7.65
+E01332,Application Engineering,Chennai,Mid,Tech Lead,45,11.92
+E01333,Application Engineering,Hyderabad,Senior,Full Stack Engineer,25,15.22
+E01334,Data and AI,Chennai,Mid,Data Scientist,21,9.67
+E01335,GenAI,Hyderabad,Mid,ML Engineer,15,14.93
+E01336,Application Engineering,Kochi,Senior,Tech Lead,48,17.32
+E01337,Quality Engineering,Kochi,Mid,QA Engineer,29,7.94
+E01338,GenAI,Bengaluru,Lead,GenAI Engineer,52,26.78
+E01339,Application Engineering,Chennai,Junior,Software Engineer,10,6.3
+E01340,Data and AI,Hyderabad,Junior,Data Analyst,31,7.57
+E01341,Quality Engineering,Bengaluru,Mid,Automation Engineer,23,9.86
+E01342,Quality Engineering,Hyderabad,Mid,QA Engineer,42,12.31
+E01343,Quality Engineering,Bengaluru,Lead,Automation Engineer,7,23.55
+E01344,Data and AI,Chennai,Senior,Data Engineer,63,16.83
+E01345,Application Engineering,Chennai,Senior,Software Engineer,18,15.84
+E01346,Data and AI,Pune,Junior,Data Scientist,38,11.04
+E01347,Quality Engineering,Kochi,Mid,QA Engineer,51,11.91
+E01348,GenAI,Chennai,Junior,ML Engineer,62,8.07
+E01349,Application Engineering,Hyderabad,Junior,Full Stack Engineer,9,6.97
+E01350,Data and AI,Pune,Lead,Data Analyst,11,28.08
+E01351,Application Engineering,Hyderabad,Mid,Full Stack Engineer,44,11.31
+E01352,Quality Engineering,Bengaluru,Mid,Automation Engineer,19,12.51
+E01353,GenAI,Bengaluru,Mid,GenAI Engineer,22,12.78
+E01354,Data and AI,Chennai,Senior,Data Scientist,43,17.89
+E01355,Quality Engineering,Kochi,Mid,QA Engineer,80,8.87
+E01356,Quality Engineering,Pune,Junior,QA Engineer,55,7.22
+E01357,Quality Engineering,Hyderabad,Mid,Automation Engineer,49,8.27
+E01358,Application Engineering,Pune,Junior,Software Engineer,42,6.76
+E01359,Data and AI,Chennai,Junior,Data Engineer,10,7.18
+E01360,Data and AI,Chennai,Junior,Data Engineer,41,7.7
+E01361,Application Engineering,Chennai,Senior,Software Engineer,17,17.64
+E01362,Data and AI,Pune,Junior,Data Scientist,63,7.37
+E01363,Application Engineering,Hyderabad,Junior,Software Engineer,36,5.05
+E01364,Application Engineering,Pune,Mid,Tech Lead,9,10.66
+E01365,Data and AI,Chennai,Junior,Data Scientist,34,8.63
+E01366,Quality Engineering,Chennai,Lead,Automation Engineer,52,31.26
+E01367,Quality Engineering,Kochi,Junior,QA Lead,10,5.71
+E01368,Application Engineering,Bengaluru,Senior,Software Engineer,46,18.76
+E01369,Application Engineering,Pune,Mid,Tech Lead,36,9.48
+E01370,GenAI,Hyderabad,Mid,AI Product Analyst,19,16.29
+E01371,Application Engineering,Hyderabad,Junior,Tech Lead,7,5.74
+E01372,Data and AI,Bengaluru,Mid,Data Engineer,34,10.75
+E01373,Application Engineering,Chennai,Senior,Full Stack Engineer,49,19.36
+E01374,Data and AI,Chennai,Junior,Data Scientist,17,6.19
+E01375,Application Engineering,Hyderabad,Mid,Full Stack Engineer,26,9.33
+E01376,Application Engineering,Chennai,Junior,Tech Lead,56,9.1
+E01377,GenAI,Chennai,Senior,ML Engineer,44,28.8
+E01378,Application Engineering,Chennai,Senior,Software Engineer,49,16.49
+E01379,Application Engineering,Chennai,Junior,Tech Lead,12,6.86
+E01380,Application Engineering,Pune,Senior,Software Engineer,8,19.19
+E01381,Data and AI,Bengaluru,Mid,Data Analyst,52,10.76
+E01382,Application Engineering,Bengaluru,Junior,Tech Lead,23,6.36
+E01383,Data and AI,Chennai,Lead,Data Analyst,18,32.13
+E01384,Application Engineering,Chennai,Mid,Full Stack Engineer,61,13.83
+E01385,Data and AI,Chennai,Mid,Data Analyst,36,12.4
+E01386,Data and AI,Chennai,Mid,Data Scientist,71,11.44
+E01387,Quality Engineering,Hyderabad,Mid,QA Engineer,58,11.74
+E01388,Application Engineering,Bengaluru,Mid,Tech Lead,15,12.56
+E01389,Quality Engineering,Bengaluru,Senior,QA Lead,18,22.76
+E01390,Application Engineering,Chennai,Junior,Software Engineer,25,7.03
+E01391,Quality Engineering,Bengaluru,Lead,Automation Engineer,41,23.6
+E01392,Quality Engineering,Hyderabad,Junior,Automation Engineer,54,5.66
+E01393,GenAI,Hyderabad,Junior,AI Product Analyst,25,8.98
+E01394,Data and AI,Bengaluru,Mid,Data Analyst,3,8.47
+E01395,GenAI,Hyderabad,Senior,AI Product Analyst,26,24.54
+E01396,GenAI,Pune,Senior,AI Product Analyst,28,15.84
+E01397,Quality Engineering,Chennai,Lead,Automation Engineer,57,30.53
+E01398,Data and AI,Bengaluru,Junior,Data Engineer,80,7.44
+E01399,Quality Engineering,Hyderabad,Mid,QA Engineer,55,16.42
+E01400,Data and AI,Chennai,Mid,Data Analyst,27,13.9
+E01401,Quality Engineering,Chennai,Mid,QA Lead,37,10.44
+E01402,GenAI,Bengaluru,Mid,GenAI Engineer,27,10.36
+E01403,Data and AI,Bengaluru,Senior,Data Engineer,12,21.47
+E01404,GenAI,Hyderabad,Junior,GenAI Engineer,43,11.52
+E01405,Data and AI,Pune,Junior,Data Analyst,29,6.49
+E01406,GenAI,Bengaluru,Junior,AI Product Analyst,23,10.61
+E01407,Application Engineering,Hyderabad,Mid,Software Engineer,46,10.6
+E01408,Application Engineering,Hyderabad,Mid,Full Stack Engineer,14,12.56
+E01409,Application Engineering,Hyderabad,Junior,Tech Lead,31,5.89
+E01410,Data and AI,Bengaluru,Junior,Data Scientist,45,7.82
+E01411,Quality Engineering,Bengaluru,Lead,Automation Engineer,51,25.62
+E01412,Application Engineering,Chennai,Lead,Full Stack Engineer,26,21.22
+E01413,Data and AI,Kochi,Mid,Data Scientist,13,13.25
+E01414,Data and AI,Chennai,Lead,Data Engineer,37,33.56
+E01415,Quality Engineering,Pune,Junior,QA Engineer,38,6.33
+E01416,Application Engineering,Chennai,Senior,Tech Lead,9,25.15
+E01417,GenAI,Hyderabad,Mid,ML Engineer,18,16.17
+E01418,GenAI,Pune,Mid,ML Engineer,27,14.75
+E01419,Quality Engineering,Hyderabad,Junior,QA Lead,44,8.18
+E01420,GenAI,Chennai,Senior,ML Engineer,21,20.45
+E01421,Application Engineering,Bengaluru,Senior,Software Engineer,15,15.3
+E01422,GenAI,Chennai,Junior,GenAI Engineer,16,9.04
+E01423,Data and AI,Chennai,Mid,Data Analyst,48,13.62
+E01424,Quality Engineering,Pune,Lead,Automation Engineer,95,27.46
+E01425,Application Engineering,Hyderabad,Senior,Full Stack Engineer,8,11.85
+E01426,Quality Engineering,Chennai,Senior,QA Engineer,44,18.08
+E01427,Data and AI,Bengaluru,Senior,Data Analyst,74,20.49
+E01428,Quality Engineering,Bengaluru,Mid,QA Lead,22,11.54
+E01429,Quality Engineering,Chennai,Junior,QA Engineer,33,5.79
+E01430,Application Engineering,Hyderabad,Senior,Software Engineer,11,18.94
+E01431,Application Engineering,Hyderabad,Junior,Full Stack Engineer,63,6.79
+E01432,Quality Engineering,Chennai,Junior,QA Engineer,48,5.47
+E01433,GenAI,Bengaluru,Mid,AI Product Analyst,52,11.7
+E01434,Application Engineering,Hyderabad,Mid,Full Stack Engineer,39,10.62
+E01435,Data and AI,Hyderabad,Junior,Data Engineer,79,8.56
+E01436,Application Engineering,Bengaluru,Senior,Full Stack Engineer,16,13.55
+E01437,Application Engineering,Hyderabad,Mid,Tech Lead,37,10.78
+E01438,Application Engineering,Bengaluru,Junior,Tech Lead,8,5.83
+E01439,GenAI,Hyderabad,Junior,GenAI Engineer,68,8.76
+E01440,GenAI,Chennai,Senior,GenAI Engineer,7,19.94
+E01441,Application Engineering,Chennai,Junior,Software Engineer,13,5.46
+E01442,Application Engineering,Pune,Lead,Tech Lead,18,23.89
+E01443,Data and AI,Bengaluru,Junior,Data Scientist,13,7.29
+E01444,Application Engineering,Chennai,Senior,Tech Lead,31,22.26
+E01445,Application Engineering,Chennai,Junior,Software Engineer,8,6.98
+E01446,Application Engineering,Kochi,Junior,Full Stack Engineer,9,6.58
+E01447,GenAI,Hyderabad,Junior,GenAI Engineer,75,10.78
+E01448,Quality Engineering,Pune,Senior,QA Lead,16,24.77
+E01449,Data and AI,Chennai,Mid,Data Scientist,37,14.75
+E01450,Quality Engineering,Bengaluru,Mid,Automation Engineer,56,14.39
+E01451,Quality Engineering,Chennai,Senior,QA Engineer,10,20.61
+E01452,Data and AI,Chennai,Senior,Data Scientist,73,18.78
+E01453,Application Engineering,Chennai,Lead,Software Engineer,19,21.92
+E01454,Quality Engineering,Chennai,Mid,QA Engineer,75,11.0
+E01455,Application Engineering,Chennai,Junior,Tech Lead,19,5.68
+E01456,Application Engineering,Chennai,Senior,Software Engineer,2,17.09
+E01457,Quality Engineering,Bengaluru,Senior,Automation Engineer,61,19.3
+E01458,GenAI,Hyderabad,Junior,ML Engineer,16,8.83
+E01459,Application Engineering,Bengaluru,Mid,Software Engineer,19,14.47
+E01460,Quality Engineering,Pune,Lead,QA Lead,35,24.07
+E01461,Data and AI,Hyderabad,Junior,Data Scientist,8,11.3
+E01462,Application Engineering,Chennai,Junior,Software Engineer,23,6.82
+E01463,Quality Engineering,Bengaluru,Mid,Automation Engineer,20,9.67
+E01464,Quality Engineering,Kochi,Mid,Automation Engineer,66,11.19
+E01465,Quality Engineering,Chennai,Senior,QA Lead,66,23.98
+E01466,GenAI,Chennai,Senior,GenAI Engineer,49,24.65
+E01467,Data and AI,Hyderabad,Junior,Data Analyst,47,10.12
+E01468,Data and AI,Pune,Junior,Data Analyst,10,7.63
+E01469,Quality Engineering,Pune,Junior,QA Engineer,47,5.69
+E01470,Application Engineering,Bengaluru,Junior,Software Engineer,30,5.4
+E01471,Quality Engineering,Hyderabad,Lead,QA Lead,42,28.02
+E01472,Data and AI,Pune,Mid,Data Analyst,98,12.49
+E01473,Data and AI,Bengaluru,Mid,Data Scientist,62,16.85
+E01474,Data and AI,Chennai,Mid,Data Engineer,86,14.1
+E01475,Data and AI,Hyderabad,Mid,Data Scientist,42,11.01
+E01476,Quality Engineering,Bengaluru,Mid,QA Engineer,49,13.81
+E01477,Application Engineering,Chennai,Mid,Software Engineer,12,10.34
+E01478,Application Engineering,Bengaluru,Senior,Tech Lead,14,16.54
+E01479,Application Engineering,Kochi,Mid,Software Engineer,61,15.08
+E01480,Application Engineering,Pune,Senior,Full Stack Engineer,11,13.21
+E01481,Quality Engineering,Hyderabad,Mid,QA Lead,37,10.85
+E01482,Quality Engineering,Kochi,Junior,QA Engineer,15,7.52
+E01483,GenAI,Chennai,Mid,GenAI Engineer,44,14.32
+E01484,Application Engineering,Chennai,Junior,Tech Lead,57,6.95
+E01485,Data and AI,Hyderabad,Junior,Data Analyst,18,9.52
+E01486,Quality Engineering,Hyderabad,Mid,Automation Engineer,30,10.23
+E01487,Quality Engineering,Pune,Senior,Automation Engineer,44,24.31
+E01488,GenAI,Pune,Mid,GenAI Engineer,36,14.93
+E01489,Data and AI,Chennai,Senior,Data Scientist,76,18.38
+E01490,Quality Engineering,Hyderabad,Mid,QA Lead,73,9.59
+E01491,Application Engineering,Chennai,Junior,Software Engineer,25,8.49
+E01492,Data and AI,Bengaluru,Mid,Data Analyst,27,13.76
+E01493,Data and AI,Chennai,Senior,Data Analyst,62,16.16
+E01494,Data and AI,Chennai,Mid,Data Scientist,24,15.72
+E01495,Application Engineering,Bengaluru,Senior,Full Stack Engineer,28,12.68
+E01496,GenAI,Pune,Senior,ML Engineer,102,24.41
+E01497,Application Engineering,Chennai,Mid,Tech Lead,79,11.42
+E01498,Data and AI,Hyderabad,Mid,Data Analyst,54,16.21
+E01499,Application Engineering,Hyderabad,Lead,Software Engineer,20,25.98
+E01500,Quality Engineering,Kochi,Senior,Automation Engineer,37,15.55
+E01501,Application Engineering,Chennai,Mid,Tech Lead,41,12.52
+E01502,Quality Engineering,Chennai,Mid,Automation Engineer,17,13.46
+E01503,Data and AI,Pune,Senior,Data Analyst,28,26.54
+E01504,Data and AI,Chennai,Junior,Data Scientist,75,6.1
+E01505,GenAI,Chennai,Junior,GenAI Engineer,38,8.32
+E01506,Quality Engineering,Pune,Senior,QA Lead,4,15.87
+E01507,Data and AI,Bengaluru,Mid,Data Engineer,14,14.3
+E01508,Data and AI,Hyderabad,Senior,Data Scientist,29,25.79
+E01509,Data and AI,Hyderabad,Junior,Data Engineer,3,6.68
+E01510,Data and AI,Bengaluru,Junior,Data Analyst,5,6.36
+E01511,Application Engineering,Chennai,Junior,Software Engineer,21,8.34
+E01512,Application Engineering,Chennai,Mid,Software Engineer,13,14.31
+E01513,Quality Engineering,Chennai,Mid,QA Engineer,13,9.23
+E01514,GenAI,Bengaluru,Mid,ML Engineer,44,16.16
+E01515,Application Engineering,Hyderabad,Mid,Full Stack Engineer,20,15.58
+E01516,Data and AI,Bengaluru,Junior,Data Engineer,18,7.64
+E01517,Application Engineering,Chennai,Senior,Tech Lead,15,14.07
+E01518,GenAI,Bengaluru,Senior,ML Engineer,24,26.05
+E01519,Quality Engineering,Chennai,Mid,QA Engineer,51,8.84
+E01520,Data and AI,Bengaluru,Junior,Data Analyst,31,9.8
+E01521,Quality Engineering,Kochi,Mid,QA Lead,55,9.52
+E01522,Quality Engineering,Hyderabad,Junior,QA Lead,86,4.89
+E01523,Quality Engineering,Bengaluru,Mid,QA Lead,26,12.03
+E01524,Quality Engineering,Kochi,Junior,QA Lead,60,8.77
+E01525,Data and AI,Bengaluru,Mid,Data Engineer,29,12.24
+E01526,Data and AI,Kochi,Junior,Data Engineer,120,9.28
+E01527,GenAI,Kochi,Mid,GenAI Engineer,81,16.33
+E01528,Data and AI,Hyderabad,Senior,Data Engineer,41,20.54
+E01529,Data and AI,Chennai,Senior,Data Analyst,36,25.37
+E01530,GenAI,Hyderabad,Mid,AI Product Analyst,22,11.42
+E01531,Application Engineering,Bengaluru,Senior,Tech Lead,37,16.47
+E01532,Data and AI,Chennai,Senior,Data Analyst,15,16.48
+E01533,Quality Engineering,Hyderabad,Senior,QA Lead,33,17.82
+E01534,Data and AI,Pune,Junior,Data Engineer,26,7.14
+E01535,Data and AI,Hyderabad,Junior,Data Scientist,32,8.49
+E01536,Application Engineering,Pune,Mid,Software Engineer,39,9.31
+E01537,GenAI,Hyderabad,Junior,AI Product Analyst,16,9.15
+E01538,GenAI,Pune,Mid,GenAI Engineer,12,13.81
+E01539,Quality Engineering,Bengaluru,Mid,QA Lead,39,11.11
+E01540,Quality Engineering,Hyderabad,Mid,QA Lead,10,11.32
+E01541,Data and AI,Bengaluru,Junior,Data Scientist,54,7.07
+E01542,Application Engineering,Chennai,Junior,Software Engineer,62,7.55
+E01543,Application Engineering,Bengaluru,Senior,Software Engineer,55,20.14
+E01544,Application Engineering,Hyderabad,Mid,Tech Lead,16,10.66
+E01545,Data and AI,Chennai,Senior,Data Engineer,11,16.72
+E01546,Quality Engineering,Chennai,Mid,QA Engineer,45,10.3
+E01547,Application Engineering,Bengaluru,Junior,Software Engineer,55,6.72
+E01548,Data and AI,Bengaluru,Senior,Data Analyst,33,18.65
+E01549,Application Engineering,Hyderabad,Junior,Full Stack Engineer,58,5.32
+E01550,Data and AI,Pune,Mid,Data Scientist,86,10.05
+E01551,Data and AI,Bengaluru,Mid,Data Analyst,79,11.34
+E01552,Data and AI,Pune,Senior,Data Engineer,32,21.23
+E01553,Data and AI,Chennai,Lead,Data Analyst,16,35.1
+E01554,GenAI,Chennai,Senior,AI Product Analyst,9,25.7
+E01555,Quality Engineering,Pune,Mid,Automation Engineer,38,15.04
+E01556,Data and AI,Chennai,Mid,Data Scientist,44,10.82
+E01557,Quality Engineering,Pune,Mid,Automation Engineer,27,8.21
+E01558,GenAI,Hyderabad,Junior,GenAI Engineer,61,9.65
+E01559,GenAI,Hyderabad,Mid,GenAI Engineer,22,16.84
+E01560,Application Engineering,Bengaluru,Lead,Full Stack Engineer,36,29.16
+E01561,Application Engineering,Chennai,Senior,Software Engineer,20,17.68
+E01562,Quality Engineering,Bengaluru,Junior,QA Engineer,16,6.71
+E01563,Data and AI,Chennai,Senior,Data Scientist,57,17.24
+E01564,Quality Engineering,Chennai,Mid,Automation Engineer,19,11.06
+E01565,Data and AI,Bengaluru,Senior,Data Analyst,61,16.1
+E01566,Data and AI,Bengaluru,Junior,Data Analyst,54,7.35
+E01567,Data and AI,Hyderabad,Mid,Data Scientist,25,12.11
+E01568,Data and AI,Bengaluru,Lead,Data Scientist,47,25.98
+E01569,Data and AI,Bengaluru,Junior,Data Engineer,59,5.59
+E01570,GenAI,Bengaluru,Junior,AI Product Analyst,21,7.4
+E01571,Quality Engineering,Chennai,Junior,QA Lead,16,6.15
+E01572,GenAI,Kochi,Mid,ML Engineer,27,14.08
+E01573,Data and AI,Pune,Mid,Data Engineer,43,14.91
+E01574,GenAI,Chennai,Junior,GenAI Engineer,71,10.9
+E01575,Quality Engineering,Pune,Mid,QA Lead,42,11.06
+E01576,Quality Engineering,Hyderabad,Mid,QA Lead,37,9.37
+E01577,Data and AI,Bengaluru,Senior,Data Analyst,24,16.4
+E01578,Application Engineering,Chennai,Lead,Software Engineer,14,27.09
+E01579,Data and AI,Bengaluru,Junior,Data Engineer,64,10.03
+E01580,Quality Engineering,Bengaluru,Mid,Automation Engineer,29,10.85
+E01581,Data and AI,Chennai,Mid,Data Analyst,90,12.39
+E01582,Application Engineering,Bengaluru,Junior,Tech Lead,42,6.81
+E01583,Application Engineering,Pune,Mid,Full Stack Engineer,17,9.82
+E01584,Quality Engineering,Chennai,Senior,QA Lead,20,27.06
+E01585,Quality Engineering,Hyderabad,Mid,QA Lead,17,10.73
+E01586,Quality Engineering,Bengaluru,Senior,QA Lead,50,15.86
+E01587,Quality Engineering,Bengaluru,Senior,Automation Engineer,41,19.57
+E01588,Quality Engineering,Bengaluru,Mid,QA Engineer,77,13.66
+E01589,GenAI,Chennai,Mid,AI Product Analyst,17,21.93
+E01590,Data and AI,Pune,Junior,Data Analyst,33,7.92
+E01591,Data and AI,Kochi,Mid,Data Engineer,11,8.06
+E01592,Quality Engineering,Bengaluru,Mid,Automation Engineer,27,14.55
+E01593,Application Engineering,Bengaluru,Junior,Full Stack Engineer,35,10.48
+E01594,Data and AI,Pune,Mid,Data Scientist,66,10.01
+E01595,Quality Engineering,Pune,Senior,Automation Engineer,24,18.94
+E01596,Data and AI,Chennai,Junior,Data Scientist,63,9.02
+E01597,Application Engineering,Bengaluru,Mid,Tech Lead,33,9.61
+E01598,Data and AI,Pune,Mid,Data Analyst,2,11.72
+E01599,GenAI,Bengaluru,Senior,ML Engineer,54,33.72
+E01600,Application Engineering,Hyderabad,Lead,Software Engineer,51,34.7
+E01601,Application Engineering,Pune,Junior,Software Engineer,17,5.61
+E01602,Application Engineering,Bengaluru,Senior,Full Stack Engineer,33,18.6
+E01603,Quality Engineering,Chennai,Mid,QA Lead,11,9.22
+E01604,Quality Engineering,Chennai,Lead,QA Engineer,13,17.84
+E01605,Quality Engineering,Hyderabad,Mid,QA Lead,16,15.25
+E01606,Quality Engineering,Chennai,Mid,QA Lead,51,14.08
+E01607,Quality Engineering,Kochi,Junior,QA Engineer,38,4.8
+E01608,GenAI,Chennai,Mid,GenAI Engineer,11,16.73
+E01609,Data and AI,Hyderabad,Mid,Data Engineer,47,10.58
+E01610,GenAI,Chennai,Senior,AI Product Analyst,22,25.42
+E01611,Data and AI,Bengaluru,Mid,Data Engineer,15,12.64
+E01612,Data and AI,Kochi,Lead,Data Analyst,61,24.42
+E01613,Quality Engineering,Chennai,Lead,QA Engineer,9,24.67
+E01614,Data and AI,Chennai,Lead,Data Scientist,12,36.42
+E01615,Data and AI,Bengaluru,Mid,Data Engineer,39,15.16
+E01616,Quality Engineering,Chennai,Mid,Automation Engineer,8,10.93
+E01617,Quality Engineering,Bengaluru,Mid,QA Engineer,52,10.44
+E01618,Data and AI,Bengaluru,Senior,Data Scientist,21,18.74
+E01619,Data and AI,Hyderabad,Junior,Data Analyst,7,8.4
+E01620,Application Engineering,Chennai,Junior,Software Engineer,12,7.55
+E01621,Quality Engineering,Chennai,Junior,QA Engineer,13,4.7
+E01622,Application Engineering,Bengaluru,Junior,Software Engineer,32,7.35
+E01623,GenAI,Chennai,Junior,GenAI Engineer,45,8.15
+E01624,Quality Engineering,Hyderabad,Senior,Automation Engineer,100,12.94
+E01625,Data and AI,Bengaluru,Senior,Data Engineer,53,22.91
+E01626,Application Engineering,Bengaluru,Lead,Full Stack Engineer,16,24.94
+E01627,Quality Engineering,Hyderabad,Mid,Automation Engineer,48,9.27
+E01628,Quality Engineering,Bengaluru,Senior,Automation Engineer,21,17.23
+E01629,Application Engineering,Bengaluru,Lead,Software Engineer,5,31.97
+E01630,Data and AI,Pune,Senior,Data Scientist,15,23.55
+E01631,Application Engineering,Kochi,Lead,Tech Lead,40,32.33
+E01632,Data and AI,Pune,Lead,Data Engineer,11,28.08
+E01633,Quality Engineering,Bengaluru,Senior,QA Lead,93,16.76
+E01634,Application Engineering,Chennai,Mid,Software Engineer,119,9.18
+E01635,GenAI,Chennai,Mid,ML Engineer,17,10.34
+E01636,GenAI,Chennai,Junior,AI Product Analyst,40,10.18
+E01637,Application Engineering,Hyderabad,Junior,Tech Lead,50,9.47
+E01638,Application Engineering,Pune,Mid,Tech Lead,77,12.8
+E01639,Quality Engineering,Chennai,Junior,QA Lead,5,4.74
+E01640,GenAI,Chennai,Mid,GenAI Engineer,34,10.74
+E01641,Data and AI,Chennai,Senior,Data Analyst,35,19.24
+E01642,Quality Engineering,Bengaluru,Junior,Automation Engineer,37,5.36
+E01643,Data and AI,Hyderabad,Junior,Data Analyst,39,8.58
+E01644,Quality Engineering,Chennai,Junior,Automation Engineer,11,6.3
+E01645,Quality Engineering,Chennai,Mid,QA Lead,31,11.36
+E01646,Application Engineering,Hyderabad,Junior,Software Engineer,22,8.06
+E01647,GenAI,Pune,Mid,AI Product Analyst,49,11.24
+E01648,Data and AI,Chennai,Junior,Data Engineer,33,7.18
+E01649,Quality Engineering,Chennai,Mid,QA Engineer,68,11.16
+E01650,Data and AI,Pune,Junior,Data Engineer,34,8.51
+E01651,Quality Engineering,Chennai,Senior,Automation Engineer,45,17.9
+E01652,Data and AI,Kochi,Mid,Data Analyst,35,11.91
+E01653,Quality Engineering,Bengaluru,Senior,Automation Engineer,74,16.23
+E01654,Quality Engineering,Chennai,Mid,QA Lead,12,12.85
+E01655,Data and AI,Kochi,Lead,Data Analyst,119,33.95
+E01656,Application Engineering,Pune,Junior,Tech Lead,87,5.71
+E01657,GenAI,Chennai,Junior,GenAI Engineer,14,9.29
+E01658,Data and AI,Chennai,Senior,Data Engineer,24,22.7
+E01659,Quality Engineering,Chennai,Senior,QA Engineer,31,16.33
+E01660,Quality Engineering,Pune,Mid,QA Lead,56,9.45
+E01661,Application Engineering,Bengaluru,Senior,Full Stack Engineer,46,17.77
+E01662,GenAI,Bengaluru,Mid,ML Engineer,21,13.62
+E01663,Application Engineering,Bengaluru,Senior,Tech Lead,7,16.75
+E01664,Quality Engineering,Kochi,Mid,QA Engineer,54,10.29
+E01665,Application Engineering,Kochi,Senior,Full Stack Engineer,41,18.79
+E01666,Quality Engineering,Chennai,Junior,Automation Engineer,4,6.98
+E01667,Data and AI,Chennai,Junior,Data Scientist,15,6.12
+E01668,Application Engineering,Hyderabad,Mid,Tech Lead,18,8.8
+E01669,GenAI,Chennai,Junior,AI Product Analyst,24,7.52
+E01670,Quality Engineering,Hyderabad,Lead,Automation Engineer,18,27.29
+E01671,Application Engineering,Pune,Lead,Tech Lead,37,29.92
+E01672,Application Engineering,Chennai,Senior,Full Stack Engineer,25,17.81
+E01673,Application Engineering,Bengaluru,Mid,Software Engineer,32,11.03
+E01674,Quality Engineering,Chennai,Junior,Automation Engineer,23,4.92
+E01675,Application Engineering,Bengaluru,Mid,Software Engineer,23,11.33
+E01676,Application Engineering,Pune,Mid,Full Stack Engineer,15,12.33
+E01677,Application Engineering,Bengaluru,Mid,Software Engineer,25,8.79
+E01678,Quality Engineering,Bengaluru,Junior,QA Engineer,23,7.22
+E01679,Quality Engineering,Chennai,Senior,QA Lead,33,19.85
+E01680,Application Engineering,Chennai,Mid,Full Stack Engineer,28,11.04
+E01681,Quality Engineering,Bengaluru,Mid,QA Lead,24,12.55
+E01682,Application Engineering,Chennai,Lead,Tech Lead,73,30.84
+E01683,Quality Engineering,Pune,Senior,QA Lead,25,22.12
+E01684,Quality Engineering,Hyderabad,Junior,QA Lead,16,6.86
+E01685,Application Engineering,Kochi,Senior,Software Engineer,15,19.48
+E01686,Quality Engineering,Pune,Mid,Automation Engineer,40,10.85
+E01687,Quality Engineering,Bengaluru,Mid,QA Lead,19,8.91
+E01688,Application Engineering,Kochi,Lead,Full Stack Engineer,32,27.12
+E01689,Data and AI,Hyderabad,Mid,Data Engineer,44,11.76
+E01690,Quality Engineering,Chennai,Junior,Automation Engineer,45,6.03
+E01691,Quality Engineering,Hyderabad,Senior,QA Lead,18,18.04
+E01692,Quality Engineering,Bengaluru,Mid,QA Engineer,83,8.91
+E01693,Application Engineering,Chennai,Lead,Tech Lead,9,16.95
+E01694,Quality Engineering,Hyderabad,Mid,QA Engineer,29,14.9
+E01695,Application Engineering,Chennai,Mid,Software Engineer,41,12.73
+E01696,Application Engineering,Chennai,Junior,Full Stack Engineer,38,5.98
+E01697,Application Engineering,Pune,Mid,Full Stack Engineer,9,11.83
+E01698,Data and AI,Chennai,Mid,Data Analyst,95,11.5
+E01699,Application Engineering,Pune,Senior,Tech Lead,14,21.38
+E01700,GenAI,Chennai,Senior,ML Engineer,23,22.74
+E01701,Data and AI,Bengaluru,Junior,Data Scientist,9,7.88
+E01702,Quality Engineering,Bengaluru,Junior,QA Engineer,9,7.43
+E01703,Quality Engineering,Hyderabad,Mid,Automation Engineer,7,11.92
+E01704,Application Engineering,Chennai,Senior,Full Stack Engineer,61,22.81
+E01705,Quality Engineering,Bengaluru,Junior,QA Lead,42,7.32
+E01706,Application Engineering,Bengaluru,Mid,Software Engineer,39,8.92
+E01707,Quality Engineering,Hyderabad,Mid,Automation Engineer,50,12.54
+E01708,Quality Engineering,Bengaluru,Junior,QA Engineer,16,5.36
+E01709,Data and AI,Chennai,Junior,Data Scientist,42,8.91
+E01710,Application Engineering,Hyderabad,Senior,Full Stack Engineer,46,21.45
+E01711,Data and AI,Bengaluru,Senior,Data Engineer,11,17.49
+E01712,Data and AI,Pune,Junior,Data Scientist,83,7.29
+E01713,Data and AI,Hyderabad,Junior,Data Engineer,2,6.56
+E01714,Application Engineering,Hyderabad,Mid,Tech Lead,18,11.56
+E01715,Application Engineering,Hyderabad,Junior,Full Stack Engineer,30,7.06
+E01716,Data and AI,Hyderabad,Lead,Data Analyst,63,28.77
+E01717,Application Engineering,Chennai,Mid,Tech Lead,12,14.28
+E01718,Quality Engineering,Chennai,Senior,QA Lead,55,29.86
+E01719,Quality Engineering,Kochi,Junior,QA Engineer,39,6.21
+E01720,GenAI,Chennai,Mid,GenAI Engineer,89,14.2
+E01721,Application Engineering,Bengaluru,Junior,Software Engineer,40,5.66
+E01722,Data and AI,Hyderabad,Senior,Data Engineer,23,26.42
+E01723,Quality Engineering,Chennai,Mid,QA Lead,33,12.35
+E01724,Quality Engineering,Bengaluru,Lead,Automation Engineer,46,36.54
+E01725,Data and AI,Chennai,Junior,Data Engineer,7,7.14
+E01726,Quality Engineering,Kochi,Mid,QA Lead,35,11.54
+E01727,Application Engineering,Hyderabad,Mid,Full Stack Engineer,28,10.81
+E01728,Quality Engineering,Bengaluru,Senior,QA Lead,36,18.67
+E01729,GenAI,Chennai,Junior,GenAI Engineer,18,7.37
+E01730,Quality Engineering,Chennai,Senior,QA Engineer,8,22.54
+E01731,Data and AI,Pune,Mid,Data Analyst,12,12.84
+E01732,Application Engineering,Bengaluru,Mid,Software Engineer,20,9.74
+E01733,Quality Engineering,Chennai,Junior,QA Engineer,35,7.94
+E01734,Data and AI,Hyderabad,Junior,Data Engineer,35,6.67
+E01735,GenAI,Bengaluru,Junior,ML Engineer,88,8.68
+E01736,Quality Engineering,Bengaluru,Lead,QA Lead,48,27.08
+E01737,Quality Engineering,Chennai,Senior,QA Lead,12,14.46
+E01738,Application Engineering,Bengaluru,Mid,Software Engineer,14,10.57
+E01739,Quality Engineering,Hyderabad,Lead,Automation Engineer,43,21.67
+E01740,GenAI,Hyderabad,Junior,GenAI Engineer,44,5.92
+E01741,GenAI,Bengaluru,Senior,ML Engineer,47,24.48
+E01742,Data and AI,Pune,Mid,Data Analyst,41,14.6
+E01743,Application Engineering,Chennai,Junior,Full Stack Engineer,12,7.61
+E01744,Application Engineering,Chennai,Senior,Software Engineer,63,19.03
+E01745,Data and AI,Hyderabad,Junior,Data Analyst,54,9.82
+E01746,Data and AI,Chennai,Mid,Data Scientist,10,9.33
+E01747,Application Engineering,Bengaluru,Senior,Full Stack Engineer,16,17.85
+E01748,Quality Engineering,Bengaluru,Mid,QA Engineer,21,10.63
+E01749,Application Engineering,Chennai,Senior,Full Stack Engineer,14,24.11
+E01750,Quality Engineering,Chennai,Senior,QA Lead,21,17.44
+E01751,Quality Engineering,Chennai,Mid,QA Engineer,32,9.64
+E01752,GenAI,Chennai,Senior,AI Product Analyst,24,27.33
+E01753,Application Engineering,Chennai,Mid,Full Stack Engineer,13,11.66
+E01754,Application Engineering,Chennai,Junior,Full Stack Engineer,22,5.38
+E01755,Application Engineering,Chennai,Senior,Software Engineer,22,21.17
+E01756,Application Engineering,Hyderabad,Junior,Software Engineer,4,5.9
+E01757,Quality Engineering,Hyderabad,Lead,Automation Engineer,30,25.36
+E01758,Quality Engineering,Hyderabad,Junior,QA Lead,107,6.68
+E01759,Quality Engineering,Chennai,Senior,Automation Engineer,38,17.66
+E01760,Application Engineering,Kochi,Mid,Full Stack Engineer,89,10.84
+E01761,GenAI,Hyderabad,Mid,ML Engineer,32,13.99
+E01762,Application Engineering,Hyderabad,Mid,Full Stack Engineer,15,8.41
+E01763,Quality Engineering,Pune,Junior,Automation Engineer,8,6.21
+E01764,Quality Engineering,Pune,Junior,QA Engineer,30,6.52
+E01765,Application Engineering,Pune,Senior,Full Stack Engineer,58,17.44
+E01766,Application Engineering,Chennai,Junior,Full Stack Engineer,7,5.22
+E01767,Application Engineering,Bengaluru,Senior,Tech Lead,45,16.38
+E01768,Data and AI,Chennai,Junior,Data Engineer,46,5.92
+E01769,Data and AI,Hyderabad,Junior,Data Scientist,7,6.86
+E01770,Data and AI,Chennai,Junior,Data Analyst,28,11.07
+E01771,GenAI,Kochi,Junior,GenAI Engineer,27,8.69
+E01772,Quality Engineering,Bengaluru,Lead,Automation Engineer,10,18.26
+E01773,Quality Engineering,Pune,Mid,QA Lead,21,10.51
+E01774,Data and AI,Hyderabad,Lead,Data Scientist,48,25.69
+E01775,Data and AI,Bengaluru,Mid,Data Engineer,42,14.53
+E01776,Application Engineering,Pune,Senior,Tech Lead,16,16.71
+E01777,Data and AI,Kochi,Senior,Data Engineer,31,22.04
+E01778,Data and AI,Hyderabad,Mid,Data Scientist,38,14.14
+E01779,Quality Engineering,Bengaluru,Mid,QA Engineer,12,9.12
+E01780,GenAI,Chennai,Lead,ML Engineer,35,38.04
+E01781,Application Engineering,Bengaluru,Mid,Full Stack Engineer,29,13.7
+E01782,GenAI,Bengaluru,Mid,ML Engineer,97,12.73
+E01783,Quality Engineering,Bengaluru,Lead,Automation Engineer,22,20.93
+E01784,Data and AI,Chennai,Lead,Data Analyst,7,30.94
+E01785,Application Engineering,Chennai,Mid,Full Stack Engineer,72,15.57
+E01786,Application Engineering,Hyderabad,Junior,Full Stack Engineer,55,9.71
+E01787,Application Engineering,Chennai,Mid,Tech Lead,48,11.85
+E01788,Application Engineering,Chennai,Mid,Software Engineer,15,11.09
+E01789,Quality Engineering,Chennai,Junior,QA Engineer,29,9.74
+E01790,Quality Engineering,Kochi,Senior,QA Lead,23,15.97
+E01791,Quality Engineering,Pune,Mid,QA Engineer,45,11.95
+E01792,Application Engineering,Chennai,Junior,Tech Lead,18,4.96
+E01793,Application Engineering,Hyderabad,Junior,Full Stack Engineer,54,5.15
+E01794,Quality Engineering,Pune,Junior,QA Engineer,25,6.5
+E01795,Data and AI,Hyderabad,Lead,Data Engineer,65,30.62
+E01796,Application Engineering,Bengaluru,Mid,Full Stack Engineer,7,10.16
+E01797,GenAI,Hyderabad,Senior,AI Product Analyst,36,19.46
+E01798,Data and AI,Hyderabad,Mid,Data Engineer,19,15.44
+E01799,Data and AI,Hyderabad,Junior,Data Engineer,14,6.7
+E01800,Application Engineering,Pune,Mid,Software Engineer,44,11.03
+E01801,Quality Engineering,Chennai,Junior,QA Lead,20,6.68
+E01802,GenAI,Hyderabad,Junior,GenAI Engineer,2,8.48
+E01803,Quality Engineering,Hyderabad,Junior,QA Lead,30,4.7
+E01804,Quality Engineering,Hyderabad,Mid,QA Engineer,29,11.02
+E01805,Quality Engineering,Hyderabad,Mid,Automation Engineer,45,8.31
+E01806,Quality Engineering,Chennai,Lead,QA Engineer,32,33.25
+E01807,Application Engineering,Kochi,Junior,Full Stack Engineer,17,7.15
+E01808,Data and AI,Chennai,Mid,Data Analyst,39,12.62
+E01809,Quality Engineering,Chennai,Senior,QA Lead,30,14.91
+E01810,Quality Engineering,Hyderabad,Mid,QA Engineer,74,12.69
+E01811,Quality Engineering,Chennai,Senior,Automation Engineer,25,17.81
+E01812,Application Engineering,Bengaluru,Junior,Tech Lead,81,7.47
+E01813,Data and AI,Bengaluru,Mid,Data Engineer,24,10.37
+E01814,GenAI,Hyderabad,Mid,ML Engineer,103,15.14
+E01815,Data and AI,Pune,Lead,Data Engineer,31,29.85
+E01816,Quality Engineering,Chennai,Senior,QA Engineer,9,18.19
+E01817,Data and AI,Chennai,Lead,Data Engineer,25,26.5
+E01818,Data and AI,Kochi,Junior,Data Analyst,61,7.45
+E01819,Application Engineering,Chennai,Mid,Tech Lead,12,6.78
+E01820,Quality Engineering,Pune,Senior,QA Lead,10,14.72
+E01821,Application Engineering,Pune,Mid,Full Stack Engineer,3,10.83
+E01822,Data and AI,Chennai,Senior,Data Analyst,51,20.33
+E01823,Application Engineering,Bengaluru,Mid,Software Engineer,19,9.51
+E01824,Application Engineering,Hyderabad,Junior,Software Engineer,15,9.38
+E01825,Application Engineering,Kochi,Senior,Full Stack Engineer,40,12.15
+E01826,Application Engineering,Chennai,Senior,Software Engineer,76,20.61
+E01827,Application Engineering,Pune,Mid,Tech Lead,22,9.92
+E01828,GenAI,Kochi,Senior,ML Engineer,40,28.51
+E01829,Data and AI,Bengaluru,Junior,Data Scientist,27,11.21
+E01830,Application Engineering,Hyderabad,Mid,Full Stack Engineer,16,10.71
+E01831,Application Engineering,Chennai,Junior,Software Engineer,45,9.18
+E01832,GenAI,Bengaluru,Junior,GenAI Engineer,22,12.37
+E01833,Application Engineering,Bengaluru,Senior,Full Stack Engineer,109,22.33
+E01834,Data and AI,Bengaluru,Mid,Data Analyst,19,11.02
+E01835,GenAI,Pune,Lead,ML Engineer,39,33.83
+E01836,Application Engineering,Kochi,Senior,Tech Lead,11,16.57
+E01837,Quality Engineering,Pune,Lead,Automation Engineer,15,29.22
+E01838,Quality Engineering,Chennai,Mid,QA Engineer,61,11.08
+E01839,Quality Engineering,Hyderabad,Senior,QA Lead,4,12.76
+E01840,Application Engineering,Chennai,Junior,Software Engineer,58,5.32
+E01841,Quality Engineering,Chennai,Junior,Automation Engineer,20,5.14
+E01842,Application Engineering,Kochi,Senior,Tech Lead,16,18.65
+E01843,Data and AI,Chennai,Mid,Data Scientist,57,12.71
+E01844,Application Engineering,Hyderabad,Mid,Full Stack Engineer,36,11.61
+E01845,Quality Engineering,Pune,Mid,QA Engineer,48,12.51
+E01846,Data and AI,Bengaluru,Junior,Data Analyst,15,4.52
+E01847,Quality Engineering,Hyderabad,Senior,Automation Engineer,36,18.24
+E01848,Application Engineering,Chennai,Junior,Tech Lead,25,6.84
+E01849,Quality Engineering,Hyderabad,Junior,QA Engineer,100,7.12
+E01850,Data and AI,Chennai,Junior,Data Scientist,30,6.14
+E01851,Quality Engineering,Bengaluru,Senior,Automation Engineer,24,22.11
+E01852,Application Engineering,Bengaluru,Senior,Software Engineer,7,14.93
+E01853,Application Engineering,Chennai,Junior,Software Engineer,4,5.28
+E01854,Data and AI,Bengaluru,Junior,Data Analyst,13,6.31
+E01855,Data and AI,Chennai,Senior,Data Engineer,12,21.14
+E01856,Quality Engineering,Hyderabad,Senior,QA Lead,42,20.36
+E01857,Application Engineering,Pune,Senior,Tech Lead,46,21.61
+E01858,GenAI,Hyderabad,Mid,GenAI Engineer,14,13.16
+E01859,Quality Engineering,Bengaluru,Senior,Automation Engineer,26,21.27
+E01860,GenAI,Chennai,Junior,ML Engineer,16,9.02
+E01861,Data and AI,Pune,Lead,Data Scientist,10,32.75
+E01862,Data and AI,Chennai,Senior,Data Scientist,42,20.78
+E01863,Data and AI,Bengaluru,Junior,Data Scientist,33,7.71
+E01864,Quality Engineering,Chennai,Junior,Automation Engineer,15,8.71
+E01865,Application Engineering,Bengaluru,Mid,Full Stack Engineer,24,12.61
+E01866,Application Engineering,Chennai,Mid,Software Engineer,35,8.98
+E01867,Quality Engineering,Pune,Mid,QA Lead,8,11.84
+E01868,Application Engineering,Pune,Mid,Software Engineer,29,7.88
+E01869,Quality Engineering,Bengaluru,Senior,Automation Engineer,36,17.09
+E01870,Quality Engineering,Hyderabad,Mid,QA Engineer,52,10.02
+E01871,Quality Engineering,Bengaluru,Junior,QA Engineer,85,9.48
+E01872,Data and AI,Bengaluru,Mid,Data Engineer,33,10.75
+E01873,Quality Engineering,Bengaluru,Junior,QA Engineer,6,5.75
+E01874,Quality Engineering,Chennai,Lead,QA Lead,55,27.52
+E01875,Application Engineering,Pune,Senior,Software Engineer,14,17.75
+E01876,GenAI,Kochi,Mid,AI Product Analyst,49,14.34
+E01877,Data and AI,Bengaluru,Senior,Data Analyst,7,16.66
+E01878,GenAI,Chennai,Mid,AI Product Analyst,30,15.7
+E01879,Quality Engineering,Hyderabad,Junior,QA Engineer,64,6.53
+E01880,Quality Engineering,Kochi,Mid,QA Engineer,21,9.73
+E01881,Application Engineering,Kochi,Senior,Software Engineer,60,12.41
+E01882,Application Engineering,Hyderabad,Mid,Software Engineer,20,11.88
+E01883,GenAI,Chennai,Mid,GenAI Engineer,19,14.79
+E01884,Application Engineering,Hyderabad,Junior,Software Engineer,7,5.46
+E01885,GenAI,Hyderabad,Junior,AI Product Analyst,25,8.85
+E01886,Quality Engineering,Kochi,Junior,QA Engineer,24,4.77
+E01887,GenAI,Kochi,Lead,ML Engineer,14,35.41
+E01888,Quality Engineering,Hyderabad,Junior,Automation Engineer,36,7.35
+E01889,Data and AI,Chennai,Senior,Data Scientist,10,18.74
+E01890,Quality Engineering,Chennai,Junior,QA Engineer,115,8.17
+E01891,Quality Engineering,Hyderabad,Junior,QA Lead,24,6.32
+E01892,GenAI,Bengaluru,Mid,AI Product Analyst,32,9.57
+E01893,Application Engineering,Kochi,Lead,Full Stack Engineer,5,25.46
+E01894,Data and AI,Chennai,Junior,Data Engineer,31,7.31
+E01895,Quality Engineering,Kochi,Junior,QA Lead,37,8.55
+E01896,GenAI,Bengaluru,Senior,AI Product Analyst,14,23.8
+E01897,Quality Engineering,Hyderabad,Lead,Automation Engineer,18,27.33
+E01898,Application Engineering,Kochi,Junior,Full Stack Engineer,27,5.86
+E01899,Application Engineering,Bengaluru,Mid,Full Stack Engineer,101,9.71
+E01900,Quality Engineering,Chennai,Junior,QA Engineer,43,8.23
+E01901,GenAI,Bengaluru,Mid,AI Product Analyst,29,13.52
+E01902,Application Engineering,Hyderabad,Junior,Software Engineer,13,5.83
+E01903,GenAI,Pune,Senior,ML Engineer,46,24.3
+E01904,Quality Engineering,Hyderabad,Junior,QA Engineer,31,6.67
+E01905,GenAI,Hyderabad,Junior,AI Product Analyst,17,10.69
+E01906,Application Engineering,Chennai,Mid,Full Stack Engineer,9,10.26
+E01907,Quality Engineering,Chennai,Senior,QA Lead,76,22.79
+E01908,Application Engineering,Hyderabad,Mid,Tech Lead,22,11.03
+E01909,Application Engineering,Hyderabad,Mid,Full Stack Engineer,42,9.37
+E01910,Application Engineering,Chennai,Senior,Software Engineer,14,19.49
+E01911,Quality Engineering,Bengaluru,Mid,QA Lead,34,13.31
+E01912,Application Engineering,Bengaluru,Junior,Software Engineer,30,7.14
+E01913,Data and AI,Chennai,Mid,Data Scientist,21,12.2
+E01914,Application Engineering,Chennai,Senior,Software Engineer,10,25.83
+E01915,Data and AI,Hyderabad,Junior,Data Engineer,10,6.5
+E01916,Data and AI,Bengaluru,Mid,Data Analyst,43,13.51
+E01917,Data and AI,Chennai,Senior,Data Analyst,14,19.62
+E01918,Quality Engineering,Chennai,Senior,Automation Engineer,46,18.2
+E01919,Quality Engineering,Hyderabad,Mid,QA Engineer,22,10.58
+E01920,Quality Engineering,Kochi,Junior,Automation Engineer,26,5.93
+E01921,Application Engineering,Chennai,Junior,Tech Lead,76,5.74
+E01922,Data and AI,Hyderabad,Junior,Data Analyst,21,6.51
+E01923,Quality Engineering,Bengaluru,Mid,Automation Engineer,45,12.65
+E01924,Application Engineering,Bengaluru,Mid,Full Stack Engineer,61,14.11
+E01925,Quality Engineering,Chennai,Junior,QA Engineer,21,6.16
+E01926,Quality Engineering,Chennai,Senior,Automation Engineer,34,21.16
+E01927,Data and AI,Hyderabad,Junior,Data Analyst,20,6.06
+E01928,Data and AI,Chennai,Mid,Data Scientist,33,11.19
+E01929,Data and AI,Kochi,Senior,Data Scientist,23,23.68
+E01930,Data and AI,Pune,Senior,Data Analyst,10,17.24
+E01931,GenAI,Chennai,Mid,AI Product Analyst,36,12.51
+E01932,Application Engineering,Chennai,Lead,Full Stack Engineer,40,27.88
+E01933,Data and AI,Bengaluru,Junior,Data Analyst,46,8.96
+E01934,GenAI,Bengaluru,Junior,ML Engineer,54,9.56
+E01935,Data and AI,Chennai,Senior,Data Engineer,77,14.31
+E01936,Application Engineering,Chennai,Senior,Software Engineer,89,17.73
+E01937,Application Engineering,Chennai,Mid,Software Engineer,53,11.07
+E01938,Data and AI,Chennai,Mid,Data Scientist,51,11.87
+E01939,Quality Engineering,Chennai,Mid,Automation Engineer,61,10.47
+E01940,Application Engineering,Chennai,Junior,Tech Lead,8,6.6
+E01941,Data and AI,Bengaluru,Junior,Data Scientist,42,7.38
+E01942,Application Engineering,Chennai,Senior,Full Stack Engineer,21,17.93
+E01943,Application Engineering,Bengaluru,Mid,Software Engineer,16,11.04
+E01944,Data and AI,Chennai,Mid,Data Scientist,11,14.0
+E01945,Data and AI,Bengaluru,Mid,Data Engineer,40,12.77
+E01946,Quality Engineering,Hyderabad,Junior,QA Lead,24,5.73
+E01947,Quality Engineering,Pune,Senior,QA Lead,24,17.91
+E01948,Quality Engineering,Chennai,Mid,QA Engineer,60,10.72
+E01949,Data and AI,Chennai,Junior,Data Engineer,21,9.53
+E01950,Application Engineering,Chennai,Junior,Full Stack Engineer,7,4.61
+E01951,Data and AI,Hyderabad,Lead,Data Engineer,54,37.37
+E01952,Data and AI,Chennai,Junior,Data Engineer,31,8.94
+E01953,Data and AI,Pune,Junior,Data Engineer,44,9.64
+E01954,GenAI,Chennai,Junior,ML Engineer,38,7.31
+E01955,Data and AI,Chennai,Mid,Data Scientist,73,14.13
+E01956,Application Engineering,Hyderabad,Junior,Software Engineer,57,8.98
+E01957,Quality Engineering,Chennai,Mid,Automation Engineer,31,12.21
+E01958,Application Engineering,Chennai,Senior,Tech Lead,53,16.51
+E01959,Quality Engineering,Chennai,Junior,QA Lead,20,5.2
+E01960,Data and AI,Chennai,Mid,Data Engineer,16,16.32
+E01961,Quality Engineering,Chennai,Senior,QA Lead,21,17.15
+E01962,GenAI,Chennai,Mid,ML Engineer,104,16.13
+E01963,Data and AI,Bengaluru,Senior,Data Analyst,5,29.43
+E01964,Data and AI,Hyderabad,Mid,Data Analyst,51,13.8
+E01965,Application Engineering,Chennai,Mid,Tech Lead,22,8.4
+E01966,Application Engineering,Kochi,Junior,Software Engineer,14,4.85
+E01967,Data and AI,Bengaluru,Mid,Data Engineer,29,9.85
+E01968,Application Engineering,Kochi,Junior,Tech Lead,20,6.08
+E01969,Data and AI,Bengaluru,Mid,Data Engineer,22,10.43
+E01970,Quality Engineering,Bengaluru,Senior,QA Lead,26,22.94
+E01971,GenAI,Chennai,Mid,AI Product Analyst,27,9.26
+E01972,Data and AI,Pune,Senior,Data Analyst,29,20.83
+E01973,Data and AI,Chennai,Junior,Data Analyst,92,9.71
+E01974,GenAI,Kochi,Junior,ML Engineer,38,9.55
+E01975,Application Engineering,Chennai,Mid,Tech Lead,30,9.86
+E01976,GenAI,Kochi,Mid,GenAI Engineer,32,11.95
+E01977,Application Engineering,Bengaluru,Junior,Full Stack Engineer,33,5.76
+E01978,Data and AI,Hyderabad,Junior,Data Scientist,28,7.88
+E01979,Application Engineering,Chennai,Mid,Full Stack Engineer,62,11.55
+E01980,Quality Engineering,Kochi,Senior,QA Lead,16,16.54
+E01981,Quality Engineering,Bengaluru,Senior,QA Engineer,40,20.13
+E01982,Application Engineering,Hyderabad,Junior,Tech Lead,4,3.8
+E01983,GenAI,Chennai,Lead,GenAI Engineer,5,32.48
+E01984,Quality Engineering,Pune,Mid,QA Engineer,37,10.4
+E01985,Quality Engineering,Hyderabad,Mid,Automation Engineer,48,11.31
+E01986,Data and AI,Pune,Mid,Data Scientist,20,12.13
+E01987,Quality Engineering,Bengaluru,Senior,QA Lead,31,16.45
+E01988,Application Engineering,Pune,Mid,Full Stack Engineer,42,10.5
+E01989,Data and AI,Hyderabad,Mid,Data Engineer,5,14.81
+E01990,GenAI,Kochi,Lead,ML Engineer,24,32.44
+E01991,Data and AI,Chennai,Mid,Data Engineer,37,9.51
+E01992,Application Engineering,Bengaluru,Senior,Full Stack Engineer,45,20.38
+E01993,GenAI,Chennai,Mid,AI Product Analyst,22,10.23
+E01994,GenAI,Chennai,Junior,ML Engineer,74,9.04
+E01995,Application Engineering,Bengaluru,Senior,Tech Lead,21,15.92
+E01996,Data and AI,Kochi,Senior,Data Analyst,48,27.95
+E01997,Application Engineering,Bengaluru,Senior,Software Engineer,4,15.74
+E01998,Data and AI,Chennai,Mid,Data Analyst,23,12.78
+E01999,Quality Engineering,Bengaluru,Mid,Automation Engineer,25,14.62
+E02000,Application Engineering,Chennai,Mid,Tech Lead,120,13.66
+E02001,Application Engineering,Bengaluru,Junior,Software Engineer,26,7.17
+E02002,Quality Engineering,Chennai,Mid,QA Lead,21,11.63
+E02003,GenAI,Kochi,Lead,AI Product Analyst,74,39.29
+E02004,Quality Engineering,Kochi,Junior,QA Engineer,32,5.73
+E02005,Data and AI,Pune,Junior,Data Analyst,27,5.96
+E02006,Application Engineering,Hyderabad,Junior,Full Stack Engineer,25,5.66
+E02007,GenAI,Bengaluru,Mid,ML Engineer,31,17.85
+E02008,Data and AI,Hyderabad,Mid,Data Analyst,79,11.65
+E02009,Application Engineering,Hyderabad,Junior,Tech Lead,38,5.61
+E02010,Application Engineering,Bengaluru,Mid,Full Stack Engineer,22,8.91
+E02011,Quality Engineering,Bengaluru,Mid,QA Engineer,33,9.3
+E02012,Quality Engineering,Hyderabad,Mid,Automation Engineer,57,7.97
+E02013,Quality Engineering,Hyderabad,Lead,QA Engineer,5,24.93
+E02014,Quality Engineering,Hyderabad,Senior,QA Lead,32,18.22
+E02015,Quality Engineering,Hyderabad,Mid,QA Lead,35,11.44
+E02016,Application Engineering,Chennai,Senior,Tech Lead,38,17.76
+E02017,Data and AI,Chennai,Junior,Data Engineer,24,7.01
+E02018,GenAI,Chennai,Junior,ML Engineer,60,7.92
+E02019,Data and AI,Chennai,Junior,Data Engineer,27,8.33
+E02020,Quality Engineering,Bengaluru,Junior,Automation Engineer,56,6.21
+E02021,Quality Engineering,Pune,Senior,QA Engineer,17,19.98
+E02022,Quality Engineering,Kochi,Mid,QA Engineer,120,13.81
+E02023,Data and AI,Chennai,Junior,Data Scientist,120,5.59
+E02024,Data and AI,Chennai,Mid,Data Engineer,50,11.13
+E02025,Application Engineering,Chennai,Lead,Software Engineer,17,35.8
+E02026,Application Engineering,Bengaluru,Lead,Full Stack Engineer,80,19.66
+E02027,Application Engineering,Bengaluru,Mid,Full Stack Engineer,25,14.45
+E02028,Quality Engineering,Chennai,Mid,Automation Engineer,34,12.84
+E02029,GenAI,Chennai,Mid,AI Product Analyst,7,15.43
+E02030,GenAI,Hyderabad,Mid,AI Product Analyst,17,19.03
+E02031,Data and AI,Pune,Senior,Data Scientist,60,22.7
+E02032,Quality Engineering,Hyderabad,Lead,QA Lead,1,30.78
+E02033,Application Engineering,Hyderabad,Mid,Software Engineer,12,11.58
+E02034,Data and AI,Hyderabad,Junior,Data Scientist,21,8.92
+E02035,Quality Engineering,Pune,Junior,QA Lead,42,8.28
+E02036,GenAI,Chennai,Junior,ML Engineer,13,9.16
+E02037,GenAI,Pune,Mid,AI Product Analyst,42,13.48
+E02038,Data and AI,Bengaluru,Lead,Data Engineer,41,30.03
+E02039,Data and AI,Pune,Lead,Data Scientist,28,41.81
+E02040,Application Engineering,Chennai,Junior,Tech Lead,78,5.09
+E02041,GenAI,Kochi,Senior,ML Engineer,21,18.97
+E02042,Application Engineering,Chennai,Lead,Tech Lead,39,25.37
+E02043,Data and AI,Bengaluru,Mid,Data Analyst,25,10.01
+E02044,Application Engineering,Chennai,Mid,Tech Lead,69,8.86
+E02045,Data and AI,Pune,Mid,Data Analyst,68,13.7
+E02046,Quality Engineering,Bengaluru,Junior,QA Lead,31,6.25
+E02047,Quality Engineering,Pune,Mid,QA Engineer,55,11.92
+E02048,Data and AI,Kochi,Mid,Data Scientist,10,12.33
+E02049,Quality Engineering,Bengaluru,Junior,QA Engineer,60,9.66
+E02050,Quality Engineering,Chennai,Mid,QA Engineer,29,13.33
+E02051,Application Engineering,Bengaluru,Mid,Tech Lead,20,10.1
+E02052,Quality Engineering,Hyderabad,Senior,Automation Engineer,17,24.24
+E02053,Data and AI,Bengaluru,Senior,Data Engineer,69,17.53
+E02054,Application Engineering,Chennai,Junior,Software Engineer,26,5.93
+E02055,Quality Engineering,Bengaluru,Lead,QA Engineer,4,31.7
+E02056,Application Engineering,Kochi,Junior,Full Stack Engineer,59,7.19
+E02057,Quality Engineering,Pune,Mid,Automation Engineer,14,10.21
+E02058,Quality Engineering,Pune,Junior,Automation Engineer,17,5.69
+E02059,Data and AI,Chennai,Junior,Data Engineer,30,7.04
+E02060,Data and AI,Chennai,Mid,Data Engineer,45,12.53
+E02061,Quality Engineering,Chennai,Mid,Automation Engineer,56,11.72
+E02062,Application Engineering,Chennai,Mid,Software Engineer,12,11.05
+E02063,GenAI,Hyderabad,Mid,ML Engineer,9,13.85
+E02064,Quality Engineering,Hyderabad,Junior,QA Lead,37,6.59
+E02065,Data and AI,Chennai,Junior,Data Scientist,120,5.88
+E02066,Data and AI,Chennai,Junior,Data Analyst,64,10.11
+E02067,Quality Engineering,Hyderabad,Lead,QA Lead,38,31.26
+E02068,Application Engineering,Hyderabad,Lead,Software Engineer,32,31.64
+E02069,Quality Engineering,Chennai,Senior,QA Lead,22,19.17
+E02070,Data and AI,Bengaluru,Senior,Data Scientist,8,16.92
+E02071,Application Engineering,Chennai,Senior,Full Stack Engineer,18,22.78
+E02072,Quality Engineering,Hyderabad,Mid,QA Engineer,59,12.17
+E02073,Data and AI,Chennai,Lead,Data Scientist,8,37.26
+E02074,Quality Engineering,Chennai,Mid,QA Lead,57,11.76
+E02075,Quality Engineering,Bengaluru,Mid,QA Lead,73,10.24
+E02076,Data and AI,Hyderabad,Mid,Data Analyst,48,12.04
+E02077,Application Engineering,Chennai,Mid,Tech Lead,58,8.37
+E02078,Data and AI,Chennai,Senior,Data Scientist,38,20.24
+E02079,Application Engineering,Bengaluru,Mid,Tech Lead,50,12.34
+E02080,Quality Engineering,Kochi,Mid,QA Engineer,28,12.85
+E02081,Quality Engineering,Chennai,Senior,QA Engineer,26,16.79
+E02082,GenAI,Bengaluru,Junior,AI Product Analyst,24,7.59
+E02083,Quality Engineering,Bengaluru,Lead,QA Lead,37,27.93
+E02084,Quality Engineering,Hyderabad,Mid,QA Engineer,49,10.31
+E02085,Quality Engineering,Hyderabad,Lead,QA Lead,68,29.23
+E02086,Quality Engineering,Chennai,Junior,Automation Engineer,6,4.75
+E02087,Application Engineering,Bengaluru,Mid,Full Stack Engineer,39,15.33
+E02088,Data and AI,Chennai,Senior,Data Scientist,12,13.33
+E02089,Data and AI,Chennai,Mid,Data Engineer,49,14.34
+E02090,Data and AI,Chennai,Mid,Data Engineer,93,15.04
+E02091,Quality Engineering,Pune,Senior,QA Lead,20,19.6
+E02092,GenAI,Chennai,Senior,GenAI Engineer,69,18.97
+E02093,Quality Engineering,Chennai,Lead,Automation Engineer,38,24.9
+E02094,Quality Engineering,Hyderabad,Lead,QA Lead,19,25.43
+E02095,Quality Engineering,Chennai,Mid,QA Lead,37,15.14
+E02096,Application Engineering,Chennai,Junior,Software Engineer,32,6.59
+E02097,Quality Engineering,Hyderabad,Mid,Automation Engineer,18,13.19
+E02098,Quality Engineering,Bengaluru,Senior,QA Engineer,35,20.9
+E02099,Data and AI,Chennai,Junior,Data Engineer,47,7.34
+E02100,Application Engineering,Hyderabad,Mid,Tech Lead,6,7.96
+E02101,Quality Engineering,Chennai,Senior,Automation Engineer,16,19.4
+E02102,Application Engineering,Bengaluru,Junior,Software Engineer,18,4.87
+E02103,Application Engineering,Hyderabad,Senior,Tech Lead,17,15.82
+E02104,Data and AI,Pune,Junior,Data Scientist,28,8.58
+E02105,Application Engineering,Chennai,Mid,Full Stack Engineer,76,10.65
+E02106,Application Engineering,Bengaluru,Junior,Software Engineer,34,5.61
+E02107,GenAI,Chennai,Junior,GenAI Engineer,48,9.91
+E02108,Quality Engineering,Chennai,Junior,QA Engineer,18,6.4
+E02109,Quality Engineering,Bengaluru,Senior,Automation Engineer,85,19.36
+E02110,Application Engineering,Hyderabad,Junior,Software Engineer,38,9.01
+E02111,GenAI,Hyderabad,Lead,ML Engineer,37,37.2
+E02112,Quality Engineering,Hyderabad,Mid,QA Lead,37,9.8
+E02113,Data and AI,Chennai,Mid,Data Analyst,18,9.49
+E02114,Data and AI,Hyderabad,Junior,Data Scientist,20,8.94
+E02115,Quality Engineering,Hyderabad,Junior,QA Lead,53,8.18
+E02116,Data and AI,Hyderabad,Lead,Data Analyst,19,24.17
+E02117,GenAI,Chennai,Junior,AI Product Analyst,38,8.81
+E02118,Quality Engineering,Pune,Junior,QA Lead,51,5.69
+E02119,GenAI,Hyderabad,Mid,AI Product Analyst,31,13.84
+E02120,Application Engineering,Pune,Senior,Full Stack Engineer,1,13.48
+E02121,Application Engineering,Kochi,Mid,Full Stack Engineer,93,12.36
+E02122,Quality Engineering,Pune,Junior,QA Engineer,20,5.82
+E02123,Quality Engineering,Chennai,Mid,QA Engineer,48,10.21
+E02124,Application Engineering,Chennai,Mid,Tech Lead,56,7.5
+E02125,GenAI,Chennai,Senior,GenAI Engineer,18,20.6
+E02126,Data and AI,Bengaluru,Mid,Data Scientist,72,15.92
+E02127,Data and AI,Bengaluru,Junior,Data Analyst,50,8.68
+E02128,Data and AI,Bengaluru,Mid,Data Analyst,42,13.15
+E02129,Data and AI,Bengaluru,Junior,Data Scientist,6,7.76
+E02130,Quality Engineering,Chennai,Lead,QA Lead,18,26.36
+E02131,Data and AI,Bengaluru,Senior,Data Scientist,25,17.72
+E02132,Application Engineering,Hyderabad,Mid,Software Engineer,17,9.23
+E02133,Quality Engineering,Pune,Junior,QA Lead,87,8.65
+E02134,Application Engineering,Hyderabad,Mid,Tech Lead,31,13.38
+E02135,Quality Engineering,Chennai,Junior,Automation Engineer,33,9.65
+E02136,Quality Engineering,Bengaluru,Senior,Automation Engineer,21,14.23
+E02137,Quality Engineering,Chennai,Junior,QA Engineer,35,6.88
+E02138,Data and AI,Chennai,Mid,Data Scientist,35,10.9
+E02139,Data and AI,Chennai,Senior,Data Engineer,31,23.21
+E02140,Quality Engineering,Pune,Junior,QA Engineer,4,5.43
+E02141,GenAI,Hyderabad,Senior,ML Engineer,11,26.71
+E02142,Quality Engineering,Bengaluru,Junior,Automation Engineer,13,6.02
+E02143,Quality Engineering,Chennai,Junior,QA Lead,68,7.24
+E02144,GenAI,Kochi,Senior,GenAI Engineer,19,27.16
+E02145,Quality Engineering,Chennai,Junior,Automation Engineer,15,8.92
+E02146,Application Engineering,Bengaluru,Senior,Software Engineer,10,22.88
+E02147,Data and AI,Chennai,Junior,Data Engineer,85,8.78
+E02148,Application Engineering,Bengaluru,Senior,Software Engineer,6,18.52
+E02149,Quality Engineering,Bengaluru,Mid,QA Engineer,22,12.93
+E02150,Quality Engineering,Chennai,Senior,QA Engineer,41,19.71
+E02151,Application Engineering,Pune,Mid,Tech Lead,59,8.95
+E02152,Quality Engineering,Bengaluru,Junior,Automation Engineer,19,6.19
+E02153,Quality Engineering,Chennai,Mid,QA Lead,56,7.82
+E02154,Quality Engineering,Pune,Mid,Automation Engineer,29,8.63
+E02155,Application Engineering,Bengaluru,Mid,Tech Lead,17,9.49
+E02156,Application Engineering,Chennai,Junior,Software Engineer,57,7.6
+E02157,Quality Engineering,Hyderabad,Junior,Automation Engineer,58,6.69
+E02158,Application Engineering,Hyderabad,Junior,Tech Lead,30,7.79
+E02159,Application Engineering,Bengaluru,Lead,Full Stack Engineer,3,23.76
+E02160,Quality Engineering,Hyderabad,Lead,QA Lead,9,31.96
+E02161,GenAI,Chennai,Junior,ML Engineer,42,7.46
+E02162,GenAI,Chennai,Mid,ML Engineer,54,14.42
+E02163,Quality Engineering,Hyderabad,Mid,Automation Engineer,7,10.94
+E02164,GenAI,Kochi,Lead,GenAI Engineer,44,33.19
+E02165,GenAI,Chennai,Mid,ML Engineer,17,15.03
+E02166,Quality Engineering,Pune,Mid,QA Engineer,57,15.11
+E02167,GenAI,Chennai,Lead,AI Product Analyst,23,30.59
+E02168,Application Engineering,Chennai,Senior,Tech Lead,9,18.32
+E02169,Application Engineering,Chennai,Mid,Tech Lead,21,11.52
+E02170,Data and AI,Pune,Mid,Data Engineer,31,9.6
+E02171,Data and AI,Chennai,Junior,Data Engineer,45,9.54
+E02172,Quality Engineering,Hyderabad,Junior,Automation Engineer,23,6.44
+E02173,Application Engineering,Hyderabad,Mid,Tech Lead,36,9.73
+E02174,Data and AI,Hyderabad,Mid,Data Scientist,17,15.19
+E02175,Data and AI,Hyderabad,Junior,Data Engineer,28,9.18
+E02176,Application Engineering,Chennai,Junior,Software Engineer,28,4.18
+E02177,GenAI,Pune,Lead,GenAI Engineer,8,43.05
+E02178,Data and AI,Pune,Lead,Data Engineer,17,29.77
+E02179,Application Engineering,Chennai,Mid,Software Engineer,43,12.46
+E02180,Quality Engineering,Chennai,Mid,Automation Engineer,38,12.83
+E02181,Data and AI,Hyderabad,Junior,Data Scientist,16,10.07
+E02182,Quality Engineering,Chennai,Mid,Automation Engineer,9,13.39
+E02183,Quality Engineering,Bengaluru,Junior,QA Engineer,20,6.44
+E02184,Application Engineering,Kochi,Junior,Tech Lead,15,4.99
+E02185,Quality Engineering,Hyderabad,Senior,QA Engineer,20,14.06
+E02186,Application Engineering,Bengaluru,Lead,Tech Lead,35,27.38
+E02187,Data and AI,Chennai,Junior,Data Scientist,76,6.0
+E02188,Application Engineering,Pune,Senior,Tech Lead,49,19.53
+E02189,Data and AI,Chennai,Mid,Data Scientist,84,14.7
+E02190,Quality Engineering,Hyderabad,Junior,Automation Engineer,10,5.51
+E02191,Data and AI,Pune,Lead,Data Engineer,29,37.22
+E02192,Quality Engineering,Bengaluru,Senior,QA Engineer,35,25.06
+E02193,Data and AI,Chennai,Mid,Data Scientist,71,13.47
+E02194,Data and AI,Hyderabad,Junior,Data Analyst,42,10.93
+E02195,Data and AI,Pune,Junior,Data Scientist,27,10.35
+E02196,Quality Engineering,Chennai,Senior,QA Lead,33,16.49
+E02197,Data and AI,Bengaluru,Junior,Data Engineer,13,7.1
+E02198,Data and AI,Bengaluru,Senior,Data Scientist,27,15.03
+E02199,GenAI,Pune,Junior,AI Product Analyst,23,8.41
+E02200,Data and AI,Hyderabad,Junior,Data Analyst,39,7.71
+E02201,Quality Engineering,Chennai,Mid,QA Lead,18,9.77
+E02202,Quality Engineering,Bengaluru,Senior,QA Lead,76,17.72
+E02203,Data and AI,Pune,Mid,Data Analyst,26,14.17
+E02204,GenAI,Chennai,Mid,ML Engineer,38,12.88
+E02205,Quality Engineering,Chennai,Senior,QA Lead,25,24.01
+E02206,Quality Engineering,Pune,Senior,QA Engineer,12,17.26
+E02207,GenAI,Hyderabad,Lead,GenAI Engineer,15,38.22
+E02208,Data and AI,Chennai,Lead,Data Engineer,15,25.44
+E02209,Data and AI,Chennai,Mid,Data Engineer,10,11.57
+E02210,Application Engineering,Chennai,Mid,Software Engineer,29,10.7
+E02211,Application Engineering,Chennai,Lead,Tech Lead,59,22.82
+E02212,Quality Engineering,Chennai,Mid,QA Engineer,33,11.3
+E02213,Quality Engineering,Chennai,Mid,Automation Engineer,8,10.77
+E02214,Quality Engineering,Pune,Mid,Automation Engineer,120,10.19
+E02215,Quality Engineering,Hyderabad,Mid,Automation Engineer,72,9.55
+E02216,GenAI,Pune,Senior,ML Engineer,82,25.01
+E02217,Data and AI,Pune,Mid,Data Analyst,27,11.83
+E02218,Quality Engineering,Chennai,Mid,QA Engineer,3,9.9
+E02219,Data and AI,Bengaluru,Junior,Data Engineer,29,5.76
+E02220,Application Engineering,Bengaluru,Mid,Full Stack Engineer,31,9.42
+E02221,Quality Engineering,Chennai,Junior,QA Lead,7,6.45
+E02222,Quality Engineering,Chennai,Junior,Automation Engineer,7,5.68
+E02223,Quality Engineering,Chennai,Lead,Automation Engineer,48,24.71
+E02224,Data and AI,Pune,Lead,Data Engineer,72,35.32
+E02225,Data and AI,Pune,Junior,Data Scientist,16,7.96
+E02226,Data and AI,Hyderabad,Lead,Data Scientist,22,35.69
+E02227,Data and AI,Kochi,Junior,Data Engineer,76,6.46
+E02228,Quality Engineering,Bengaluru,Mid,QA Lead,61,12.61
+E02229,Application Engineering,Hyderabad,Mid,Full Stack Engineer,24,11.51
+E02230,Application Engineering,Pune,Senior,Software Engineer,90,12.34
+E02231,Data and AI,Bengaluru,Senior,Data Scientist,36,25.69
+E02232,Application Engineering,Chennai,Mid,Full Stack Engineer,30,10.74
+E02233,Quality Engineering,Chennai,Lead,QA Lead,12,38.84
+E02234,Quality Engineering,Hyderabad,Senior,QA Lead,88,16.31
+E02235,Quality Engineering,Bengaluru,Senior,QA Engineer,52,19.15
+E02236,GenAI,Bengaluru,Lead,GenAI Engineer,22,34.11
+E02237,GenAI,Hyderabad,Mid,AI Product Analyst,19,15.53
+E02238,Data and AI,Bengaluru,Senior,Data Engineer,72,17.04
+E02239,Data and AI,Pune,Mid,Data Engineer,24,10.39
+E02240,Data and AI,Bengaluru,Junior,Data Scientist,22,5.37
+E02241,Application Engineering,Chennai,Senior,Tech Lead,27,21.85
+E02242,Quality Engineering,Chennai,Mid,QA Engineer,19,12.95
+E02243,Data and AI,Kochi,Mid,Data Scientist,9,12.49
+E02244,Data and AI,Hyderabad,Mid,Data Analyst,43,10.76
+E02245,Quality Engineering,Bengaluru,Mid,Automation Engineer,52,9.24
+E02246,Quality Engineering,Hyderabad,Junior,QA Engineer,39,8.67
+E02247,Data and AI,Chennai,Senior,Data Scientist,45,23.66
+E02248,Data and AI,Hyderabad,Senior,Data Analyst,17,27.85
+E02249,Quality Engineering,Pune,Senior,QA Lead,12,15.86
+E02250,Application Engineering,Chennai,Mid,Tech Lead,6,10.47
+E02251,Application Engineering,Chennai,Junior,Tech Lead,15,5.92
+E02252,GenAI,Pune,Senior,GenAI Engineer,21,25.96
+E02253,Quality Engineering,Bengaluru,Mid,Automation Engineer,32,10.42
+E02254,Data and AI,Pune,Lead,Data Scientist,28,21.07
+E02255,Application Engineering,Bengaluru,Mid,Tech Lead,53,9.27
+E02256,Application Engineering,Kochi,Senior,Full Stack Engineer,6,15.27
+E02257,Data and AI,Chennai,Junior,Data Engineer,10,7.73
+E02258,GenAI,Chennai,Mid,GenAI Engineer,37,12.02
+E02259,Data and AI,Chennai,Lead,Data Analyst,37,27.04
+E02260,Quality Engineering,Hyderabad,Junior,Automation Engineer,38,5.93
+E02261,Quality Engineering,Bengaluru,Mid,QA Lead,29,8.18
+E02262,GenAI,Chennai,Mid,GenAI Engineer,31,15.47
+E02263,Quality Engineering,Kochi,Lead,QA Engineer,10,31.97
+E02264,Quality Engineering,Pune,Senior,Automation Engineer,44,16.13
+E02265,GenAI,Chennai,Senior,AI Product Analyst,27,27.82
+E02266,Application Engineering,Pune,Senior,Tech Lead,18,24.27
+E02267,GenAI,Hyderabad,Junior,ML Engineer,103,9.56
+E02268,Application Engineering,Hyderabad,Senior,Tech Lead,12,19.99
+E02269,Quality Engineering,Hyderabad,Mid,QA Engineer,56,7.36
+E02270,GenAI,Chennai,Senior,AI Product Analyst,33,22.49
+E02271,Quality Engineering,Hyderabad,Mid,Automation Engineer,20,14.16
+E02272,Application Engineering,Bengaluru,Mid,Full Stack Engineer,22,9.57
+E02273,Data and AI,Pune,Mid,Data Engineer,76,11.35
+E02274,Application Engineering,Chennai,Mid,Software Engineer,1,14.23
+E02275,Quality Engineering,Chennai,Mid,QA Lead,96,14.29
+E02276,Application Engineering,Chennai,Junior,Full Stack Engineer,8,6.74
+E02277,Quality Engineering,Bengaluru,Mid,Automation Engineer,18,11.17
+E02278,Application Engineering,Bengaluru,Senior,Tech Lead,14,16.48
+E02279,Application Engineering,Bengaluru,Mid,Tech Lead,38,11.7
+E02280,GenAI,Chennai,Senior,ML Engineer,69,25.61
+E02281,Data and AI,Hyderabad,Mid,Data Scientist,42,11.65
+E02282,GenAI,Pune,Junior,GenAI Engineer,22,5.09
+E02283,Quality Engineering,Kochi,Senior,Automation Engineer,43,12.99
+E02284,Application Engineering,Chennai,Junior,Software Engineer,68,5.7
+E02285,Application Engineering,Kochi,Lead,Tech Lead,85,19.67
+E02286,GenAI,Chennai,Junior,GenAI Engineer,52,9.09
+E02287,Quality Engineering,Pune,Junior,Automation Engineer,27,6.69
+E02288,Application Engineering,Kochi,Senior,Software Engineer,31,23.06
+E02289,Data and AI,Bengaluru,Junior,Data Analyst,29,7.16
+E02290,Quality Engineering,Pune,Lead,QA Engineer,38,31.88
+E02291,Data and AI,Pune,Mid,Data Engineer,18,15.21
+E02292,Data and AI,Chennai,Senior,Data Engineer,12,24.83
+E02293,Quality Engineering,Chennai,Junior,Automation Engineer,24,7.65
+E02294,Application Engineering,Pune,Mid,Tech Lead,26,10.13
+E02295,Application Engineering,Hyderabad,Junior,Tech Lead,33,6.01
+E02296,Data and AI,Chennai,Senior,Data Engineer,24,30.88
+E02297,Application Engineering,Chennai,Junior,Software Engineer,38,6.13
+E02298,Application Engineering,Bengaluru,Junior,Tech Lead,50,6.43
+E02299,Data and AI,Chennai,Junior,Data Engineer,26,8.24
+E02300,Quality Engineering,Chennai,Junior,Automation Engineer,6,6.96
+E02301,GenAI,Chennai,Mid,GenAI Engineer,3,10.09
+E02302,Quality Engineering,Bengaluru,Mid,QA Engineer,30,12.51
+E02303,Quality Engineering,Bengaluru,Lead,Automation Engineer,52,21.0
+E02304,Data and AI,Pune,Mid,Data Engineer,78,17.39
+E02305,Application Engineering,Bengaluru,Senior,Software Engineer,41,15.33
+E02306,Quality Engineering,Chennai,Lead,QA Lead,32,23.28
+E02307,Data and AI,Chennai,Mid,Data Scientist,26,13.98
+E02308,Application Engineering,Chennai,Senior,Software Engineer,23,19.35
+E02309,Data and AI,Kochi,Mid,Data Scientist,13,14.93
+E02310,Data and AI,Pune,Mid,Data Engineer,29,13.22
+E02311,Quality Engineering,Kochi,Senior,Automation Engineer,53,15.25
+E02312,Application Engineering,Chennai,Senior,Tech Lead,29,12.67
+E02313,Data and AI,Hyderabad,Mid,Data Engineer,15,12.9
+E02314,Quality Engineering,Kochi,Junior,QA Engineer,53,7.31
+E02315,Data and AI,Chennai,Mid,Data Analyst,39,10.67
+E02316,Quality Engineering,Hyderabad,Mid,QA Lead,42,11.21
+E02317,Data and AI,Chennai,Lead,Data Engineer,85,36.29
+E02318,Quality Engineering,Hyderabad,Mid,Automation Engineer,17,10.22
+E02319,Data and AI,Chennai,Senior,Data Engineer,30,20.24
+E02320,Data and AI,Chennai,Senior,Data Analyst,50,18.48
+E02321,Application Engineering,Hyderabad,Mid,Software Engineer,45,10.74
+E02322,GenAI,Hyderabad,Lead,AI Product Analyst,29,26.86
+E02323,Quality Engineering,Chennai,Mid,QA Engineer,30,9.43
+E02324,Data and AI,Chennai,Mid,Data Engineer,26,10.36
+E02325,Data and AI,Chennai,Junior,Data Engineer,35,7.1
+E02326,GenAI,Chennai,Mid,ML Engineer,21,14.02
+E02327,Quality Engineering,Hyderabad,Senior,Automation Engineer,66,18.01
+E02328,GenAI,Kochi,Junior,ML Engineer,93,7.41
+E02329,Quality Engineering,Chennai,Lead,QA Engineer,34,36.37
+E02330,Data and AI,Pune,Mid,Data Analyst,29,12.21
+E02331,Application Engineering,Hyderabad,Junior,Full Stack Engineer,110,7.08
+E02332,Quality Engineering,Chennai,Mid,QA Lead,22,10.02
+E02333,Application Engineering,Chennai,Lead,Software Engineer,61,44.16
+E02334,Data and AI,Kochi,Mid,Data Analyst,7,9.86
+E02335,Application Engineering,Chennai,Senior,Full Stack Engineer,20,15.43
+E02336,Quality Engineering,Pune,Mid,QA Lead,9,9.78
+E02337,Application Engineering,Bengaluru,Mid,Software Engineer,18,9.2
+E02338,Quality Engineering,Chennai,Mid,Automation Engineer,25,14.02
+E02339,Quality Engineering,Bengaluru,Senior,QA Engineer,31,19.19
+E02340,Application Engineering,Chennai,Mid,Tech Lead,9,8.98
+E02341,GenAI,Hyderabad,Senior,AI Product Analyst,19,27.48
+E02342,Quality Engineering,Bengaluru,Mid,Automation Engineer,7,10.35
+E02343,Application Engineering,Pune,Senior,Tech Lead,15,12.2
+E02344,Data and AI,Hyderabad,Junior,Data Scientist,23,6.06
+E02345,GenAI,Pune,Junior,GenAI Engineer,80,8.69
+E02346,GenAI,Hyderabad,Mid,AI Product Analyst,37,10.5
+E02347,Quality Engineering,Chennai,Lead,QA Lead,10,27.56
+E02348,Data and AI,Bengaluru,Senior,Data Engineer,37,15.57
+E02349,GenAI,Chennai,Junior,AI Product Analyst,18,10.03
+E02350,Application Engineering,Bengaluru,Mid,Full Stack Engineer,75,12.75
+E02351,GenAI,Chennai,Junior,GenAI Engineer,45,5.96
+E02352,Quality Engineering,Bengaluru,Mid,Automation Engineer,97,13.78
+E02353,Data and AI,Pune,Junior,Data Engineer,10,7.01
+E02354,Quality Engineering,Hyderabad,Senior,Automation Engineer,11,15.08
+E02355,Data and AI,Hyderabad,Mid,Data Engineer,37,12.06
+E02356,Application Engineering,Hyderabad,Mid,Software Engineer,31,10.76
+E02357,Quality Engineering,Chennai,Junior,QA Engineer,36,7.04
+E02358,Application Engineering,Hyderabad,Senior,Software Engineer,17,19.2
+E02359,Application Engineering,Chennai,Mid,Software Engineer,2,8.63
+E02360,Application Engineering,Chennai,Senior,Tech Lead,59,17.07
+E02361,GenAI,Kochi,Senior,GenAI Engineer,17,23.77
+E02362,Quality Engineering,Bengaluru,Mid,Automation Engineer,13,10.98
+E02363,Quality Engineering,Chennai,Junior,QA Engineer,14,5.5
+E02364,Application Engineering,Chennai,Junior,Full Stack Engineer,26,5.12
+E02365,Quality Engineering,Chennai,Lead,QA Lead,15,31.94
+E02366,Application Engineering,Chennai,Mid,Tech Lead,29,8.55
+E02367,GenAI,Chennai,Junior,ML Engineer,50,5.79
+E02368,GenAI,Bengaluru,Senior,ML Engineer,8,22.55
+E02369,Quality Engineering,Kochi,Lead,QA Lead,22,20.75
+E02370,Quality Engineering,Bengaluru,Mid,QA Engineer,10,10.85
+E02371,Data and AI,Kochi,Mid,Data Analyst,73,11.73
+E02372,Quality Engineering,Chennai,Mid,QA Engineer,12,15.62
+E02373,Data and AI,Pune,Senior,Data Engineer,87,21.1
+E02374,GenAI,Hyderabad,Junior,GenAI Engineer,70,9.2
+E02375,Quality Engineering,Chennai,Lead,QA Lead,31,25.05
+E02376,Quality Engineering,Chennai,Senior,Automation Engineer,45,16.39
+E02377,Quality Engineering,Chennai,Mid,QA Engineer,17,7.88
+E02378,Application Engineering,Chennai,Junior,Full Stack Engineer,16,7.19
+E02379,Data and AI,Chennai,Senior,Data Engineer,28,22.94
+E02380,GenAI,Bengaluru,Mid,ML Engineer,82,15.49
+E02381,GenAI,Bengaluru,Junior,AI Product Analyst,34,8.09
+E02382,Quality Engineering,Hyderabad,Junior,Automation Engineer,11,8.63
+E02383,Data and AI,Chennai,Junior,Data Analyst,40,7.27
+E02384,Quality Engineering,Chennai,Lead,QA Engineer,21,29.75
+E02385,Data and AI,Pune,Mid,Data Engineer,63,12.67
+E02386,GenAI,Chennai,Senior,GenAI Engineer,2,22.34
+E02387,Quality Engineering,Pune,Mid,QA Lead,7,10.15
+E02388,Quality Engineering,Chennai,Lead,Automation Engineer,43,27.19
+E02389,Quality Engineering,Chennai,Senior,Automation Engineer,38,17.01
+E02390,Quality Engineering,Bengaluru,Junior,QA Lead,2,6.56
+E02391,Data and AI,Bengaluru,Senior,Data Engineer,62,17.23
+E02392,Data and AI,Chennai,Senior,Data Scientist,55,20.85
+E02393,Quality Engineering,Pune,Mid,QA Lead,49,10.0
+E02394,Data and AI,Chennai,Mid,Data Scientist,47,15.81
+E02395,Quality Engineering,Bengaluru,Junior,Automation Engineer,29,6.07
+E02396,Data and AI,Pune,Junior,Data Analyst,54,8.76
+E02397,GenAI,Chennai,Senior,GenAI Engineer,42,27.31
+E02398,Quality Engineering,Chennai,Mid,Automation Engineer,26,6.93
+E02399,Quality Engineering,Pune,Junior,QA Engineer,24,7.12
+E02400,Data and AI,Chennai,Mid,Data Engineer,45,14.4
+E02401,Application Engineering,Chennai,Junior,Full Stack Engineer,15,7.0
+E02402,GenAI,Pune,Mid,GenAI Engineer,15,7.89
+E02403,Data and AI,Bengaluru,Junior,Data Analyst,44,8.95
+E02404,Data and AI,Bengaluru,Mid,Data Engineer,12,11.96
+E02405,GenAI,Pune,Junior,AI Product Analyst,68,7.04
+E02406,Quality Engineering,Chennai,Senior,QA Lead,40,19.99
+E02407,Quality Engineering,Hyderabad,Junior,Automation Engineer,27,5.88
+E02408,Data and AI,Bengaluru,Junior,Data Analyst,47,8.18
+E02409,Quality Engineering,Chennai,Lead,QA Engineer,38,28.74
+E02410,GenAI,Chennai,Senior,AI Product Analyst,5,25.41
+E02411,Data and AI,Chennai,Senior,Data Engineer,19,18.8
+E02412,GenAI,Pune,Lead,AI Product Analyst,96,38.54
+E02413,Quality Engineering,Kochi,Mid,Automation Engineer,17,12.45
+E02414,Quality Engineering,Bengaluru,Senior,QA Engineer,42,13.87
+E02415,Application Engineering,Chennai,Junior,Full Stack Engineer,15,6.22
+E02416,Quality Engineering,Chennai,Senior,QA Lead,54,17.07
+E02417,Data and AI,Hyderabad,Lead,Data Scientist,37,26.68
+E02418,Quality Engineering,Chennai,Mid,QA Engineer,6,17.25
+E02419,GenAI,Chennai,Junior,AI Product Analyst,32,8.61
+E02420,Data and AI,Chennai,Mid,Data Scientist,32,12.99
+E02421,Quality Engineering,Chennai,Senior,QA Engineer,25,17.68
+E02422,Quality Engineering,Bengaluru,Senior,QA Engineer,13,18.04
+E02423,Data and AI,Hyderabad,Senior,Data Engineer,114,14.67
+E02424,Application Engineering,Bengaluru,Mid,Tech Lead,43,11.3
+E02425,GenAI,Bengaluru,Mid,AI Product Analyst,53,12.94
+E02426,Data and AI,Hyderabad,Mid,Data Analyst,53,16.5
+E02427,Quality Engineering,Kochi,Mid,Automation Engineer,17,11.17
+E02428,Data and AI,Chennai,Junior,Data Analyst,56,6.94
+E02429,Data and AI,Bengaluru,Junior,Data Engineer,58,11.22
+E02430,Quality Engineering,Chennai,Junior,QA Engineer,26,7.17
+E02431,Application Engineering,Chennai,Mid,Tech Lead,76,8.9
+E02432,GenAI,Bengaluru,Mid,AI Product Analyst,13,12.09
+E02433,Quality Engineering,Hyderabad,Mid,QA Engineer,42,12.28
+E02434,Quality Engineering,Bengaluru,Junior,QA Engineer,40,5.7
+E02435,Quality Engineering,Chennai,Junior,Automation Engineer,65,7.29
+E02436,Quality Engineering,Chennai,Mid,Automation Engineer,38,8.8
+E02437,Quality Engineering,Chennai,Mid,QA Lead,38,16.04
+E02438,Quality Engineering,Bengaluru,Mid,QA Engineer,16,12.73
+E02439,Data and AI,Chennai,Junior,Data Scientist,3,8.77
+E02440,Data and AI,Bengaluru,Lead,Data Analyst,38,38.81
+E02441,Data and AI,Chennai,Mid,Data Analyst,14,13.09
+E02442,Quality Engineering,Chennai,Junior,QA Lead,34,6.84
+E02443,Application Engineering,Chennai,Mid,Software Engineer,52,9.37
+E02444,Quality Engineering,Chennai,Lead,QA Engineer,28,28.59
+E02445,Quality Engineering,Hyderabad,Mid,QA Engineer,44,11.24
+E02446,GenAI,Chennai,Mid,AI Product Analyst,17,19.63
+E02447,Data and AI,Chennai,Senior,Data Engineer,24,15.7
+E02448,Application Engineering,Pune,Junior,Tech Lead,43,6.19
+E02449,Data and AI,Bengaluru,Mid,Data Scientist,37,12.76
+E02450,Quality Engineering,Chennai,Lead,QA Engineer,10,35.45
+E02451,GenAI,Chennai,Mid,AI Product Analyst,73,9.21
+E02452,Data and AI,Hyderabad,Mid,Data Analyst,51,14.17
+E02453,Data and AI,Chennai,Senior,Data Engineer,36,22.79
+E02454,Quality Engineering,Chennai,Junior,QA Lead,21,6.35
+E02455,Data and AI,Chennai,Senior,Data Analyst,15,18.71
+E02456,Data and AI,Bengaluru,Senior,Data Engineer,102,22.72
+E02457,Application Engineering,Chennai,Mid,Software Engineer,36,7.94
+E02458,Application Engineering,Hyderabad,Senior,Tech Lead,25,20.19
+E02459,Application Engineering,Kochi,Junior,Full Stack Engineer,16,9.96
+E02460,Data and AI,Hyderabad,Senior,Data Engineer,52,18.25
+E02461,Application Engineering,Chennai,Junior,Full Stack Engineer,35,5.78
+E02462,Data and AI,Chennai,Junior,Data Engineer,28,7.07
+E02463,GenAI,Chennai,Mid,ML Engineer,3,15.64
+E02464,Quality Engineering,Bengaluru,Mid,QA Engineer,30,13.45
+E02465,Quality Engineering,Hyderabad,Junior,Automation Engineer,29,4.75
+E02466,Quality Engineering,Bengaluru,Mid,Automation Engineer,120,14.42
+E02467,Data and AI,Kochi,Senior,Data Scientist,62,19.62
+E02468,Application Engineering,Bengaluru,Mid,Software Engineer,30,14.31
+E02469,Application Engineering,Chennai,Junior,Software Engineer,38,6.89
+E02470,Quality Engineering,Hyderabad,Junior,Automation Engineer,25,6.62
+E02471,GenAI,Chennai,Mid,AI Product Analyst,61,18.75
+E02472,Application Engineering,Bengaluru,Mid,Tech Lead,39,16.95
+E02473,Quality Engineering,Chennai,Mid,Automation Engineer,23,11.33
+E02474,GenAI,Bengaluru,Senior,GenAI Engineer,27,16.83
+E02475,Quality Engineering,Chennai,Mid,QA Lead,35,8.8
+E02476,Quality Engineering,Chennai,Lead,QA Lead,18,22.23
+E02477,Data and AI,Pune,Senior,Data Analyst,24,18.68
+E02478,Data and AI,Bengaluru,Junior,Data Engineer,23,7.68
+E02479,Quality Engineering,Chennai,Mid,Automation Engineer,39,13.35
+E02480,Quality Engineering,Pune,Junior,Automation Engineer,3,6.77
+E02481,Data and AI,Bengaluru,Senior,Data Engineer,67,20.02
+E02482,Data and AI,Bengaluru,Senior,Data Engineer,16,24.62
+E02483,Data and AI,Hyderabad,Senior,Data Analyst,21,18.06
+E02484,Quality Engineering,Chennai,Junior,QA Lead,38,6.92
+E02485,Quality Engineering,Hyderabad,Mid,QA Engineer,45,11.42
+E02486,Quality Engineering,Hyderabad,Junior,Automation Engineer,31,5.95
+E02487,Quality Engineering,Bengaluru,Junior,Automation Engineer,22,4.47
+E02488,Quality Engineering,Pune,Mid,QA Lead,32,11.3
+E02489,Data and AI,Bengaluru,Lead,Data Scientist,30,29.97
+E02490,GenAI,Hyderabad,Junior,GenAI Engineer,57,7.12
+E02491,Data and AI,Kochi,Junior,Data Analyst,15,7.28
+E02492,Application Engineering,Pune,Mid,Tech Lead,19,13.39
+E02493,Application Engineering,Chennai,Mid,Software Engineer,120,10.25
+E02494,Quality Engineering,Bengaluru,Junior,QA Lead,10,7.85
+E02495,Quality Engineering,Kochi,Junior,QA Lead,36,4.03
+E02496,Quality Engineering,Chennai,Senior,Automation Engineer,41,23.63
+E02497,Application Engineering,Chennai,Junior,Tech Lead,18,9.52
+E02498,Quality Engineering,Hyderabad,Mid,Automation Engineer,45,11.36
+E02499,Quality Engineering,Kochi,Junior,QA Lead,30,6.82
+E02500,Application Engineering,Chennai,Junior,Tech Lead,22,6.77
+E02501,Data and AI,Bengaluru,Junior,Data Analyst,33,7.64
+E02502,Data and AI,Bengaluru,Mid,Data Analyst,20,16.49
+E02503,Application Engineering,Kochi,Mid,Full Stack Engineer,22,13.21
+E02504,Quality Engineering,Bengaluru,Junior,QA Engineer,25,5.49
+E02505,Application Engineering,Bengaluru,Mid,Tech Lead,27,11.38
+E02506,Application Engineering,Chennai,Junior,Tech Lead,28,8.94
+E02507,Quality Engineering,Chennai,Senior,QA Lead,59,18.27
+E02508,Quality Engineering,Chennai,Junior,QA Lead,60,5.3
+E02509,GenAI,Chennai,Mid,ML Engineer,2,11.18
+E02510,Quality Engineering,Chennai,Junior,QA Engineer,44,7.61
+E02511,Data and AI,Chennai,Junior,Data Analyst,3,6.88
+E02512,Application Engineering,Chennai,Mid,Software Engineer,7,11.79
+E02513,GenAI,Chennai,Mid,GenAI Engineer,2,13.45
+E02514,Quality Engineering,Hyderabad,Junior,QA Engineer,36,5.4
+E02515,Data and AI,Chennai,Mid,Data Engineer,26,10.44
+E02516,Quality Engineering,Chennai,Junior,QA Lead,17,6.22
+E02517,Data and AI,Pune,Mid,Data Analyst,15,10.14
+E02518,GenAI,Pune,Senior,GenAI Engineer,28,18.58
+E02519,Data and AI,Bengaluru,Senior,Data Engineer,21,22.92
+E02520,Application Engineering,Chennai,Lead,Full Stack Engineer,18,25.81
+E02521,Data and AI,Bengaluru,Junior,Data Scientist,48,10.74
+E02522,Quality Engineering,Chennai,Junior,QA Engineer,14,8.65
+E02523,GenAI,Bengaluru,Junior,AI Product Analyst,37,7.06
+E02524,Quality Engineering,Pune,Senior,QA Lead,36,15.99
+E02525,GenAI,Chennai,Junior,GenAI Engineer,25,11.17
+E02526,GenAI,Hyderabad,Lead,AI Product Analyst,20,42.1
+E02527,Quality Engineering,Kochi,Junior,QA Lead,21,7.83
+E02528,Data and AI,Chennai,Mid,Data Scientist,4,12.13
+E02529,GenAI,Pune,Junior,ML Engineer,5,6.68
+E02530,Application Engineering,Chennai,Lead,Full Stack Engineer,2,23.4
+E02531,Data and AI,Hyderabad,Junior,Data Engineer,36,8.84
+E02532,Application Engineering,Chennai,Senior,Full Stack Engineer,39,19.21
+E02533,Data and AI,Hyderabad,Junior,Data Engineer,13,8.99
+E02534,Quality Engineering,Chennai,Mid,QA Lead,28,8.42
+E02535,Application Engineering,Bengaluru,Junior,Software Engineer,31,4.95
+E02536,Quality Engineering,Hyderabad,Junior,QA Engineer,37,6.89
+E02537,Data and AI,Kochi,Junior,Data Engineer,27,6.8
+E02538,Quality Engineering,Kochi,Mid,Automation Engineer,13,11.12
+E02539,Quality Engineering,Bengaluru,Junior,QA Lead,107,8.56
+E02540,Data and AI,Hyderabad,Mid,Data Analyst,11,17.6
+E02541,GenAI,Chennai,Junior,ML Engineer,27,5.02
+E02542,Data and AI,Bengaluru,Junior,Data Engineer,8,8.53
+E02543,Quality Engineering,Pune,Mid,Automation Engineer,54,10.24
+E02544,Quality Engineering,Hyderabad,Mid,QA Engineer,77,7.64
+E02545,Data and AI,Bengaluru,Mid,Data Engineer,20,11.72
+E02546,Quality Engineering,Bengaluru,Mid,QA Engineer,23,11.33
+E02547,Data and AI,Chennai,Junior,Data Engineer,44,8.97
+E02548,Application Engineering,Bengaluru,Junior,Tech Lead,51,7.26
+E02549,Application Engineering,Pune,Junior,Tech Lead,74,6.89
+E02550,GenAI,Bengaluru,Lead,GenAI Engineer,54,29.47
+E02551,Quality Engineering,Bengaluru,Junior,QA Lead,46,7.51
+E02552,Quality Engineering,Chennai,Junior,QA Lead,13,5.49
+E02553,Quality Engineering,Bengaluru,Mid,QA Engineer,5,11.97
+E02554,Application Engineering,Bengaluru,Mid,Tech Lead,19,10.18
+E02555,Application Engineering,Chennai,Junior,Full Stack Engineer,14,5.28
+E02556,Data and AI,Pune,Junior,Data Analyst,39,6.54
+E02557,Quality Engineering,Chennai,Mid,Automation Engineer,16,10.0
+E02558,Data and AI,Bengaluru,Mid,Data Engineer,72,11.43
+E02559,Application Engineering,Hyderabad,Lead,Software Engineer,26,18.38
+E02560,Data and AI,Hyderabad,Senior,Data Analyst,37,21.29
+E02561,GenAI,Hyderabad,Mid,ML Engineer,33,13.1
+E02562,Data and AI,Chennai,Junior,Data Analyst,25,5.38
+E02563,Quality Engineering,Bengaluru,Mid,QA Lead,24,11.16
+E02564,Quality Engineering,Pune,Junior,QA Lead,24,5.88
+E02565,Quality Engineering,Chennai,Mid,QA Engineer,45,9.77
+E02566,Application Engineering,Bengaluru,Senior,Software Engineer,94,16.12
+E02567,Data and AI,Hyderabad,Senior,Data Scientist,28,25.78
+E02568,Quality Engineering,Hyderabad,Junior,QA Engineer,42,6.61
+E02569,Application Engineering,Pune,Mid,Software Engineer,24,12.45
+E02570,Quality Engineering,Hyderabad,Senior,Automation Engineer,28,24.62
+E02571,GenAI,Chennai,Junior,AI Product Analyst,69,7.07
+E02572,Quality Engineering,Bengaluru,Junior,QA Lead,51,7.05
+E02573,Data and AI,Pune,Junior,Data Engineer,50,9.47
+E02574,Application Engineering,Bengaluru,Junior,Full Stack Engineer,32,6.3
+E02575,Data and AI,Chennai,Mid,Data Analyst,41,12.13
+E02576,Quality Engineering,Pune,Junior,QA Engineer,20,6.73
+E02577,Data and AI,Hyderabad,Mid,Data Engineer,42,13.48
+E02578,Application Engineering,Chennai,Mid,Tech Lead,9,7.4
+E02579,Data and AI,Bengaluru,Lead,Data Analyst,42,29.09
+E02580,Data and AI,Kochi,Lead,Data Scientist,41,27.98
+E02581,Quality Engineering,Hyderabad,Junior,QA Lead,94,8.6
+E02582,Data and AI,Kochi,Senior,Data Analyst,44,20.32
+E02583,GenAI,Bengaluru,Junior,GenAI Engineer,33,7.28
+E02584,GenAI,Hyderabad,Lead,AI Product Analyst,7,34.03
+E02585,GenAI,Bengaluru,Senior,AI Product Analyst,39,18.82
+E02586,Data and AI,Bengaluru,Mid,Data Analyst,17,11.06
+E02587,Data and AI,Hyderabad,Senior,Data Scientist,28,19.76
+E02588,Quality Engineering,Hyderabad,Junior,QA Engineer,55,8.26
+E02589,Application Engineering,Hyderabad,Mid,Full Stack Engineer,36,10.73
+E02590,GenAI,Bengaluru,Mid,AI Product Analyst,67,13.07
+E02591,Data and AI,Hyderabad,Senior,Data Engineer,36,19.82
+E02592,Quality Engineering,Kochi,Senior,QA Lead,18,14.81
+E02593,GenAI,Kochi,Junior,ML Engineer,80,7.35
+E02594,Application Engineering,Chennai,Mid,Tech Lead,22,9.04
+E02595,Quality Engineering,Bengaluru,Junior,Automation Engineer,52,5.64
+E02596,GenAI,Hyderabad,Senior,AI Product Analyst,3,22.31
+E02597,Data and AI,Chennai,Mid,Data Engineer,53,13.66
+E02598,GenAI,Chennai,Mid,ML Engineer,23,19.9
+E02599,Application Engineering,Pune,Mid,Software Engineer,50,12.33
+E02600,Quality Engineering,Bengaluru,Junior,QA Engineer,18,4.59
+E02601,Quality Engineering,Kochi,Junior,Automation Engineer,51,6.43
+E02602,Quality Engineering,Pune,Mid,Automation Engineer,104,13.73
+E02603,Data and AI,Chennai,Lead,Data Scientist,43,26.99
+E02604,Quality Engineering,Chennai,Junior,QA Lead,18,5.3
+E02605,GenAI,Hyderabad,Senior,ML Engineer,43,20.7
+E02606,Quality Engineering,Bengaluru,Lead,QA Lead,25,28.16
+E02607,Quality Engineering,Bengaluru,Senior,QA Lead,32,15.02
+E02608,Data and AI,Hyderabad,Junior,Data Scientist,29,7.19
+E02609,Application Engineering,Hyderabad,Mid,Tech Lead,25,10.92
+E02610,Quality Engineering,Bengaluru,Mid,QA Engineer,43,10.31
+E02611,GenAI,Chennai,Senior,AI Product Analyst,2,18.32
+E02612,GenAI,Pune,Junior,GenAI Engineer,39,9.57
+E02613,Application Engineering,Chennai,Mid,Tech Lead,19,9.52
+E02614,GenAI,Chennai,Mid,AI Product Analyst,27,11.81
+E02615,Quality Engineering,Hyderabad,Junior,Automation Engineer,37,5.17
+E02616,Data and AI,Kochi,Junior,Data Engineer,30,7.28
+E02617,Data and AI,Bengaluru,Junior,Data Analyst,64,9.21
+E02618,Application Engineering,Chennai,Mid,Full Stack Engineer,43,12.81
+E02619,Data and AI,Hyderabad,Lead,Data Scientist,10,40.8
+E02620,Application Engineering,Bengaluru,Senior,Tech Lead,47,20.57
+E02621,Quality Engineering,Pune,Junior,QA Engineer,64,5.6
+E02622,Application Engineering,Pune,Junior,Software Engineer,11,5.28
+E02623,Data and AI,Bengaluru,Lead,Data Engineer,82,38.84
+E02624,Data and AI,Hyderabad,Mid,Data Analyst,32,8.34
+E02625,Data and AI,Bengaluru,Lead,Data Scientist,26,38.69
+E02626,Application Engineering,Chennai,Senior,Full Stack Engineer,11,18.72
+E02627,Quality Engineering,Kochi,Mid,QA Lead,39,10.02
+E02628,GenAI,Bengaluru,Junior,ML Engineer,13,9.01
+E02629,Quality Engineering,Bengaluru,Senior,QA Engineer,6,19.35
+E02630,Quality Engineering,Kochi,Junior,QA Lead,66,7.98
+E02631,Data and AI,Bengaluru,Senior,Data Scientist,80,25.94
+E02632,Data and AI,Chennai,Junior,Data Analyst,11,11.18
+E02633,Application Engineering,Bengaluru,Lead,Software Engineer,20,25.16
+E02634,Quality Engineering,Chennai,Lead,QA Lead,33,25.34
+E02635,Data and AI,Hyderabad,Senior,Data Analyst,21,18.5
+E02636,Quality Engineering,Chennai,Senior,Automation Engineer,32,16.9
+E02637,GenAI,Hyderabad,Mid,GenAI Engineer,64,11.54
+E02638,Quality Engineering,Bengaluru,Mid,QA Lead,36,9.77
+E02639,Quality Engineering,Hyderabad,Senior,QA Engineer,34,17.55
+E02640,Application Engineering,Hyderabad,Junior,Software Engineer,16,6.68
+E02641,Application Engineering,Chennai,Lead,Tech Lead,38,23.24
+E02642,Data and AI,Bengaluru,Junior,Data Scientist,30,7.88
+E02643,Data and AI,Chennai,Junior,Data Analyst,46,7.31
+E02644,Application Engineering,Chennai,Junior,Tech Lead,106,5.08
+E02645,Quality Engineering,Chennai,Mid,Automation Engineer,41,10.28
+E02646,Quality Engineering,Chennai,Junior,QA Engineer,42,8.82
+E02647,Quality Engineering,Chennai,Junior,QA Engineer,62,5.64
+E02648,GenAI,Chennai,Senior,GenAI Engineer,99,22.63
+E02649,Quality Engineering,Bengaluru,Junior,QA Lead,45,5.76
+E02650,GenAI,Pune,Mid,ML Engineer,19,13.54
+E02651,GenAI,Bengaluru,Junior,AI Product Analyst,13,9.6
+E02652,Quality Engineering,Pune,Senior,QA Engineer,31,17.58
+E02653,GenAI,Kochi,Senior,GenAI Engineer,83,18.56
+E02654,Quality Engineering,Bengaluru,Senior,QA Engineer,10,13.96
+E02655,GenAI,Pune,Senior,AI Product Analyst,19,23.37
+E02656,GenAI,Hyderabad,Junior,ML Engineer,46,9.97
+E02657,Data and AI,Hyderabad,Senior,Data Scientist,22,18.53
+E02658,Quality Engineering,Chennai,Junior,QA Lead,36,7.55
+E02659,Quality Engineering,Kochi,Mid,QA Lead,10,11.87
+E02660,Data and AI,Kochi,Mid,Data Engineer,46,16.39
+E02661,Quality Engineering,Chennai,Lead,Automation Engineer,15,28.61
+E02662,Quality Engineering,Chennai,Lead,Automation Engineer,8,26.29
+E02663,Quality Engineering,Chennai,Junior,QA Lead,61,5.9
+E02664,Quality Engineering,Bengaluru,Junior,Automation Engineer,7,5.1
+E02665,Application Engineering,Bengaluru,Senior,Full Stack Engineer,12,15.0
+E02666,GenAI,Hyderabad,Mid,AI Product Analyst,17,17.24
+E02667,Quality Engineering,Chennai,Junior,Automation Engineer,43,5.24
+E02668,Quality Engineering,Hyderabad,Mid,QA Lead,10,11.23
+E02669,Application Engineering,Chennai,Junior,Full Stack Engineer,39,6.77
+E02670,Data and AI,Hyderabad,Senior,Data Engineer,15,20.27
+E02671,Quality Engineering,Kochi,Senior,QA Engineer,24,18.18
+E02672,GenAI,Bengaluru,Junior,GenAI Engineer,41,7.37
+E02673,Application Engineering,Pune,Senior,Full Stack Engineer,13,27.22
+E02674,Quality Engineering,Chennai,Mid,QA Engineer,11,11.63
+E02675,Data and AI,Bengaluru,Senior,Data Analyst,32,20.4
+E02676,GenAI,Kochi,Mid,GenAI Engineer,16,13.21
+E02677,Quality Engineering,Kochi,Senior,QA Engineer,10,18.23
+E02678,Quality Engineering,Kochi,Mid,QA Engineer,18,9.82
+E02679,Application Engineering,Kochi,Mid,Full Stack Engineer,49,8.68
+E02680,Application Engineering,Chennai,Junior,Software Engineer,12,7.91
+E02681,Application Engineering,Kochi,Senior,Tech Lead,51,15.91
+E02682,Application Engineering,Hyderabad,Mid,Full Stack Engineer,65,12.16
+E02683,Quality Engineering,Hyderabad,Senior,QA Lead,31,22.93
+E02684,Quality Engineering,Hyderabad,Senior,QA Lead,57,14.85
+E02685,Data and AI,Bengaluru,Mid,Data Engineer,38,9.87
+E02686,GenAI,Chennai,Mid,AI Product Analyst,78,17.32
+E02687,GenAI,Pune,Mid,ML Engineer,32,16.02
+E02688,Quality Engineering,Chennai,Junior,QA Lead,41,8.82
+E02689,Data and AI,Chennai,Junior,Data Analyst,20,8.37
+E02690,Application Engineering,Chennai,Mid,Full Stack Engineer,9,8.04
+E02691,Data and AI,Chennai,Junior,Data Engineer,8,6.35
+E02692,Data and AI,Chennai,Mid,Data Scientist,27,14.6
+E02693,Application Engineering,Chennai,Junior,Tech Lead,73,5.36
+E02694,Data and AI,Chennai,Mid,Data Engineer,27,14.34
+E02695,Application Engineering,Bengaluru,Mid,Software Engineer,28,9.72
+E02696,Quality Engineering,Chennai,Mid,QA Engineer,31,9.0
+E02697,Quality Engineering,Hyderabad,Junior,QA Lead,11,5.18
+E02698,Quality Engineering,Hyderabad,Senior,QA Engineer,7,18.21
+E02699,Application Engineering,Kochi,Senior,Full Stack Engineer,14,17.39
+E02700,Data and AI,Kochi,Senior,Data Scientist,57,27.21
+E02701,Data and AI,Chennai,Mid,Data Scientist,35,13.35
+E02702,Data and AI,Hyderabad,Junior,Data Scientist,50,8.34
+E02703,Quality Engineering,Chennai,Mid,QA Lead,28,11.56
+E02704,GenAI,Chennai,Mid,ML Engineer,50,16.24
+E02705,Application Engineering,Chennai,Junior,Tech Lead,14,5.11
+E02706,GenAI,Kochi,Mid,GenAI Engineer,21,11.85
+E02707,GenAI,Bengaluru,Junior,AI Product Analyst,108,9.06
+E02708,Application Engineering,Pune,Mid,Software Engineer,37,12.59
+E02709,Application Engineering,Chennai,Lead,Tech Lead,15,26.76
+E02710,Quality Engineering,Bengaluru,Junior,QA Lead,10,7.89
+E02711,Quality Engineering,Chennai,Junior,Automation Engineer,6,8.25
+E02712,Data and AI,Chennai,Mid,Data Scientist,21,17.1
+E02713,GenAI,Hyderabad,Junior,ML Engineer,33,8.95
+E02714,Data and AI,Pune,Mid,Data Engineer,22,11.39
+E02715,Quality Engineering,Chennai,Junior,Automation Engineer,27,5.51
+E02716,Data and AI,Bengaluru,Junior,Data Engineer,29,6.74
+E02717,Quality Engineering,Bengaluru,Mid,Automation Engineer,19,13.16
+E02718,Application Engineering,Pune,Mid,Software Engineer,30,12.43
+E02719,Data and AI,Kochi,Mid,Data Analyst,49,10.99
+E02720,GenAI,Hyderabad,Senior,ML Engineer,61,19.39
+E02721,Quality Engineering,Hyderabad,Junior,QA Lead,39,5.82
+E02722,Data and AI,Bengaluru,Senior,Data Analyst,70,16.62
+E02723,Data and AI,Chennai,Lead,Data Analyst,28,33.57
+E02724,Quality Engineering,Chennai,Senior,QA Lead,65,15.61
+E02725,Application Engineering,Pune,Junior,Software Engineer,84,6.41
+E02726,Quality Engineering,Chennai,Junior,Automation Engineer,15,5.93
+E02727,Data and AI,Bengaluru,Mid,Data Scientist,13,13.18
+E02728,GenAI,Chennai,Junior,AI Product Analyst,25,8.17
+E02729,Quality Engineering,Chennai,Mid,Automation Engineer,46,9.03
+E02730,Quality Engineering,Hyderabad,Mid,QA Lead,50,9.52
+E02731,Data and AI,Bengaluru,Mid,Data Engineer,53,10.44
+E02732,Application Engineering,Bengaluru,Senior,Full Stack Engineer,10,22.04
+E02733,Data and AI,Chennai,Mid,Data Engineer,31,13.57
+E02734,Quality Engineering,Hyderabad,Junior,QA Lead,32,5.42
+E02735,Application Engineering,Chennai,Mid,Tech Lead,17,10.0
+E02736,Application Engineering,Hyderabad,Mid,Tech Lead,6,9.93
+E02737,Application Engineering,Pune,Junior,Software Engineer,46,7.91
+E02738,Application Engineering,Hyderabad,Mid,Tech Lead,90,8.92
+E02739,Data and AI,Chennai,Senior,Data Engineer,36,30.49
+E02740,Quality Engineering,Chennai,Mid,QA Lead,61,11.65
+E02741,Quality Engineering,Hyderabad,Lead,Automation Engineer,5,25.91
+E02742,Data and AI,Hyderabad,Junior,Data Analyst,27,7.44
+E02743,Application Engineering,Chennai,Mid,Software Engineer,49,11.41
+E02744,Quality Engineering,Hyderabad,Senior,Automation Engineer,29,21.57
+E02745,Quality Engineering,Bengaluru,Senior,QA Engineer,75,14.75
+E02746,Application Engineering,Chennai,Junior,Tech Lead,61,5.16
+E02747,Application Engineering,Bengaluru,Junior,Software Engineer,19,6.99
+E02748,Quality Engineering,Hyderabad,Mid,QA Lead,35,9.03
+E02749,Application Engineering,Bengaluru,Junior,Tech Lead,55,7.92
+E02750,Quality Engineering,Kochi,Lead,QA Engineer,34,26.68
+E02751,Data and AI,Kochi,Mid,Data Scientist,75,10.07
+E02752,GenAI,Chennai,Senior,GenAI Engineer,19,25.9
+E02753,Application Engineering,Hyderabad,Mid,Tech Lead,16,11.89
+E02754,Application Engineering,Pune,Mid,Tech Lead,28,10.04
+E02755,Application Engineering,Chennai,Mid,Tech Lead,85,12.61
+E02756,GenAI,Chennai,Mid,GenAI Engineer,33,16.21
+E02757,GenAI,Hyderabad,Junior,AI Product Analyst,40,6.54
+E02758,Quality Engineering,Hyderabad,Junior,QA Lead,54,5.26
+E02759,Data and AI,Pune,Mid,Data Analyst,13,13.03
+E02760,GenAI,Chennai,Senior,ML Engineer,14,31.94
+E02761,Quality Engineering,Bengaluru,Senior,Automation Engineer,35,24.05
+E02762,Application Engineering,Bengaluru,Mid,Full Stack Engineer,65,11.6
+E02763,Application Engineering,Kochi,Senior,Full Stack Engineer,85,18.29
+E02764,Application Engineering,Kochi,Junior,Full Stack Engineer,83,7.08
+E02765,Data and AI,Bengaluru,Senior,Data Engineer,65,17.57
+E02766,GenAI,Kochi,Junior,AI Product Analyst,30,8.43
+E02767,Application Engineering,Kochi,Senior,Tech Lead,27,12.85
+E02768,Quality Engineering,Chennai,Senior,QA Lead,14,19.41
+E02769,GenAI,Pune,Mid,AI Product Analyst,50,18.84
+E02770,Data and AI,Bengaluru,Senior,Data Engineer,8,20.84
+E02771,Quality Engineering,Bengaluru,Mid,Automation Engineer,54,16.09
+E02772,Data and AI,Chennai,Junior,Data Scientist,58,9.04
+E02773,Data and AI,Chennai,Mid,Data Engineer,16,12.78
+E02774,Quality Engineering,Kochi,Mid,Automation Engineer,20,9.71
+E02775,Quality Engineering,Hyderabad,Mid,QA Lead,52,13.62
+E02776,Quality Engineering,Chennai,Mid,Automation Engineer,16,11.4
+E02777,GenAI,Bengaluru,Mid,AI Product Analyst,38,17.68
+E02778,Quality Engineering,Bengaluru,Mid,QA Engineer,4,15.66
+E02779,Application Engineering,Chennai,Junior,Software Engineer,25,6.25
+E02780,Application Engineering,Bengaluru,Senior,Software Engineer,49,13.28
+E02781,GenAI,Pune,Senior,AI Product Analyst,14,24.63
+E02782,GenAI,Chennai,Mid,AI Product Analyst,20,15.64
+E02783,Quality Engineering,Kochi,Junior,QA Lead,48,6.81
+E02784,Data and AI,Bengaluru,Senior,Data Scientist,22,19.81
+E02785,Data and AI,Bengaluru,Lead,Data Scientist,43,36.84
+E02786,GenAI,Chennai,Lead,GenAI Engineer,31,30.88
+E02787,Data and AI,Chennai,Mid,Data Engineer,26,13.89
+E02788,Application Engineering,Pune,Mid,Tech Lead,34,8.18
+E02789,Quality Engineering,Hyderabad,Mid,QA Lead,12,10.26
+E02790,Data and AI,Bengaluru,Mid,Data Analyst,22,15.29
+E02791,Application Engineering,Hyderabad,Junior,Tech Lead,42,6.93
+E02792,Quality Engineering,Chennai,Junior,QA Engineer,9,6.77
+E02793,Application Engineering,Bengaluru,Mid,Software Engineer,18,13.0
+E02794,Data and AI,Bengaluru,Lead,Data Analyst,29,39.09
+E02795,Data and AI,Chennai,Mid,Data Engineer,50,11.48
+E02796,Data and AI,Bengaluru,Senior,Data Scientist,24,22.76
+E02797,Data and AI,Hyderabad,Mid,Data Engineer,31,11.94
+E02798,Quality Engineering,Hyderabad,Senior,QA Lead,90,21.35
+E02799,Data and AI,Bengaluru,Mid,Data Scientist,40,14.53
+E02800,GenAI,Pune,Lead,AI Product Analyst,10,22.23
+E02801,GenAI,Pune,Lead,GenAI Engineer,33,40.32
+E02802,Quality Engineering,Bengaluru,Lead,QA Engineer,20,22.54
+E02803,Application Engineering,Bengaluru,Junior,Software Engineer,38,7.92
+E02804,GenAI,Bengaluru,Senior,AI Product Analyst,33,23.09
+E02805,Quality Engineering,Pune,Senior,QA Engineer,59,26.02
+E02806,Data and AI,Chennai,Senior,Data Scientist,23,24.29
+E02807,Quality Engineering,Chennai,Lead,Automation Engineer,52,26.14
+E02808,Data and AI,Pune,Lead,Data Engineer,37,27.43
+E02809,Application Engineering,Bengaluru,Junior,Software Engineer,73,6.98
+E02810,Application Engineering,Chennai,Senior,Software Engineer,81,15.85
+E02811,Data and AI,Chennai,Senior,Data Engineer,87,24.65
+E02812,Data and AI,Chennai,Mid,Data Analyst,10,11.74
+E02813,Data and AI,Hyderabad,Mid,Data Analyst,44,12.76
+E02814,Data and AI,Pune,Mid,Data Analyst,42,9.09
+E02815,Application Engineering,Chennai,Mid,Software Engineer,79,8.71
+E02816,Data and AI,Chennai,Senior,Data Engineer,35,23.1
+E02817,Application Engineering,Hyderabad,Mid,Tech Lead,35,12.99
+E02818,Data and AI,Chennai,Junior,Data Analyst,6,8.15
+E02819,Application Engineering,Hyderabad,Senior,Tech Lead,18,24.02
+E02820,Quality Engineering,Pune,Mid,QA Engineer,8,12.95
+E02821,Quality Engineering,Chennai,Junior,QA Lead,56,5.54
+E02822,Quality Engineering,Hyderabad,Senior,Automation Engineer,31,19.04
+E02823,Quality Engineering,Chennai,Mid,QA Lead,32,13.91
+E02824,Quality Engineering,Chennai,Mid,QA Engineer,37,12.65
+E02825,Quality Engineering,Hyderabad,Senior,QA Lead,16,20.47
+E02826,Data and AI,Bengaluru,Mid,Data Scientist,24,12.96
+E02827,Application Engineering,Chennai,Senior,Software Engineer,39,20.9
+E02828,Data and AI,Hyderabad,Senior,Data Engineer,9,27.57
+E02829,Application Engineering,Bengaluru,Senior,Tech Lead,12,18.82
+E02830,Quality Engineering,Hyderabad,Senior,QA Lead,73,17.02
+E02831,Application Engineering,Bengaluru,Junior,Software Engineer,24,6.53
+E02832,Data and AI,Chennai,Mid,Data Scientist,32,13.69
+E02833,Data and AI,Chennai,Lead,Data Engineer,47,31.3
+E02834,Quality Engineering,Bengaluru,Senior,Automation Engineer,91,15.26
+E02835,GenAI,Chennai,Senior,ML Engineer,7,30.28
+E02836,GenAI,Kochi,Junior,ML Engineer,47,12.32
+E02837,Data and AI,Kochi,Mid,Data Scientist,97,11.16
+E02838,Quality Engineering,Chennai,Junior,QA Engineer,38,6.01
+E02839,Data and AI,Chennai,Junior,Data Scientist,26,5.18
+E02840,Application Engineering,Chennai,Senior,Software Engineer,43,15.73
+E02841,Data and AI,Hyderabad,Lead,Data Scientist,31,26.43
+E02842,Application Engineering,Bengaluru,Mid,Tech Lead,71,8.72
+E02843,Quality Engineering,Chennai,Senior,Automation Engineer,25,17.63
+E02844,Data and AI,Bengaluru,Lead,Data Analyst,57,25.78
+E02845,GenAI,Bengaluru,Senior,ML Engineer,32,23.14
+E02846,GenAI,Kochi,Senior,AI Product Analyst,45,24.03
+E02847,Data and AI,Chennai,Junior,Data Scientist,94,9.02
+E02848,Data and AI,Bengaluru,Lead,Data Scientist,36,29.13
+E02849,Application Engineering,Chennai,Senior,Software Engineer,62,19.31
+E02850,Quality Engineering,Chennai,Senior,Automation Engineer,25,19.03
+E02851,GenAI,Chennai,Senior,GenAI Engineer,16,19.76
+E02852,Application Engineering,Chennai,Mid,Software Engineer,97,9.95
+E02853,Application Engineering,Hyderabad,Junior,Software Engineer,25,4.58
+E02854,Quality Engineering,Bengaluru,Senior,Automation Engineer,37,18.18
+E02855,Application Engineering,Kochi,Junior,Full Stack Engineer,39,5.12
+E02856,Application Engineering,Kochi,Senior,Full Stack Engineer,94,14.66
+E02857,Quality Engineering,Bengaluru,Junior,QA Lead,50,8.26
+E02858,Quality Engineering,Chennai,Junior,QA Lead,10,6.96
+E02859,GenAI,Kochi,Junior,ML Engineer,24,6.5
+E02860,Data and AI,Chennai,Mid,Data Scientist,22,18.59
+E02861,Application Engineering,Bengaluru,Lead,Full Stack Engineer,16,19.15
+E02862,Data and AI,Kochi,Lead,Data Engineer,63,24.24
+E02863,Quality Engineering,Chennai,Junior,QA Engineer,30,5.6
+E02864,Quality Engineering,Chennai,Junior,QA Lead,76,6.95
+E02865,GenAI,Bengaluru,Mid,GenAI Engineer,20,10.36
+E02866,Quality Engineering,Bengaluru,Mid,QA Engineer,7,8.57
+E02867,Data and AI,Kochi,Junior,Data Analyst,19,6.61
+E02868,Quality Engineering,Pune,Senior,Automation Engineer,42,13.91
+E02869,GenAI,Chennai,Mid,ML Engineer,24,13.4
+E02870,Quality Engineering,Hyderabad,Mid,Automation Engineer,19,9.61
+E02871,Data and AI,Chennai,Mid,Data Analyst,33,16.89
+E02872,Quality Engineering,Chennai,Mid,QA Engineer,120,11.42
+E02873,Quality Engineering,Chennai,Mid,QA Engineer,31,12.45
+E02874,GenAI,Pune,Junior,ML Engineer,13,7.21
+E02875,Application Engineering,Pune,Mid,Tech Lead,23,11.17
+E02876,Application Engineering,Hyderabad,Mid,Software Engineer,13,7.3
+E02877,Quality Engineering,Chennai,Junior,QA Lead,69,7.47
+E02878,GenAI,Chennai,Junior,ML Engineer,19,8.04
+E02879,Data and AI,Hyderabad,Senior,Data Scientist,24,14.15
+E02880,GenAI,Chennai,Mid,ML Engineer,22,12.09
+E02881,Data and AI,Bengaluru,Senior,Data Engineer,6,21.01
+E02882,Quality Engineering,Bengaluru,Mid,QA Lead,36,9.9
+E02883,GenAI,Kochi,Mid,ML Engineer,50,17.44
+E02884,Application Engineering,Bengaluru,Senior,Software Engineer,8,11.08
+E02885,Data and AI,Kochi,Mid,Data Analyst,32,11.74
+E02886,Quality Engineering,Hyderabad,Mid,QA Engineer,46,8.68
+E02887,Quality Engineering,Hyderabad,Mid,Automation Engineer,13,9.74
+E02888,GenAI,Chennai,Senior,GenAI Engineer,51,23.3
+E02889,Data and AI,Chennai,Mid,Data Analyst,17,12.87
+E02890,Quality Engineering,Chennai,Mid,QA Engineer,12,12.44
+E02891,Data and AI,Chennai,Senior,Data Engineer,18,21.35
+E02892,Quality Engineering,Chennai,Junior,QA Engineer,15,7.69
+E02893,Quality Engineering,Hyderabad,Senior,QA Lead,11,20.54
+E02894,Application Engineering,Kochi,Junior,Software Engineer,34,8.29
+E02895,Application Engineering,Chennai,Senior,Software Engineer,18,17.55
+E02896,Data and AI,Pune,Mid,Data Scientist,38,12.39
+E02897,GenAI,Hyderabad,Senior,GenAI Engineer,94,21.91
+E02898,GenAI,Pune,Senior,ML Engineer,53,23.74
+E02899,Quality Engineering,Chennai,Junior,Automation Engineer,3,6.47
+E02900,GenAI,Hyderabad,Junior,ML Engineer,29,10.54
+E02901,Quality Engineering,Bengaluru,Mid,QA Engineer,34,7.67
+E02902,Application Engineering,Pune,Mid,Software Engineer,65,14.59
+E02903,Quality Engineering,Chennai,Senior,Automation Engineer,28,19.96
+E02904,GenAI,Hyderabad,Mid,GenAI Engineer,49,12.16
+E02905,GenAI,Chennai,Mid,AI Product Analyst,38,13.99
+E02906,Data and AI,Bengaluru,Mid,Data Scientist,9,12.68
+E02907,Quality Engineering,Chennai,Mid,QA Lead,16,13.07
+E02908,Quality Engineering,Chennai,Junior,Automation Engineer,29,6.3
+E02909,Application Engineering,Chennai,Lead,Software Engineer,21,31.82
+E02910,Quality Engineering,Chennai,Senior,QA Lead,34,21.83
+E02911,Data and AI,Bengaluru,Mid,Data Engineer,61,9.58
+E02912,Quality Engineering,Hyderabad,Senior,QA Lead,12,18.47
+E02913,Quality Engineering,Bengaluru,Junior,QA Lead,82,7.03
+E02914,Quality Engineering,Hyderabad,Senior,Automation Engineer,46,19.9
+E02915,Quality Engineering,Pune,Senior,Automation Engineer,72,21.44
+E02916,Application Engineering,Chennai,Mid,Software Engineer,39,11.69
+E02917,Quality Engineering,Bengaluru,Lead,QA Lead,27,25.49
+E02918,Quality Engineering,Hyderabad,Lead,QA Lead,37,31.44
+E02919,GenAI,Pune,Mid,ML Engineer,55,12.83
+E02920,Data and AI,Kochi,Mid,Data Analyst,18,17.88
+E02921,Quality Engineering,Chennai,Lead,QA Engineer,22,19.65
+E02922,Data and AI,Bengaluru,Junior,Data Analyst,19,10.18
+E02923,Quality Engineering,Bengaluru,Lead,QA Lead,28,24.89
+E02924,Quality Engineering,Bengaluru,Junior,Automation Engineer,28,5.3
+E02925,Data and AI,Chennai,Lead,Data Analyst,16,30.59
+E02926,Application Engineering,Bengaluru,Senior,Tech Lead,33,14.81
+E02927,Application Engineering,Hyderabad,Junior,Full Stack Engineer,40,4.91
+E02928,Quality Engineering,Chennai,Senior,QA Lead,28,16.57
+E02929,Quality Engineering,Bengaluru,Senior,QA Lead,99,15.79
+E02930,Application Engineering,Bengaluru,Mid,Tech Lead,26,11.92
+E02931,GenAI,Chennai,Mid,GenAI Engineer,3,13.72
+E02932,Quality Engineering,Chennai,Mid,QA Engineer,4,8.28
+E02933,GenAI,Bengaluru,Lead,GenAI Engineer,40,41.29
+E02934,Data and AI,Chennai,Junior,Data Engineer,52,5.89
+E02935,GenAI,Chennai,Senior,AI Product Analyst,20,21.87
+E02936,Quality Engineering,Bengaluru,Lead,Automation Engineer,33,24.82
+E02937,Quality Engineering,Chennai,Junior,Automation Engineer,23,5.65
+E02938,Quality Engineering,Pune,Mid,QA Lead,57,9.02
+E02939,Application Engineering,Hyderabad,Senior,Tech Lead,49,18.81
+E02940,Application Engineering,Bengaluru,Mid,Full Stack Engineer,35,11.66
+E02941,Quality Engineering,Chennai,Mid,Automation Engineer,14,13.65
+E02942,Data and AI,Hyderabad,Lead,Data Analyst,40,32.91
+E02943,Application Engineering,Pune,Senior,Tech Lead,41,16.33
+E02944,GenAI,Pune,Lead,AI Product Analyst,12,46.83
+E02945,Quality Engineering,Pune,Lead,Automation Engineer,18,34.16
+E02946,Application Engineering,Hyderabad,Mid,Full Stack Engineer,14,11.94
+E02947,GenAI,Chennai,Junior,ML Engineer,33,6.79
+E02948,Quality Engineering,Chennai,Junior,QA Lead,50,7.36
+E02949,Data and AI,Chennai,Mid,Data Scientist,35,9.0
+E02950,Quality Engineering,Bengaluru,Senior,Automation Engineer,16,16.58
+E02951,Quality Engineering,Chennai,Lead,QA Engineer,7,25.62
+E02952,GenAI,Bengaluru,Junior,ML Engineer,12,7.35
+E02953,Application Engineering,Chennai,Senior,Software Engineer,90,21.56
+E02954,Data and AI,Chennai,Senior,Data Analyst,25,26.96
+E02955,Application Engineering,Bengaluru,Mid,Tech Lead,12,10.35
+E02956,Application Engineering,Chennai,Senior,Full Stack Engineer,12,14.93
+E02957,Quality Engineering,Pune,Mid,QA Engineer,42,9.86
+E02958,Quality Engineering,Chennai,Mid,QA Engineer,65,8.93
+E02959,Quality Engineering,Chennai,Lead,QA Engineer,48,27.83
+E02960,Quality Engineering,Pune,Mid,QA Engineer,30,9.96
+E02961,Application Engineering,Bengaluru,Mid,Full Stack Engineer,38,11.14
+E02962,Quality Engineering,Bengaluru,Senior,QA Engineer,11,14.96
+E02963,Data and AI,Kochi,Junior,Data Scientist,21,7.18
+E02964,Data and AI,Pune,Mid,Data Engineer,34,15.98
+E02965,Application Engineering,Chennai,Mid,Tech Lead,83,11.87
+E02966,GenAI,Bengaluru,Junior,ML Engineer,75,10.18
+E02967,Data and AI,Chennai,Mid,Data Analyst,23,9.12
+E02968,Data and AI,Hyderabad,Lead,Data Engineer,77,32.71
+E02969,Quality Engineering,Chennai,Mid,QA Engineer,44,10.22
+E02970,GenAI,Hyderabad,Senior,AI Product Analyst,56,27.58
+E02971,Data and AI,Chennai,Senior,Data Engineer,63,19.24
+E02972,Data and AI,Kochi,Mid,Data Scientist,17,16.08
+E02973,Quality Engineering,Bengaluru,Senior,QA Lead,47,16.94
+E02974,Quality Engineering,Chennai,Mid,QA Engineer,22,11.89
+E02975,Quality Engineering,Pune,Mid,Automation Engineer,57,14.29
+E02976,Quality Engineering,Chennai,Lead,QA Lead,56,21.64
+E02977,Quality Engineering,Hyderabad,Mid,Automation Engineer,34,11.17
+E02978,Application Engineering,Chennai,Mid,Software Engineer,41,8.71
+E02979,Data and AI,Chennai,Senior,Data Analyst,37,18.57
+E02980,Quality Engineering,Pune,Junior,QA Lead,48,5.98
+E02981,GenAI,Pune,Senior,GenAI Engineer,27,27.19
+E02982,Application Engineering,Hyderabad,Mid,Full Stack Engineer,6,12.17
+E02983,Application Engineering,Bengaluru,Mid,Tech Lead,94,8.48
+E02984,Application Engineering,Bengaluru,Junior,Full Stack Engineer,11,6.63
+E02985,Data and AI,Hyderabad,Senior,Data Engineer,28,17.11
+E02986,Application Engineering,Chennai,Junior,Full Stack Engineer,22,8.39
+E02987,Quality Engineering,Chennai,Lead,QA Lead,36,28.65
+E02988,Quality Engineering,Bengaluru,Junior,Automation Engineer,31,9.41
+E02989,Application Engineering,Pune,Senior,Full Stack Engineer,10,11.35
+E02990,Data and AI,Bengaluru,Junior,Data Scientist,40,7.92
+E02991,Quality Engineering,Chennai,Mid,Automation Engineer,52,10.28
+E02992,Application Engineering,Chennai,Senior,Full Stack Engineer,55,18.42
+E02993,Application Engineering,Pune,Lead,Tech Lead,21,32.17
+E02994,Quality Engineering,Hyderabad,Mid,QA Engineer,65,11.11
+E02995,GenAI,Kochi,Senior,GenAI Engineer,38,30.52
+E02996,GenAI,Pune,Senior,GenAI Engineer,57,23.37
+E02997,GenAI,Chennai,Junior,GenAI Engineer,61,8.01
+E02998,Quality Engineering,Chennai,Mid,QA Lead,61,11.33
+E02999,Quality Engineering,Chennai,Mid,Automation Engineer,4,9.15
+E03000,Application Engineering,Hyderabad,Senior,Software Engineer,27,18.79
