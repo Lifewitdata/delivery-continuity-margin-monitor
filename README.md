@@ -8,6 +8,8 @@
 
 ## KPI cards (simulated, 24 months)
 
+https://delivery-continuity-margin-monitor-benz7cbnbvwryuirr44kbm.streamlit.app/
+
 | Annualised attrition | Overall margin | US revenue share | Avg utilisation | Continuity index | CSAT |
 |---|---|---|---|---|---|
 | **28.7%** | **16.72%** | **81.9%** | **83.4%** | **0.881** | **3.99** |
